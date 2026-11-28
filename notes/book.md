@@ -32,3 +32,23 @@ Age of consent
 Brushing hair behind ear
 
 # 
+
+
+### Fasting
+
+Hunger, fasting, is facing death,
+the original punishment due to sin.
+
+It was fitting that the first sin,
+the eating of the forbidden fruit,
+should be followed by starvation.
+
+When fasting out of guilt of sin,
+we face that original consequence,
+we look death right in the eye.
+We tell God that we deserve it.
+
+There are many benefits of fasting,
+that modern science has confirmed.
+Of course God would reward it!
+It's the very thing Adam should have done.

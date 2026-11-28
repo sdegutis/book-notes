@@ -1,3 +1,5 @@
+<!-- no italics -->
+
 The Bible says almost nothing about Judas,
 except that he betrayed Jesus,
 and was a thief who stole from the poor,

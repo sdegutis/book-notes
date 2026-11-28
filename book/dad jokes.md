@@ -1,6 +1,4 @@
----
-title: Dad Jokes
----
+<!-- no italics -->
 
 There is so much evil humor in the world, probably most of it. And throughout the Bible, there is very little humor, and none that I'm aware of by Jesus himself. But does this mean God doesn't have a sense of humor?
 

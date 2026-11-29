@@ -1037,6 +1037,8 @@ A name also means more than just sounds and letters.
 Names represent core values and principles and a purpose.
 Jesus has received a new name and we will have a new name also.
 
+There is only one who names you, and that is God. There is far more to names than letters or sounds. There is a special meaning behind every name. We give nicknames to each other either out of affection or hatred, and they always have meaning. God gives everyone a name which can have two meanings, depending on which destiny you choose. He wants you to have the good meaning, not the bad one, and he will help you to figure out what that meaning is, and how it fits into his plan for you, and he will help you to fulfill it. All you have to do is believe this and act accordingly. It sounds so simple, so easy on paper, but it's one of the hardest things to do, because it all comes down to trusting that enduring pain is worthwhile in the end somehow, even when we can't see any reason for it, and especially when the pain is so strong that it blinds us. But when the pain comes from love, it is good, and holy, and redemptive, and very, very powerful for good and against evil.
+
 Goodness and truth are inseparable. Jesus came into the world bringing
 both truth and grace. Jesus said that goodness and honesty are the two
 conditions of a heart that brings forth abundant fruit. St. Paul said
@@ -1453,6 +1455,8 @@ house gets infested with demons. The more sins occur via the internet,
 the more the internet itself seems to be infested with demonic
 interference.
 
+You can't fight the evil within you. You have to let good overcome it. "We love because he first loved us." It took me many years to understand Francis de Sales about this point. Anxiety about our sins is only fuel for the fire. You can't look down into Hell. You have to be very aware of your inability to do good on your own, but just as deeply aware that God is good, that Jesus is Good, that He will help you, because he loves you, and he is not out to get you, and is not angry at you. Yes, he hates your sins. But his love for you is far greater than his hatred of sin. Sin is self-destructive. He does not need to destroy sin, it will destroy itself. That's its nature. And he knows that if you cling to sin, you will be destroyed along with it, not by him but by sin itself. And he wants to save you from that.
+
 ## Providence
 
 ## Feminism
@@ -1755,6 +1759,8 @@ of learning how to domesticate and ride horses, we build and maintain
 car factories. The amount of work we do with all these scientific
 advances hasn't truly changed, it's just become different, more tedious,
 less fulfilling, and made the world a duller place.
+
+Science is useful for helping those in need by good people. Bad people use science to help themselves and make life better selfishly, although they pretend to be altruistic and want to help others. "If it helps them, fine, in fact all the better; but really this innovation is to help my own quality of life."
 
 ## Government
 
@@ -2259,6 +2265,36 @@ Probably the first ever "dad joke" was when the Son said his words words, "I am 
 That's why the devil has planted deep seeds into society of the hatred of dad jokes, because he wants to convince people to have a much more evil and impure sense of humor, rather than the wholesome sense of humor that comes from the Father.
 
 Dad jokes and similar word play need to come back in style.
+
+## Exhortations
+
+### Why be good when doing evil profits and being good only causes loss and suffering?
+
+Everyone will eventually be with their own kind. Good people will live with good people, evil people will have to put up with evil people, and God will make this last for eternity. Do you want to be roommates with Hitler? Do you want to spend time with people who don't love you but who only use you for what you can give them? They inevitably and invariably turn on you when you become useless to them. Fiction and history are both filled with countless examples of this.
+
+Be good. You will lose everything. Almost nobody in this life will love you. You may even be killed for being good. ("The days are coming when whoever kills you will think he is offering service to God. But they do this because they have not known ME or My FATHER." -- They worship other gods than you do, and their gods are not compatible with your Jesus.) But be good anyway. There are some who are good. They're all in Heaven. Some of them have already risen from the dead (Matthew 27:53) like Jesus and Mary. Their company is worthwhile. They love you sincerely and selflessly. They only want what's good for you. But they will respect your free will. If you choose to love evil, you will eventually hate good, although you will also hate evil, the evil of others and yourself, and never find rest, for all eternity. Don't go that route. Trust in Jesus. Live with the Holy Family in your heart, and one day you will live with them in person. It will be wonderful forever.
+
+### How generous God can be when punishing us
+
+Satan: "But he deserves punishment for that!"
+God: "He already got it."
+Satan: "How?"
+God: "Remember when I let you make him eat a spider while he was sleeping?"
+Satan: "But that doesn't count! He was asleep, he didn't even notice!"
+God: "It's still gross so it counts."
+
+### Everyone is a mix of good and evil
+
+You can see the evil in someone and yet still acknowledge the good. Someone may be pro choice and therefore fine with advocating for not legislating against murdering unborn children, and yet they can be in many others ways a genuinely good person with real virtues. This is how God sees all of us, no matter how good or bad we are in our character. He looks to the good we actually have at the moment, and he sees the potential good we could have, and he loves both within us, and wants to bring out the potential good and increase the actual good. He sees that our sinfulness and evil habits tarnish the good in us, and he wants to prevent it, for our sake and for the sake of others whom he also loves as his children. This should prevent us from hating someone, no matter how much evil they have done, and how much they evidently love evil, because there is some good in them, or at least the potential for good, and that version of them must be brought out, or at least tolerated and welcomed.
+
+### Hope
+
+Things may not go well in this life. In fact, it may get much worse, without relief, until you die.
+But if you sin, things will definitely be worse than if you don't sin, even in this life, but especially the next.
+And if you don't sin, things will get better in the next life, at the very least. And infinitely better!
+Besides, you don't know exactly what will happen in this life. You only have a guess. But God is full of surprises.
+Just think of how many times he came through for the saints in the Bible when all seemed lost! And how amazingly he did!
+
 
 # A Brief Defense of Catholicism
 

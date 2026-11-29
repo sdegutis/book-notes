@@ -658,7 +658,362 @@ when I followed them diligently, they were my choice, and I was right
 when I made them, and that they came from hard earned and painful
 lessons. (I remember that he\'s called the lawless one.)*
 
-## Author of Hebrews (TODO)
+## Author of Hebrews
+
+Mary likely wrote Hebrews.
+
+### St. Paul didn't write it
+
+St. Paul always quoted from the Hebrew Old Testament, the author of Hebrews always quotes from the Greek Septuagint. St. Paul preferred simple Greek words, Hebrews uses compound words. Hebrews is far more elegant than any of Paul's letters.
+
+The early Church had no consensus on who it was, and it seems some thought it was St. Paul for the same reasons people think so today, nothing else. People assume it was a student of St. Paul due to the similarities, but they never consider that maybe this meant it was one of his teachers.
+
+### The author was not ordained
+
+Near the end, the author says to obey our leaders. It doesn't say "obey us," showing that the author is *not* one of the leaders. In context, it means spiritual leaders, since it says those leaders are keeping watch over our souls.
+
+Every other New Testament letter was written by one of the leaders of the infant Church. Why would someone write to people they aren't a leader of? If the Blessed Virgin Mary wrote it, it would be because it's a motherly exhortation, which is precisely the duty of a good mother.
+
+### No introduction makes perfect sense
+
+It's universally baffling that this letter has no introduction. It would best be explained if the introduction would be too confusing, too difficult to believe, too difficult to accept, too distracting from the rest of the letter, and a potential cause for scandal.
+
+All of these reasons fully match up to the theory that Mary wrote this letter. She wanted to get right to the point, she wanted to stifle any complaints that a woman shouldn't write a letter, or that it can't be inspired Scripture. She was writing an exhortation to her children, and got right to the point.
+
+### Mary was in Rome around A.D. 58
+
+Near the end, the author sends greetings from those in Italy, implying they're in Rome. This letter is dated around year 58. St. Paul's letter to the Romans was around the same year, and asked the readers to greet Mary who has worked hard among them. It doesn't say which Mary, because it was *the* Mary. After 25 years of hard work and remaining sinless, it's difficult not to become at least a little famous.
+
+This would have been near the end of her life. Tradition says she was probably around 70 when she died. (I maintain that she died before the Assumption.) If she was around 14 at year 1, and 32 years later when her son died she was 46, then about 25 years later she would be about 71, which lines up.
+
+Around this time, many of the leaders of the infant Church had been martyred, the persecution was very strong, and many were afraid, which every single commentary on Hebrews agrees with. Like a good mother, essentially with her dying breath, Mary probably penned this letter, through the inspiration of the Holy Spirit, to encourage her children to follow the New Adam and the New Eve to the New Tree of Life, which is the Cross.
+
+She most likely wrote it herself, and then brought it to someone to deliver to one of the churches in a situation where it would have been ambiguous who wrote it, as to not raise questions. Some have said that it's unlikely a poor woman would be literate, but if 10 years is enough time for children to learn, why wouldn't a healthy adult woman be able to learn how in 25 years, with many scribes having converted to Catholicism from Judaism and being willing to teach?
+
+### The Holy Spirit wrote it through Mary
+
+All Scripture is God-breathed, or inspired by the Holy Spirit. We know that Mary was filled with the Holy Spirit more than anyone else, and that she is the spouse of the Holy Spirit, as she is the daughter of the Father and the mother of the Son.
+
+The theory is more specifically that Mary and the Holy Spirit co-authored this letter. This resolves two difficulties. One is the use in chapter 11 of a masculine word in Greek, as the Holy Spirit used his own pronouns in that moment. The other is the fact that "we" is used interchangeably with "I".
+
+### It's clearly a maternal exhortation
+
+The entire letter is filled with the same messages: don't draw back, keep pushing forward; you can do this, God will help you; don't give up, we went through it too and survived; your father doesn't hate you and hasn't abandoned you, he's disciplining you because he loves and accepts you. This is what a good mother does.
+
+It has the same tone as the mother of the seven martyrs in the book of Machabees, who encouraged them with her last words to give glory to God through their deaths. Especially chapters eleven and twelve. Near the end of eleven, after the names are exhausted, there's a short list of heroic deeds, followed by "women received their dead by resurrection," followed by a short list of martyrdoms. That woman was especially Mary receiving Jesus back and then witnessing the early Church being slaughtered.
+
+### It has a reverse curse of excellency
+
+The original Greek is some of the best Greek you'll ever read. The Latin translation is some of the most beautiful Latin you'll ever read. The English translation is maybe the best letter in the entire RSVCE2. The reading of it by John Rhys-Davies is definitely the best out of the entire Truth and Life dramatized audio New Testament.
+
+It's almost like grace follows this letter wherever it goes. Which is exactly what you'd expect of Mary wrote it, since she is overflowing with grace and was since the moment of her Immaculate Conception.
+
+### It's bold in its warnings
+
+Out of all warnings in the New Testament, apart from Jesus, every author is at least a little restrained in warning of the dangers of sinning. This is because sinners are aware that as we judge so will we be judged, so although St. Peter and St. Paul and the other authors warned of the punishments of sin, they were gentle about it, and quickly moved on to the mercy of God.
+
+But Mary, who never sinned once, did not hold back. Hebrews is very, very stark several times in talking about what will happen to those who are lost forever, and even opines that perhaps the reader will be one of them around chapter six. Yet she didn't exclude herself from the possibility of apostasy, knowing that the higher you are, the harder you fall.
+
+### The moral lesson
+
+Someone asked me once, why does it matter who it is, or whether it's Mary? I didn't have an answer, but came up with one on the spot: if Mary wrote it, and especially if she wrote it as her dying exhortation to all Christians facing the flaming sword of the garden of Eden and shying away, then this entire letter is an instruction manual to teach mothers how to encourage their children not to be afraid of their fathers, but rather to love and obey them, trusting that their fathers only want what's best for them.
+
+
+### FIXME TODO remove these notes
+
+mary wrote Hebrews
+
+i vs we
+
+"obey YOUR leaders" why not us?
+also leaders means spiritual leaders
+
+"WE desire" apostles sure but also holy spirit & mary
+"full assurance of faith" is literally grow up
+
+"Abraham considered god could raise him from the dead"
+
+Hebrews 4:1 "let us fear lest any of you be judged to have failed to reach it"
+
+Hebrews 13:18 "pray for us for we are sure we have a clear conscience"
+
+Hebrews 12 reads like a maternal exhortation
+
+Hebrews 1 reads like dont draw back
+
+Hebrews 6 reads like grow up and dont fall away
+
+no woman can teach
+but mary taught jesus the scriptures
+where did he get these stories?
+
+she taught Paul
+
+Hebrews 6 and 10 strong wording not fall away
+
+paul talks about birth and growth and rebirthing
+seems like mary taught paul
+
+why no introduction
+- too hard to explain
+- too hard to believe
+- too distracting
+- too scandalous
+
+reverse curse litereary excellence
+
+eastern churches assumed paul wrote it
+they're lazy thinkers (later split as orthodox)
+they probably just assumed it by the similarities
+
+no genre
+
+freely quote from scripture without citations
+bc the people knew
+
+knew old testament better than anyone
+taught jesus
+he preferred to learn everything the natural way
+they already tried to accuse him of sorcery
+if he didn't learn the natural way it would be PROOF
+
+paul romans greet mary who has worked hard among you
+its just THE mary, no surname, obviously mother of god
+Hebrews says those who come from Italy send you greetings
+
+author uses male verb
+holy spirit co authored
+
+council of trent says paul
+BUT it would have been universally accepted
+and the catholic encyc of 1912 wouldn't have debated
+
+whats the benefit?
+how to be a better mother (moral lesson)
+
+how did it know enoch didn't die?
+best explained by mary knowing sinlessness personally
+
+Why was it one of Paul's students? Why not one of his teachers? Or someone with a common teacher?
+
+Maybe God waited to reveal the author of Hebrews as Mary to make sure it was understood by someone who didn't have a radical feminist agenda, who would misuse this information to further the kingdom of the dragon.
+
+
+when Hebrews 11 trails off into descriptions of saints,
+it seems to be split in half by women received their dead by resurrection.
+before this, it lists the heroic feats and rewards and help of the OT saints.
+after this, it seems to list the martyrdoms of the apostles and NT saints.
+not that the list isn't about OT saints, but it also seems true of NT saints.
+
+
+## The Father of Judas
+
+The Bible says almost nothing about Judas,
+except that he betrayed Jesus,
+and was a thief who stole from the poor,
+and a few other small details.
+
+I think we do know who his father is,
+and I think knowing this can be helpful to us,
+by teaching us some important moral lessons.
+
+The only time the father of Judas is mentioned
+is in the Gospel of John,
+where he is mentioned three times.
+Twice John calls him Judas the son of Simon Iscariot,
+and once John calls him Judas Iscariot, son of Simon.
+
+It's odd that John is the only one who mentions this.
+
+The gospel authors had a habit of not mentioning
+the names of anyone who is still alive.
+
+John's gospel is the only one who names
+the disciple who cut off the ear of a servant
+in the Garden of Gethsemane,
+and says it was Simon Peter.
+This is because he waited until Peter was dead
+before writing that down.
+
+John mentions no other Simon, only Simon Peter.
+And he makes a point of it to call him Simon Peter,
+and not just Simon or Peter, but always Simon Peter.
+
+He also goes out of his way to introduce the people
+that he writes about, such as describing who Mary
+or Martha or Lazarus is, after first mentioning them.
+
+So when he mentions Simon Iscariot with no introduction,
+it seems it's because he already did introduce him:
+it's the former name of Simon Peter,
+before Jesus gave him the last name Peter.
+
+This would explain a lot.
+
+We already know that St. Peter had a wife,
+though the Bible doesn't mention her at all,
+only that he had one, and has a mother-in-law.
+
+We also know that Simon was a fisherman,
+from Bethsaida, partners with Zebedee,
+who was the father of James and John.
+
+Given the fact that John arrived at the empty tomb
+sooner than Peter, shows that Peter was older than John,
+so probably Peter was the same age as Zebedee,
+and old enough to be the father of James and John,
+young men who helped their father's fishing business.
+
+If Simon was married and at least 40 years old,
+then he probably had a son.
+
+All we know about Judas, besides his betrayal,
+was that he was one of the twelve Apostles,
+and that he had a habit of very evil sins,
+namely, stealing money from the poor's alms.
+
+That already is no small sin,
+but he added to it the sin of scandal,
+since he caused other Apostles to resent Jesus
+for accepting the expensive perfume annointing,
+all while lying about his intentions.
+
+One thing to learn from that story
+is that Jesus did not accuse Judas of lying,
+but answered him as if he was sincere,
+even though he knew his secret intentions.
+We should treat others in the same way.
+
+We also know that when Simon first meets Jesus,
+when Jesus gave Peter and his fellow fishermen
+the miraculous catch of fish,
+the first thing Simon said to Jesus was
+"depart from me oh Lord, for I am a sinful man."
+He acknowledges that Jesus is from God,
+and honestly acknowledges his own sinfulness.
+
+While this is a good lesson of how to be humble,
+it also shows the state of Simon Peter's heart.
+He shows a kind of sorrow for his sins
+that usually only comes after we finally see
+all the problems that our sins bring with them.
+
+This was before Jesus gave him the name Peter,
+so he was still just Simon. Or Simon Iscariot.
+
+We also know that Simon was from Bethsaida,
+yet currently lived in Capernaum with Andrew.
+
+The rest of this are my guesses.
+
+My guess is that Simon previously lived in Bethsaida,
+had the last name Iscariot, got married, and they had Judas.
+
+There, Simon probably fell into many serious sins,
+and it ruined his reputation and career.
+His wife probably died, and Simon was heartbroken
+and probably saw it as a punishment from God for his sins.
+
+So he moved to Capernaum with Judas,
+met Zebedee, a devout man and father of two Saints,
+and became a fisherman and partnered up with Zebedee,
+who did not look at Simon's past sins with scorn.
+
+Meanwhile, Judas was not mentioned as a fisherman.
+He likely did not learn the same painful lessons
+that his father Simon had to learn the hard way.
+So Judas was still full of sin and love for sin.
+
+Judas was old enough to become an Apostle,
+so he was at least old enough to fish,
+but we don't hear that he did any job at all,
+only that he used to steal money from the poor.
+
+In other words, Judas was the son of Simon's former life,
+the son of Simon Iscariot, the Simon who wasn't yet sorry,
+and not the son of Simon Peter, the Simon who Jesus named,
+the Simon who had learned that sin is never worth it.
+
+It would make sense that Simon tried to correct Judas,
+and set his morals on the same good path he found,
+but that he didn't quite know where that path was,
+since Simon was not necessarily a religious man.
+So the best he could do was be a typical father,
+warning and admonishing Judas as best as he knew how.
+
+Then, Jesus met Simon, gave him a new last name, Peter,
+to show that he was throwing away Simon's old life,
+with all its sins and failures, for a fresh start.
+
+And as Simon learned good morals from Jesus,
+Simon probably assumed Judas was learning just as much,
+but Judas, being foolish, loved his sins til the end.
+
+If all of this is true, it teaches us a few things.
+
+First, Jesus overlooks our past mistakes.
+He overlooked Simon living a sinful life.
+He overlooked Simon failing to raise a good son.
+He overlooked Judas being a constant thief.
+He always gave more chances and new chances.
+He sees the good in us no matter how evil we've been.
+He wants to bring that good out of us because he loves us.
+
+Second, it shows that parents all make mistakes.
+The letter of James says, "we all make many mistakes."
+If we try to find blame, we will go all the way back
+to Adam and Eve in the Garden of Eden.
+We cannot blame our parents for our mistakes and sins,
+just as Jesus did not blame Simon for the sins of Judas,
+but accepted Simon despite raising Judas with bad morals.
+
+Third, it teaches us to learn from our parents,
+because often times the lessons they are teaching us
+were learned through lots of pain and loss.
+If we learn from them, we may avoid the same pain and loss.
+It's true that God can turn all pain and loss to spiritual profit,
+for ourselves and for others, if we bear it patiently.
+But God is good, and wants good for us. Pain is the exception.
+It's true that some souls are meant to take on a lot more pain,
+copying Jesus in the way of the cross to save many souls,
+like the martyrs,
+but that is not the path God has chosen for everyone.
+
+Fourth, it teaches us that we should wait to have children
+until we are sure that we can raise them to be good.
+Many of us had children before we knew God or Jesus,
+and so God forgives us and helps us correct their path,
+like what happened with St. Augustine and his son.
+But countless people love sin and live in sin without sorrow,
+and have children, and raise those children to be very bad.
+This is very sad and very avoidable.
+
+Also, parents need to make little sacrifices
+to purchase grace for their children,
+in the same way they save up money
+to give their children when they move out.
+Job did this by offering a sacrifice every morning
+for each of his adult children, just in case
+they had sinned in their hearts.
+Out of all the atheists and non-Catholics I talked to,
+many said they stopped believing when they were kids,
+and also that their parents were full of sins at the time.
+Even if a parent says all the right words to their children,
+and hides the bad example of their sins from their children,
+if they sin a lot, or don't endure any suffering in grace,
+their children will grow up to be very confused, lost, and sinful.
+On the other hand, it seems that great suffering in grace
+can make up for the lack of thorough teaching, and produce very good hearts.
+
+Also, do not let any of this lead you to conspiracy theories,
+or to think that the Catholic Church is evil,
+or that the Pope is the antichrist or anything evil like that.
+No, Judas being the son of Simon by nature
+has nothing to do with Simon being chosen as Pope.
+The gospel of John talks very much about parenthood,
+saying that to be a true child, you must do your parent's will.
+Judas did not do Simon Peter's will. He was Simon Iscariot's son, not Simon Peter's son.
+
 
 ## Morals and Doctrine (TODO)
 
@@ -1887,6 +2242,20 @@ afflictions, trials, and sufferings of life. God, life, nature, and all
 reality tells us we have to push forward to grow; Mary and the Holy
 Spirit tell us we can make it through and it won't be too difficult even
 when it seems unbearable.
+
+## Humor
+
+There is so much evil humor in the world, probably most of it. And throughout the Bible, there is very little humor, and none that I'm aware of by Jesus himself. But does this mean God doesn't have a sense of humor?
+
+There is a very good, holy, and wholesome type of humor, and it very literally is God's humor, and it's called play on words. Since the Word of God is divine, then words are to some extent also divine. This is partly why the devil's tactics from the Garden of Eden until now has been to redefine and misuse words to confuse and deceive people.
+
+Wordplay is literally playing with an aspect of the divine, which is why it's the fuel behind dad jokes. The modern hatred of dad jokes is absolutely unjustified and unreasonable, and I've always found that hatred confusing and now I see why it's evil: dad jokes are a part of the paternal nature of God the Father. It's literally the father playfully wrestling with the son!
+
+Probably the first ever "dad joke" was when the Son said his words words, "I am the Son," and the Father probably said "Hi the Son, I'm Dad." Get it? Like "I'm hungry; hi hungry I'm dad"? Ha!
+
+That's why the devil has planted deep seeds into society of the hatred of dad jokes, because he wants to convince people to have a much more evil and impure sense of humor, rather than the wholesome sense of humor that comes from the Father.
+
+Dad jokes and similar word play need to come back in style.
 
 # A Brief Defense of Catholicism
 

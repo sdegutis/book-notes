@@ -695,6 +695,10 @@ All Scripture is God-breathed, or inspired by the Holy Spirit. We know that Mary
 
 The theory is more specifically that Mary and the Holy Spirit co-authored this letter. This resolves two difficulties. One is the use in chapter 11 of a masculine word in Greek, as the Holy Spirit used his own pronouns in that moment. The other is the fact that "we" is used interchangeably with "I".
 
+When evil spirits possess people, they not only influence their thoughts, but can control their words and actions, even going so far as to start and win a fight against several grown men. But we never think about what it means for the Holy Spirit to possess us. This is the main task of a Christian, to invite the Holy Spirit into your life, your heart and thoughts and plans and actions, more and more, so that you can do the will of God more and more perfectly, within the context of your life. This is precisely what Mary did to its ultimate perfection. Thus St. Louis de Montfort writes that she has no other spirit than the Holy Spirit, not that she didn't have a soul, but that her every thought, word, and action, was inspired and moved by nothing other than the Holy Spirit.
+
+From this perspective, it's not difficult to imagine that she was "possessed" by the Holy Spirit so perfectly, that He was able to write to all Christians through her. Paul was able to recognize the words of the Spirit flowing through his pen. And John was so inspired while writing the Book of Revelation, that in many places, he began to write the words of the Lord with no transition from writing his own words. So it should be no difficulty to imagine that the Mother of God should be able to *channel* the words of the Holy Spirit, her divine spouse.
+
 ### It's clearly a maternal exhortation
 
 The entire letter is filled with the same messages: don't draw back, keep pushing forward; you can do this, God will help you; don't give up, we went through it too and survived; your father doesn't hate you and hasn't abandoned you, he's disciplining you because he loves and accepts you. This is what a good mother does.

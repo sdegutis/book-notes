@@ -54,7 +54,7 @@ and a half files. I'll do my best to make it as smooth a read as
 possible, but please be forgiving if it's not as polished as you'd
 hoped. It's the best I can do for now, as I'm writing on borrowed time.
 
-\@gen.z.bible.stories\
+@gen.z.bible.stories
 Feast of the Most Holy Name of Jesus, 2025
 
 # Old
@@ -198,7 +198,7 @@ objections we receive:
 
 *It's intolerant.* No, we just won't be bullied into lying.
 
-*It's not the oldest religion.* That *you* know of\... dun dun *dunnn*
+*It's not the oldest religion.* That *you* know of... dun dun *dunnn*
 
 *Miracles are impossible.* God can suspend laws of nature.
 
@@ -218,7 +218,7 @@ objections we receive:
 
 *No vain repetition.* Jesus repeated his same prayer 3x.
 
-*The Rosary is necromancy.* What? Are\... are you *okay*?
+*The Rosary is necromancy.* What? Are... are you *okay*?
 
 *Call no man father.* Paul calls the *man* Abraham *our father*.
 
@@ -483,28 +483,28 @@ form.
 ## True Death
 
 You have to understand that your life in the kingdom of Adam is over.
-It\'s dead. You have no more possibility of happiness within it.
-There\'s nothing new it can offer you, you\'ve tried it all, and it was
-all pointless. The kingdom of Adam is doomed, it\'s failing, it\'s
+It's dead. You have no more possibility of happiness within it.
+There's nothing new it can offer you, you've tried it all, and it was
+all pointless. The kingdom of Adam is doomed, it's failing, it's
 dying. And if you remain tied to it, you will perish with it. Loosen
 your ties to it. Be attached to nothing and no one within it.
 
 Expect that you are already dead. Your life in Adam is already over. You
 have nothing left to look forward to within it except your death. Your
-life within Jesus is now beginning, but it hasn\'t fully begun yet.
-You\'re a seed planted within the garden of gethsemane, in the tomb next
-to Golgotha. You are still dying to Adam, and although you\'re not yet
+life within Jesus is now beginning, but it hasn't fully begun yet.
+You're a seed planted within the garden of gethsemane, in the tomb next
+to Golgotha. You are still dying to Adam, and although you're not yet
 born into the kingdom of Jesus, your life is just as alive as a seed is
 before it sprouts above ground.
 
 There is no more happiness left for you in this life. You have nothing
-left to expect except your death. Every moment you\'re not yet dead is a
-moment you must use to ensure you don\'t fall back into the kingdom of
+left to expect except your death. Every moment you're not yet dead is a
+moment you must use to ensure you don't fall back into the kingdom of
 Adam and try to live for yourself, but rather die to all your Adamic
-wants and desires. It\'s also useful for helping others here to die to
+wants and desires. It's also useful for helping others here to die to
 Adam and live to Christ.
 
-The two kingdoms are born of different principles. Adam\'s began with
+The two kingdoms are born of different principles. Adam's began with
 pleasure and ended with pain. Adam and Eve ate the fruit and began to
 decay. Their death was put off by one day by a meal of bread, wine, and
 lamb. It starts with pleasure and ends with pain. Having children begins
@@ -514,10 +514,10 @@ is fully of joyful times, but your last years are full of misery,
 loneliness, sadness, suffering, and death.
 
 The live of Christ is the opposite. It begins with pain and ends with
-pleasure. It begins with death and ends with life. It\'s what Adam and
+pleasure. It begins with death and ends with life. It's what Adam and
 Eve should have done but chose not to do. With a life full of pain and
 suffering, we purchase an eternal life overflowing with joy and peace.
-So this life must be full of pain and sadness. There\'s nothing else to
+So this life must be full of pain and sadness. There's nothing else to
 expect in this life.
 
 You will die in this life. There is no escaping death. You can only
@@ -526,10 +526,10 @@ decades, truly not much longer than a few more seconds, at the expense
 of your integrity? The one thing we truly own is our character, why
 throw it away for a few seconds of fleeting and false happiness?
 
-We don\'t get out of this alive. We have one chance, one shot to do the
+We don't get out of this alive. We have one chance, one shot to do the
 right thing, at any and all costs. The highest goal in life must be to
 figure out what the right thing is, and put everything we have towards
-actually accomplishing it. There\'s no other purpose for anything we
+actually accomplishing it. There's no other purpose for anything we
 have, whether money, reputation, health, time, relationships, or
 anything at all. Everything we are given is for the sake of fulfilling
 the mission God has given us at baptism for the sake of the kingdom of
@@ -542,7 +542,7 @@ You cannot make yourself happy. Only others can make you happy, and only
 with a concrete act borne out of love. This is why you cannot tickle
 yourself. When a parent gives a child some cake out of love, the child
 is happy because of the love, not the cake. When they want to feel happy
-again, if they try to eat the cake, they don\'t feel the happiness
+again, if they try to eat the cake, they don't feel the happiness
 anymore. When no one in life loves someone, he tries everything he can
 think of to make himself happy, but none of it works. All these things
 do is waste time and resources and make him more sad.
@@ -555,8 +555,8 @@ recreating what was lost or damaged. The Eucharist heals us and makes us
 whole again. It is stronger than death itself, and will restore us to
 life after we die.
 
-You may think there\'s no purpose in providing for yourself or taking
-care of your responsibilities, because you don\'t deserve anything good.
+You may think there's no purpose in providing for yourself or taking
+care of your responsibilities, because you don't deserve anything good.
 And that may very well be true. But God wants you to be prepared to take
 care of others, and that requires you to at least be clean, fed, and
 have enough sleep, as well as making sure the property you own that
@@ -572,16 +572,16 @@ Do not sin or you will go blind. All wrongdoing is sin. To believe that
 doing the wrong thing will result in the right thing requires a
 delusion.
 
-Willingly entering into a delusion is dangerous. Once you enter, you\'re
-now unaware that you\'re in the delusion, that you have believed a lie.
+Willingly entering into a delusion is dangerous. Once you enter, you're
+now unaware that you're in the delusion, that you have believed a lie.
 Once you lie to yourself, you can no longer perceive that you have lied
 to yourself. You only get vague hints of it here and there, when things
-don\'t quite match up to proper expectations, although it\'s not clear
+don't quite match up to proper expectations, although it's not clear
 why, and on paper, everything seems to be fine. At this point, intuition
 is the only reliable thing left, since reason has been abandoned.
 
 So do not sin. Do not willingly lie to yourself, for you may never find
-the escape from the lie you\'ve chosen over the truth. Smaller lies lead
+the escape from the lie you've chosen over the truth. Smaller lies lead
 to bigger lies, smaller wrongs lead to more serious sins.
 
 The blood of Christ can free us from this delusion, especially through
@@ -620,7 +620,7 @@ able to withstand the internal suffering.*
 withstand suffering at the next temptation.*
 
 *And I remember that, long ago, I was able to withstand far more
-suffering. And I had no difficulty with it. How far I\'ve fallen.*
+suffering. And I had no difficulty with it. How far I've fallen.*
 
 *But my motivation back then was love. I remember that clearly. I wanted
 to be a warrior for God, and I wanted to suffer everything for him.*
@@ -629,9 +629,9 @@ to be a warrior for God, and I wanted to suffer everything for him.*
 importantly, that it does not matter whether I am there or not. That
 would be a source of pain for me again.*
 
-*But rather, what matters right now is that I love God, even if it\'s
-the only two pennies I have, it\'s still 100% of what I have, and
-that\'s how he counts.*
+*But rather, what matters right now is that I love God, even if it's
+the only two pennies I have, it's still 100% of what I have, and
+that's how he counts.*
 
 *So I make a small intentional act. I say Jesus I love you, Jesus I
 trust in you. This starts me on that path, in that direction, away from
@@ -642,7 +642,7 @@ withstand suffering. So I ask him to give me the grace to withstand it
 without sin, and to push back all suffering as much as possible (lead us
 not into temptation comes to mind.)*
 
-*I sense a peace and stillness I haven\'t experienced in a while, not
+*I sense a peace and stillness I haven't experienced in a while, not
 since before the distractions overcame me again. (Whatever overcomes a
 man, to that he is enslaved.)*
 
@@ -655,7 +655,7 @@ us, looking to Jesus.)*
 *I remember that my own rules for myself were not imposed on me back
 when I followed them diligently, they were my choice, and I was right
 when I made them, and that they came from hard earned and painful
-lessons. (I remember that he\'s called the lawless one.)*
+lessons. (I remember that he's called the lawless one.)*
 
 ## Author of Hebrews
 
@@ -1928,7 +1928,7 @@ when two or three Saints agree on a specific moral, this makes a very
 strong argument that they're correct, especially when they're separated
 by time, place, and culture.
 
-It\'s inherently difficult to determine which teachings on faith or
+It's inherently difficult to determine which teachings on faith or
 morals is officially binding. There are several official ways of
 determining it, and many official sources, which include Scripture,
 Councils, *ex cathedra* statements, prayers officially inserted into the
@@ -2320,8 +2320,8 @@ Many people think prayer is worship. But the word pray literally just
 means to earnestly entreat, to beseech, or to ask. When we pray to God,
 it's a form of worship simply because he's God. The phrase "pray tell"
 still exists, though it's a bit archaic. Even in modern legal systems,
-we still use the phrase "\[I\] pray the court to grant \[some
-request\]."
+we still use the phrase "[I] pray the court to grant [some
+request]."
 
 Praying to the saints just means asking the saints to pray to God for
 us, to obtain grace for us. If they can hear us, and if they can pray
@@ -3687,7 +3687,7 @@ an algorithm, or the ability to weigh between choices, the demons
 inherently have the technical power to influence the randomness or
 choice towards one they prefer.
 
-It\'s fascinating that godless people never stop worshipping the golden
+It's fascinating that godless people never stop worshipping the golden
 calf. We create something with our own hands, and then bow down to it as
 if it's somehow greater than us. Artificial intelligence is just another
 false god in a long line of others that came and went.

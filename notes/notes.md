@@ -629,3 +629,9 @@ Hebrews
 	Mother of the 7.
 	Possessed by the Spirit.
 	Blood of Christ, Mother of God, Name of Jesus.
+
+
+God's justice. Don't panic when God lets people seem to get away with doing wrong to you. He will make them suffer. Either in this life or purgatory or hell. Suffering is inevitable justice. Paul suffered with joy. Jesus changes the effects of suffering for us. Like the good thief we still suffer but no longer blaspheme or fear God. Our suffering becomes redemptive for us and for others.
+
+No nihil obstat or imprimatur. Most priests and bishops will disagree with the morals and faith in this book. I dare say they are wrong. I only trust DDF on this now. So many books don't even ask for those two marks anymore. I'm in a canon law dispute with my bishop so he's absolutely not going to give me the marks or entertain the idea. Liberal and conservative priests are both right and both wrong. Liberals are right in saying we need to move on from old dead theological frameworks that worked in a different time and place. They are wrong in saying morals have changed of evolved. German church prime example. Conservative priests right in saying we must not change morals and must retain and restore the beauty of church life, which has become barren and desolate in the past 80 years. They are wrong in their arrogance and condescending ways towards those who are wrong. They are exclusive and overly harsh and fearful.
+

@@ -523,12 +523,12 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 Rough counts:
 
-| Answer | Count | Percent |
-| - | -: | -: |
-| Always | 65 | 44% |
-| Usually | 50 | 33% |
-| Sometimes | 30 | 20% |
-| Never | 5 | 3% |
+| Answer    | Count | Percent |
+| --------- | ----: | ------: |
+| Always    |    65 |     44% |
+| Usually   |    50 |     33% |
+| Sometimes |    30 |     20% |
+| Never     |     5 |      3% |
 
 
 Always wins! But again this could be selection bias and probably is. If a person does not feel worthy of respect at all or most of the time, they likely don't feel extroverted enough to participate in things.
@@ -607,13 +607,13 @@ Second, the wording was inconsistent in the redo. There's a big difference betwe
 
 ## Results
 
-| Answer | Votes |
-| - | - |
-| No! | 32 |
-| Unideal | 30 |
-| Fine | 112 |
-| Ideal! | 63 |
-| "I'm gay" | 12 |
+| Answer    | Votes |
+| --------- | ----- |
+| No!       | 32    |
+| Unideal   | 30    |
+| Fine      | 112   |
+| Ideal!    | 63    |
+| "I'm gay" | 12    |
 
 
 If we add "no" to "not ideal" (roughly 62) and "fine" to "ideal/preferred" (roughly 175) then it looks like a 1:3 ratio.
@@ -1147,13 +1147,13 @@ One or two priests have said I shouldn't work on Sundays and should find somethi
 
 Rough tally counts:
 
-| Answer | Votes | Percent |
-| - | - | - |
-| Never | 3 | 1% |
-| Rarely | 25 | 12% |
-| Often | 70 | 34% |
-| Usually | 90 | 44% |
-| Always | 15 | 7% |
+| Answer  | Votes | Percent |
+| ------- | ----- | ------- |
+| Never   | 3     | 1%      |
+| Rarely  | 25    | 12%     |
+| Often   | 70    | 34%     |
+| Usually | 90    | 44%     |
+| Always  | 15    | 7%      |
 
 
 Most of the Catholics coming out of Mass didn't see my sign, because an older man with a foreign accent, who came out early and stopped to talk with me, stood right in front of it and talked at me for about 5 whole minutes. He was very nice though, and oblivious, and supportive.
@@ -1435,12 +1435,12 @@ I didn't like how I worded it. It felt too wordy. I should have put Yes, Some, N
 
 The final tallies. Read below for discrepancies.
 
-| Answer | \# | % |
-| - | -: | -: |
-| Yes! | 100 | 63% |
-| Some topics | 17 | 11% |
-| Please STOP! | 24 | 15% |
-| Huh? | 18 | 11% |
+| Answer       |   \# |    % |
+| ------------ | ---: | ---: |
+| Yes!         |  100 |  63% |
+| Some topics  |   17 |  11% |
+| Please STOP! |   24 |  15% |
+| Huh?         |   18 |  11% |
 
 
 If we add the first two, it's about a three fourths approval rating! Not bad!
@@ -1537,12 +1537,12 @@ Eventually I chose the Polish name for my survey, but I think that *may* have be
 
 There were no Yes answers, as expected. But one person added a third No category.
 
-| Answer | \# | % |
-| - | -: | -: |
-| No | 32 | 54% |
-| No | 24 | 41% |
-| No | 1 | 2% |
-| Cat Drawing | 2 | 3% |
+| Answer      |   \# |    % |
+| ----------- | ---: | ---: |
+| No          |   32 |  54% |
+| No          |   24 |  41% |
+| No          |    1 |   2% |
+| Cat Drawing |    2 |   3% |
 
 
 It was fairly close, with 54% no and 41% no, with a few outliers for No and Cat Drawing.
@@ -1581,13 +1581,13 @@ I'm writing this the next morning, and it was too cold to take notes (when is sp
 
 ## Results
 
-| Answer | Votes |
-| - | - |
-| Yes | 26 |
-| No | 77 |
-| kind of | 4 |
-| i dont want it to be :( | 4 |
-| Raquel | 24 |
+| Answer                  | Votes |
+| ----------------------- | ----- |
+| Yes                     | 26    |
+| No                      | 77    |
+| kind of                 | 4     |
+| i dont want it to be :( | 4     |
+| Raquel                  | 24    |
 
 
 I actually counted them this time!
@@ -1640,12 +1640,12 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| No | 23 | 18% |
-| Kinda | 48 | 37% |
-| Very | 38 | 29% |
-| 10000% | 20 | 16% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| No     | 23  | 18% |
+| Kinda  | 48  | 37% |
+| Very   | 38  | 29% |
+| 10000% | 20  | 16% |
 
 
 No graffiti today, surprising! Nor any cat faces, or anything odd! Except one outlier between Kinda and Very, who kindly asked permission, and I said sure. But it wasn't counted in the table above.
@@ -1743,14 +1743,14 @@ But after an hour, it had almost no results or interactions. I think it was just
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| No | 75 | 65% |
-| Yes | 19 | 16% |
-| Sometimes | 19 | 16% |
-| Cat face | 1 | 1% |
-| Not Today | 1 | 1% |
-| With Jesus Christ No | 1 | 1% |
+| Answer               | \#  | %   |
+| -------------------- | --- | --- |
+| No                   | 75  | 65% |
+| Yes                  | 19  | 16% |
+| Sometimes            | 19  | 16% |
+| Cat face             | 1   | 1%  |
+| Not Today            | 1   | 1%  |
+| With Jesus Christ No | 1   | 1%  |
 
 
 Overall, about 2/3 feel generally hopeful, and 1/3 of people feel hopeless at least sometimes. As I'm writing this, it occurs to me that that's the same number of angels (one third) that fell from heaven. What a neat coincidence.
@@ -1803,14 +1803,14 @@ The Book of Love by Peter Gabriel
 
 In order from most popular to least:
 
-| Answer | \# | % |
-| - | - | - |
-| School | 70 | 27% |
-| Public | 46 | 18% |
-| N/A | 42 | 16% |
-| Mutuals | 37 | 14% |
-| App | 34 | 13% |
-| Work | 32 | 12% |
+| Answer  | \#  | %   |
+| ------- | --- | --- |
+| School  | 70  | 27% |
+| Public  | 46  | 18% |
+| N/A     | 42  | 16% |
+| Mutuals | 37  | 14% |
+| App     | 34  | 13% |
+| Work    | 32  | 12% |
 
 
 School won! It had more than twice as much as last place.
@@ -1965,10 +1965,10 @@ I'm still recovering from the trauma of being bullied and threatened, and losing
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 56 | 29% |
-| No | 140 | 71% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Yes    | 56  | 29% |
+| No     | 140 | 71% |
 
 
 Finally, another survey! I'm mostly recovered from the summer.
@@ -2029,13 +2029,13 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 ## Results
 
-| Answers | \# | % |
-| - | - | - |
-| 😍 | 57 | 61% |
-| 🙂 | 9 | 10% |
-| 😐 | 19 | 20% |
-| ☹️ | 3 | 3% |
-| 👿 | 5 | 5% |
+| Answers | \#  | %   |
+| ------- | --- | --- |
+| 😍       | 57  | 61% |
+| 🙂       | 9   | 10% |
+| 😐       | 19  | 20% |
+| ☹️       | 3   | 3%  |
+| 👿       | 5   | 5%  |
 
 
 There were much fewer results than there typically are. I think it's for two reasons.
@@ -2132,11 +2132,11 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 ## Results
 
-| Answers | \# | % |
-| - | - | - |
-| Men | 26 | 11% |
-| Women | 93 | 40% |
-| Same | 115 | 49% |
+| Answers | \#  | %   |
+| ------- | --- | --- |
+| Men     | 26  | 11% |
+| Women   | 93  | 40% |
+| Same    | 115 | 49% |
 
 
 People today did *not* know how to do tallies. So my counting them may not be 100% accurate. Especially for Same, I just gave up near the bottom.
@@ -2265,10 +2265,10 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 ## Results
 
-| Answers | \# | % |
-| - | - | - |
-| Innocent | 26 | 24% |
-| Guilty | 83 | 76% |
+| Answers  | \#  | %   |
+| -------- | --- | --- |
+| Innocent | 26  | 24% |
+| Guilty   | 83  | 76% |
 
 
 About 3/4 of people think she's Guilty, and about 1/4 of people say she's Innocent.
@@ -2321,10 +2321,10 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 ## Results
 
-| Answers | \# | % |
-| - | - | - |
-| Yes | 92 | 61% |
-| No | 58 | 39% |
+| Answers | \#  | %   |
+| ------- | --- | --- |
+| Yes     | 92  | 61% |
+| No      | 58  | 39% |
 
 
 About 2/3 of people say Yes, and only 1/3 say No.
@@ -2413,12 +2413,12 @@ Now that I think about it, I should have picked that one.
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 19 | 18% |
-| No | 14 | 13% |
-| Likely | 54 | 50% |
-| Doubtful | 21 | 19% |
+| Answer   | \#  | %   |
+| -------- | --- | --- |
+| Yes      | 19  | 18% |
+| No       | 14  | 13% |
+| Likely   | 54  | 50% |
+| Doubtful | 21  | 19% |
 
 
 ## Song of the Day
@@ -2449,10 +2449,10 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Good | 72 | 89% |
-| Bad | 9 | 11% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Good   | 72  | 89% |
+| Bad    | 9   | 11% |
 
 
 ## Song of the Day
@@ -2483,10 +2483,10 @@ We've almost all heard that phrase, but I wondered if it was true.
 
 ## Results
 
-|  | \# | % |
-| - | - | - |
+|              | \#  | %   |
+| ------------ | --- | --- |
 | Loved & Lost | 123 | 77% |
-| Never Loved | 37 | 23% |
+| Never Loved  | 37  | 23% |
 
 
 I had to clarify to several people that this question is *only* about romantic love.
@@ -2565,10 +2565,10 @@ It was in response to Shane Gillis saying on Saturday Night Live, "women dress l
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Offensive | 32 | 67% |
-| Allowed | 16 | 33% |
+| Answer    | \#  | %   |
+| --------- | --- | --- |
+| Offensive | 32  | 67% |
+| Allowed   | 16  | 33% |
 
 
 Many people said scoffed and said it's obvious. Most of them were women or visibly liberal men. But otherwise, it was evenly distributed by gender.
@@ -2665,10 +2665,10 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Real | 185 | 88% |
-| Fake | 25 | 12% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Real   | 185 | 88% |
+| Fake   | 25  | 12% |
 
 
 Wow, the *vast majority* believes in the supernatural! I honestly went into this thinking it would be the opposite.
@@ -2785,10 +2785,10 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Real | 45 | 64% |
-| Fake | 25 | 36% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Real   | 45  | 64% |
+| Fake   | 25  | 36% |
 
 
 About 2/3 think it's real, 1/3 thinks it's fake.
@@ -2837,11 +2837,11 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| No | 16 | 16% |
-| A little | 7 | 7% |
-| Significantly | 77 | 78% |
+| Answer        | \#  | %   |
+| ------------- | --- | --- |
+| No            | 16  | 16% |
+| A little      | 7   | 7%  |
+| Significantly | 77  | 78% |
 
 
 ## Demographics
@@ -2920,10 +2920,10 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 142 | %76 |
-| No | 46 | %24 |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Yes    | 142 | %76 |
+| No     | 46  | %24 |
 
 
 # Is anyone irredeemable?
@@ -2932,10 +2932,10 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 27 | 71% |
-| No | 11 | 29% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Yes    | 27  | 71% |
+| No     | 11  | 29% |
 
 
 I did not plan to do another survey today. I only came to Chicago to go to Mass. When I got there, it was already 3pm, and I had to leave by shortly before 5pm.
@@ -2960,11 +2960,11 @@ There was a discussion about whether redemption means being rehabilitated or pay
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 55 | 52% |
-| No | 39 | 37% |
-| Never will | 11 | 11% |
+| Answer     | \#  | %   |
+| ---------- | --- | --- |
+| Yes        | 55  | 52% |
+| No         | 39  | 37% |
+| Never will | 11  | 11% |
 
 
 ## Inspiration
@@ -3005,10 +3005,10 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 ## Results
 
-| Answer | \# | % |
-| - | - | - |
-| Yes | 52 | 83% |
-| No | 11 | 17% |
+| Answer | \#  | %   |
+| ------ | --- | --- |
+| Yes    | 52  | 83% |
+| No     | 11  | 17% |
 
 
 ## Discussions

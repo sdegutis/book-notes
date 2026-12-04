@@ -271,3 +271,6 @@ Am I to blindly trust scientists who have?
 Or that the government didn't lie and falsify data?
 It's been proven that the government has in the past.
 And our government has done very evil things, documented.
+
+Anyone who insists that English can't end with prepositions
+is just being performative at this point.

@@ -238,4 +238,23 @@ and those people do exactly what the woman wants.
 It seems that this is not different than casting a spell.
 The earliest instance seems to be Eve convincing Adam to eat the fruit.
 
+It seems that leftism, liberalism, Democrats,
+are Eve's blind and foolish paradise on earth.
+Hence its complete abolition of rules, misandry,
+love of magic, and compassion for the poor.
 
+Likewise, rightism, conservatism, Republicans,
+are Adam's unjust kingdom in response to Eve.
+Hence its love of aggression, love of rules,
+aversion to any and all change, and misogyny.
+
+Mary had the moon under her feet.
+This is my main reason for doubting the moon landing.
+It's as if proud humanity really said
+"we did it, we walked on a part of heaven."
+I haven't look at the scientific data myself,
+nor am I educated enough to examine it personally.
+Am I to blindly trust scientists who have?
+Or that the government didn't lie and falsify data?
+It's been proven that the government has in the past.
+And our government has done very evil things, documented.

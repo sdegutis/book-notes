@@ -219,3 +219,23 @@ Those whose talents are wasted in this life,
 God will make sure that their talents
 can be discovered and utilized well
 in the next life.
+
+
+Feminism wants men to really *listen* to women.
+But what does that mean? What are they really upset about?
+That, even though they're heard, action isn't being taken.
+And what action? Change. They want to effect change.
+In a marriage, they want to change the husband.
+In politics, they want to change the law.
+In social life, they want to change public opinion or morality.
+In religion, they want to change the morals and truths.
+
+In older English, the world spell just meant story.
+Protestants always explain that Gospel meant Good Story.
+I've seen countless people convinced of a woman's story,
+especially when the woman paints herself as a victim,
+and those people do exactly what the woman wants.
+It seems that this is not different than casting a spell.
+The earliest instance seems to be Eve convincing Adam to eat the fruit.
+
+

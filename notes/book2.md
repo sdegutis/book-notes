@@ -238,6 +238,19 @@ and those people do exactly what the woman wants.
 It seems that this is not different than casting a spell.
 The earliest instance seems to be Eve convincing Adam to eat the fruit.
 
+Feminists also want men to lower their voices,
+so that the voices of women can be heard and elevated,
+with the ostensible aim of reaching true equality.
+But this is exactly what Adam did wrong.
+
+There are two types of authority, doctrinal and disciplinary.
+In other words, authority of truth, and authority of rules.
+Adam primarily was given the first, as a prophet,
+but also seemed to be given authority of rules as a king.
+And as a priest, he should have offered up his life to God,
+being willing to suffer every torment rather than disobey God,
+even to the point of death.
+
 It seems that leftism, liberalism, Democrats,
 are Eve's blind and foolish paradise on earth.
 Hence its complete abolition of rules, misandry,

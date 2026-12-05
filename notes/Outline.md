@@ -543,13 +543,6 @@ I don't wear plastic but not for the environment.
 > 	Allison Reynolds  
 > 	   The Breakfast Club
 
-**Fairy Tales**  
-> In the beginning was the Word.  
->   That word was I am.  
-> The second word was “Hi I am, I am dad.”  
->   Thus, the first dad joke.  
-> 			Genesis 1:26
-
 **Man and Woman**  
 > And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word “love” means, except beauty, obligation, sentimentality, fear.  
 > 	Andre  
@@ -559,10 +552,6 @@ I don't wear plastic but not for the environment.
 > When life gives you lemons, don't make lemonade... make life take the lemons back\! Get mad\! I don't want your damn lemons\! What am I supposed to do with these?— Demand to see Life's manager\! Make Life rue the day it thought it could give Cave Johnson lemons\! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons\! I'm gonna get my engineers to invent a combustible lemon that burns your house down\!  
 > 	Cave Johnson  
 > 	   Portal 2
-
-**Paradise Unearned**  
-> Give a man a fish and you feed him for a day. Don't teach a man to fish, and you feed yourself. He's a grown man, fishing's not that hard.  
-> 		Ron Swanson
 
 **Lucifer of Liege**  
 > He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious...  
@@ -588,9 +577,6 @@ I don't wear plastic but not for the environment.
 > Life is pain, Highness. Anyone who says differently is selling something.  
 > 	Dread Pirate Roberts
 
-I’m praying for rain. I’m praying for tidal waves. I want to see the ground give way. I want to watch it all go down.  
-	Maynard James Keenan
-
 > He punched a hole in the moon for me.  
 > 	Ramona Flowers
 
@@ -604,9 +590,6 @@ I’m praying for rain. I’m praying for tidal waves. I want to see the ground 
 > It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business.  
 > 			David Bowie
 
-> None of you seem to understand. I'm not locked in here with you. You're locked in here with me.  
-> 			Rorschach
-
 > Hell's waking up every day and not even knowing why you're here.  
 > 		Marv
 
@@ -615,10 +598,6 @@ I’m praying for rain. I’m praying for tidal waves. I want to see the ground 
 
 > Your boo's mean nothing, I've seen what makes you cheer.  
 > 		Rick Sanchez
-
-> Every choice you've made in life, every step you've taken, has led you to this moment. So tell me, are you ready to become the man you've always been?  
-> 		@SideQuestz  
-> 	to William né Tyler
 
 > Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter.  
 > 		Adam Chmielowski
@@ -631,9 +610,6 @@ I’m praying for rain. I’m praying for tidal waves. I want to see the ground 
 
 > The inner machinations of my mind are an enigma.  
 > 	Patrick Star
-
-> How is it possible that kids that are this young would sound so good? I'm not naming names, but some professional orchestras don't sound half this good.  
-> 			Ben Folds
 
 > Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with liars?  
 >      Charlton Heston's Thomas More
@@ -785,3 +761,8 @@ We will likely have that happen again, the end of feminism seems soon.
 I have no guess what the mortal wound or its healing means.
 The mortal wound was on a head which probably means one in Cain's tree.
 Maybe it's Adam? He's one of the seven heads, technically, right?
+
+In the beginning was the Word.  
+  That word was I am.  
+The second word was “Hi I am, I am dad.”  
+  Thus, the first dad joke.  

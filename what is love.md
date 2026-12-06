@@ -3084,13 +3084,41 @@ TODO
 - Makes me want to get a job, already put my resume together.
 - Every guy manly, but physical touch from a woman, even on the forehead, melts.
 
-## Evil Sophia
+## The evil girl (Sophia)
 
 TODO
 
-## Good Sophia
+## The good girl (Sophia)
 
 TODO
+
+## The homeless tent man
+
+I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
+
+I talked to him once, and he brought up God, but had very odd beliefs about God and religion. I found this to be true with nearly every homeless person I met, and nearly every drug addict I met, with some people being both.
+
+## The wandering homeless girl (Amber)
+
+
+
+## The chess player
+
+A homeless man came up to me while I was doing a survey and living in Chicago, and asked if I wanted to play chess. I told him I couldn't now, but later. I didn't know if I'd see him again, but I found it an odd offer.
+
+Later that night, he came up to me in death alley and asked again, and I said yes. He pulled a chess set out of a baggy out of his backpack, and we played chess and it was fun. I don't remember who won, but I remember we seemed evenly matched. I offered him a beer, which he accepted.
+
+He came to me a few more times, and we played chess a few more times, sometimes at night, sometimes in the day. He said he used to teach, I forgot if he said in general as a teacher or just teaching chess. He asked if I smoked or did any drugs and I said no, which he found surprising, given he knew I was homeless.
+
+The next time I saw his chessboard was in the Taco Bell. Someone who loitered there often, he offered to play chess with me, after seeing me there a few times. But it was the homeless man's chess board. I only played with him once. I think I asked where he got the board, and I think he lied.
+
+The next time I saw the homeless man, he didn't have a chess board. I think he told some story about losing it or forgetting it, but I think it was stolen from him. I offered to buy him a new one. I only saw him once or twice after that, but I had forgotten to buy him the new chess set. I never saw him again.
+
+## The prostitute
+
+I only saw her a few times during the summer when I lived in Chicago. Maybe twice. The first time I saw her, she was with a man and I didn't know she was a hooker. They sat down next to me, and she told me they were together. They were sitting down in death alley, and it was late at night. I offered them a beer and they declined, saying beer does nothing to them now, and they proceeded to smoke crack out of a crack pipe. I immediately got up and left.
+
+Later, probably another night, she came up to me again and asked for money. I told her I only had $5 on me, and she offered sexual acts for it. I told her I was only looking for love, not sex, and suggested she would be happier if she found true love. I asked if she believed in true love like in the fairy tales, and she said no. I told her I could get sex for free if I wanted, and she scoffed, saying what she has to offer is far better than free sex. She eventually left when she realized I wasn't going to pay for sex.
 
 ## The poetry girl
 
@@ -3182,7 +3210,7 @@ Anyway, we talked a bit, and I got her number. I called her the “evangelist ki
 
 After I posted that article, her friend “D” commented on it, back when this website had comments.
 
-We texted a few times, she said she was likely autistic, and I asked her quite a lot about that, but I don’t remember much else we talked about. I do remember that one time I tried to impress her by telling her about a piano song I was learning.
+We texted a few times, she said she was likely autistic, and I asked her quite a lot about that, but I don’t remember much else we talked about. I do remember one time I tried to impress her by telling her about a piano song I was learning.
 
 I tried to ask her out on a date but she said that I’m not her type. I asked if she wanted to just hang out, and she said she had moved for work.
 

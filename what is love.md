@@ -916,11 +916,11 @@ I *almost* want to do two separate canvases, one that’s meant to be realistic,
 This is what I’m thinking so far:
 
 > COLLABORATIVE ART  
------------------------------------------  
-Can strangers draw a woman  
-with 3 simple strokes each?  
------------------------------------------  
-Social Experiment, until 6pm
+> \----------------------------------  
+> Can strangers draw a woman  
+> with 3 simple strokes each?  
+> \----------------------------------  
+> Social Experiment, until 6pm
 
 ## Bonus content: Catholic Survey
 

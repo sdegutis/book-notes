@@ -3054,9 +3054,19 @@ Then for her to text like this out of nowhere, it was just the nail in the coffi
 
 Over the past year, I’ve met many people, and some of them I’ve texted with. I’ve deleted all their numbers.
 
-## The philosopher girl (Nina)
+## The philosopher girl
 
-TODO
+She was the first person I met. I didn't realize she was an SAIC student. I had sat down with a sign, one of my very first signs, at the end of the summer of 2025, which said "will debate theology for a nickel." She was one of only two people to come up to me. We had a long conversation, probably 20 minutes, halfway through which she stopped bending over and sat down next to me. She was naming philosophers I'd never heard of, and I was naming ones she'd never heard of, and we talked about many topics. She told me her heart longs to find ways to help other people.
+
+I saw her a few more times. One of them I remember vividly. It was a cold December day, and she showed me a paper she had written and printed and was going to show one of her professors she was going to have coffee with. We talked about the nature of communication, and of relationships.
+
+There was one point in that conversation where it was a perfect opportunity for me to smoothly relate the conversation to her and ask her to get coffee, so I did. Immediately after that, a large truck blared its horn for a solid 15 seconds, so loudly that we couldn't hear each other and had to stand there in awkwardness, laughing together at the perfectly awful timing.
+
+When we could talk again, she asked why I was firm on being celibate. I told her one of my reasons is because I want to make sure that the person I'm with is with me for *me*, because they actually enjoy my company, and that they're not just using me selfishly. She insisted it's entirely possible for a person to want to be with you physically and yet not selfishly. I said there were other reasons, too, such as wanting to follow the ideal of Joseph and Mary, the parents of Jesus, who were celibate their whole lives. She said, "you're still trying to be virtuous?" with palpable disappointment.
+
+She saw me again during my Looking For My Soul Mate experiment, and she's the one who told me that it seems I'm looking for a female version of myself. I think, in retrospect, I might have been, but more so I was looking for my Marla Singer.
+
+I saw this same girl one night when I was laying down to sleep on the sidewalk a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. I've never seen or heard from her again.
 
 ## The hopeful girl (Angie)
 
@@ -3247,6 +3257,18 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 ## The gym bro
 
 A young Mexican Catholic man and gym bro. He still has my number but hasn’t texted me in a long time. He doesn’t really belong on this list. He’s a genuine guy, a good guy. But he’s the only person who still has my number and still might text me one day.
+
+## Quake Live players
+
+Halfway through my homeless experiment in Chicago, I got so bored that I looked up what old games I had on my computer, and found Quake Live. I had forgotten entirely about this, having last played it over a decade ago.
+
+I'm not very good at video games anymore, not like I used to be anyway. The Chicago servers were filled with people who had been playing for decades, some of them with no break. So most of that time was spent dying within seconds of spawning.
+
+So I had to find ways to entertain myself in unorthodox ways. One of them was renaming myself to "a friendly turtle", crouch-walking everywhere, and just not shooting anyone, instead typing in the chat things like "hi! im a frindly turlt! plz dont hurt me mister :)" Surprisingly, half the players *didn't* shoot me! A few of them even began to protect me, hovering around me and shooting players who were near me. But most of them just used me for free kills, seemingly obsessed with a number on a screen.
+
+During this time, I met so many interesting people, like drunken_brewmaster, Nice Beaver (now Spirited Beaver), Huaza, Throngler, 275 Mangere, and more. I got to know some of them pretty well, playing Quake a significant portion of my days off. Beaver would often spectate me without me even knowing, and give me helpful tips from the chat. Several of them said I was improving at the game unusually quickly. Many of them talked with me about their lives and beliefs about life, and I found out many of them are old and retired, many of them are politically liberal or even communistic, some of them are young and getting into an old game, some of them love AI, some hate it. Some of them grew to hate me because I chatted too much, some because of my shenanigans.
+
+For example, to entertain myself, I would leave the match and spectate just before dying to one of them, and rejoin immediately, which infuriated some of them, including an admin who banned me for a few months due to it. One day I found a glitch to force specific-weapon-only against everyone's will, and we had some great matches like nades-only-Aerowalk and mines-only-Bloodrun. Even the owner of the server joined for a few of these matches. But I overused it and he had to disable that plugin.
 
 ## The girl from the story
 

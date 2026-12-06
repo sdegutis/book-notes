@@ -538,87 +538,22 @@ I don't wear plastic but not for the environment.
 
 # Quotes
 
-**Prologue**  
-> When you grow up, your heart dies.  
-> 	Allison Reynolds  
-> 	   The Breakfast Club
 
-**Man and Woman**  
-> And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word “love” means, except beauty, obligation, sentimentality, fear.  
-> 	Andre  
->        My Dinner with Andre
 
-**Free Will**  
-> When life gives you lemons, don't make lemonade... make life take the lemons back\! Get mad\! I don't want your damn lemons\! What am I supposed to do with these?— Demand to see Life's manager\! Make Life rue the day it thought it could give Cave Johnson lemons\! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons\! I'm gonna get my engineers to invent a combustible lemon that burns your house down\!  
-> 	Cave Johnson  
-> 	   Portal 2
 
-**Lucifer of Liege**  
-> He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious...  
-> 		@SailaUnderscore
 
-**Free Bliss**  
 > You can have my isolation. You can have the hate that it brings. You can have my absence of faith. You can have my everything. Help me, you tear down my reason.  
 > 	Michael Reznor
 
-**Non Sequitur**  
-> Without pain, without sacrifice, we would have nothing.  
-> 	Tyler Durden
 
-**Body Politic**  
-> Political power grows out of the barrel of a gun.  
-> 	Mao Zedong
 
-**The Dragon and God**  
-> Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that.  
-> 	    GLaDOS
 
-**Dying on a Hill?**  
-> Life is pain, Highness. Anyone who says differently is selling something.  
-> 	Dread Pirate Roberts
 
-> He punched a hole in the moon for me.  
-> 	Ramona Flowers
 
-> I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things.  
-> 			Donnie Darko
 
-> But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something.  
-> 	Andre  
-> 		My Dinner with Andre
 
-> It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business.  
-> 			David Bowie
 
-> Hell's waking up every day and not even knowing why you're here.  
-> 		Marv
 
-> It's gonna be okay\! Or it's not, I don't know.  
-> 	Good Luck, Have Fun, Don’t Die
-
-> Your boo's mean nothing, I've seen what makes you cheer.  
-> 		Rick Sanchez
-
-> Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter.  
-> 		Adam Chmielowski
-
-> There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work.  
-> 		Jacob Collier
-
-> I guess some people are just born with tragedy in their blood.  
-> 	    Richard Kelly
-
-> The inner machinations of my mind are an enigma.  
-> 	Patrick Star
-
-> Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with liars?  
->      Charlton Heston's Thomas More
-
-> Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness.  
-> 	Butters, South Park
-
-> “This might sound crazy, but *AHHHHHHH\!\!\!\!\!\!*”  
-> 	Norm MacDonald
 
 Slay the dragon, Save the world  
    Win the princess, Kiss the girl

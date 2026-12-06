@@ -59,7 +59,7 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 *12/05/2026*
 
 > “And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word “love” means, except beauty, obligation, sentimentality, fear.”
-
+> 
 > 	Andre, My Dinner with Andre
 
 ## Discussions
@@ -113,7 +113,7 @@ One person who put *No* said she wasn’t looking for love, as she was in colleg
 *12/12/2025*
 
 > “He punched a hole in the moon for me.”
-
+> 
 > 	Ramona Flowers
 
 The results are in from last Sunday’s survey! The verdict, most people believe they do deserve love, a few don’t, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought “no” but didn’t want to participate for whatever reason.
@@ -153,7 +153,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 *12/14/2025*
 
 > “Without pain, without sacrifice, we would have nothing.”
-
+> 
 > 	Tyler Durden
 
 Wow, it’s the first survey ever that’s not a landslide! In fact, it was kind of close! We have 50 yes’s, and 60 no’s by my count.
@@ -197,7 +197,7 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 *12/18/2025*
 
 > Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness.
-
+> 
 > 	Butters, South Park
 
 This is an earlier sign I did, about mid November, which is why it’s such thin marker and hard to read. Because of that, I don’t remember many of the specific answers.
@@ -345,7 +345,7 @@ Finally, a guy who was likely a homeless crackhead traded me and pulled one out 
 *1/4/2026*
 
 > “It's gonna be okay! Or it's not, I don't know.”
-
+> 
 > 	Good Luck, Have Fun, Don’t Die
 
 ## The results
@@ -441,7 +441,7 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 *1/12/2026*
 
 > “Life is pain, Highness. Anyone who says differently is selling something.”
-
+> 
 > 	Dread Pirate Roberts
 
 ## The results
@@ -494,7 +494,7 @@ I turned around, and it was a woman I know, who I have absolutely nothing in com
 
 It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I’ve so far never met anyone who shared my taste in music. Then again, maybe I’m just wrong about this, I don’t know.
 
-> *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
+*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 
 # Discussing the loneliness epidemic
 
@@ -519,7 +519,7 @@ Oh well. You live and you learn. I’m such a slow learner.
 *2/9/2026*
 
 > Hell's waking up every day and not even knowing why you're here.
-
+> 
 > 	Marv
 
 Surveys are back! The weather is finally permitting again! This week’s question was about whether we are needed.
@@ -577,7 +577,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 *2/15/2026*
 
 > “Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that.”
-
+> 
 > 	GLaDOS
 
 ## The results
@@ -635,7 +635,7 @@ Another thing I noticed is that who I surround myself with does affect how worth
 *2/15/2026*
 
 > I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things.
-
+> 
 > 	Donnie Darko
 
 I started sketching a few weeks ago. I was bored and browsing reddit and came across the “reddit gets drawn badly” sub. So I took a shot at it while at McDonald’s using an index card and pencil I had with me. After about two weeks, I had done about 33 or so sketches of people on reddit asking to be drawn.
@@ -649,7 +649,7 @@ People have told me I have a natural gift for it. Still not sure what good it’
 *2/22/2026*
 
 > “This might sound crazy, but *AHHHHHHH!!!!!!*”
-
+> 
 > 	Norm MacDonald
 
 Today was too cold for a survey with me recovering from a week long cold.
@@ -750,7 +750,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 *3/7/2026*
 
 > “What the hell is wrong with your face?”
-
+> 
 > 	Matan Even
 
 ## The question
@@ -959,7 +959,7 @@ Next week, I want to do another survey, but I am very concerned that the one sec
 *3/19/2026*
 
 > “It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business.”
-
+> 
 > 	David Bowie
 
 In early January, I came across a subreddit where people ask you to draw them. I was so bored, so I took out one of my index cards and my pencil, and sketched someone. It was really fun, so I continued this for the next two weeks. Over the next two months, I sketched randomly, adding up to another week.
@@ -1328,7 +1328,7 @@ Don’t get me wrong. None of what I’m saying implies anything creepy. I have 
 *3/28/2026*
 
 > “I guess some people are just born with tragedy in their blood.”
-
+> 
 > 	Richard Kelly
 
 ## Saturday
@@ -1484,7 +1484,7 @@ This survey also had the effect of introducing many people to my signs and the i
 *4/5/2026*
 
 > “Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter.”
-
+> 
 > 	Adam Chmielowski
 
 ## Fun fact about me
@@ -1550,7 +1550,7 @@ I’m fairly excited to see what people think of this movie. Whether you love it
 *5/1/2026*
 
 > When you grow up, your heart dies.
-
+> 
 > 	Allison Reynolds, The Breakfast Club
 
 Surveys are back, and so am I! Did you miss me?
@@ -1615,7 +1615,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 *5/2/2026*
 
 > “But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something.”
-
+> 
 > 	Andre, My Dinner with Andre
 
 ## Results
@@ -1833,7 +1833,7 @@ What survey do you think I should do next week?
 *6/28/2026*
 
 > “Political power grows out of the barrel of a gun.”
-
+> 
 > 	Mao Zedong
 
 I did this survey in a *much* busier part of downtown than my usual spot. Because of that, there are two sides, front and back, and both became absolutely full.
@@ -1861,7 +1861,7 @@ Anyway I’m writing this almost two months later, so that’s all I can remembe
 *8/22/2026*
 
 > “There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work.”
-
+> 
 > 	Jacob Collier
 
 This summer, I spent 99 days sleeping on the sidewalks of downtown Chicago.
@@ -1943,7 +1943,7 @@ I’m still recovering from the trauma of being bullied and threatened, and losi
 *9/6/2026*
 
 > “He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious…”
-
+> 
 > 	@SailaUnderscore
 
 ## Results
@@ -2241,7 +2241,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 *10/2/2026*
 
 > “Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars!*?”
-
+> 
 > 	Charlton Heston's Thomas More
 
 ## Results
@@ -2389,7 +2389,7 @@ Now that I think about it, I should have picked that one.
 *10/11/2026*
 
 > “The inner machinations of my mind are an enigma.”
-
+> 
 > 	Patrick Star
 
 ## Results
@@ -2427,7 +2427,7 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 *10/11/2026*
 
 > “Do you think feminism will end when women realize how retarded they are?”
-
+> 
 > 	Matan Even to Harland Williams
 
 ## Results
@@ -2539,7 +2539,7 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 *10/18/2026*
 
 > “Do you think the funniest female comedian is funnier than a crow who knows several phrases?”
-
+> 
 > 	Matan Even to a female comedian
 
 This is the first survey I did today, for a few hours before the other one.
@@ -2605,22 +2605,22 @@ That essay was buried in the description of a YouTube video that he uploaded, so
 ## Ari Shaffir’s Essay on Comedy
 
 > Here’s the entire sets of two comics in a row. Standup comedian Peng Dang and standup comedian Tony Hinchcliffe. I am only showing this because one of the comics had his set viciously edited and released without his consent. This here is what live standup is. It’s raw. Comics riff off what previous comics say sometimes. That’s just some of the context you would need to understand a joke when you’re not in the actual room. Other contexts are that these two comics knew each other, so a bit of ball-busting is among performers on the same shows is never far from the norm. And another piece of context is that Tony is doing a guest set on this show. So nobody in the audience was expecting him to be performing there. In other words, these were not specifically his fans. They were actually fans of Peng who was on the lineup. So that’s who’s in the crowd and that’s who is laughing at the jokes.
-
+> 
 > In this one, the first comic does a SUPER pandering, intentionally joke-free “bit” about wanting people to be nice to Asians. Plenty of other actual jokes about Asians in there as well, but the pandering plea is the important one to note. It’s got a tiny joke at the end about soy sauce, but the meat of it was literally saying “please don’t be so mean to us.” So the next comic, Tony, went with a contrast joke by going super obviously overboard mean to Asians. That contrast is where the humor is and that’s what the crowd is laughing at. Those laughs you hear are the honest reactions of a crowd who saw ALL the context. It’s in Austin, one of the most liberal cities in America. And they’re all laughing. Liberal people are all laughing. And they’re laughing because they understand the comedian doesn’t hold those views. The ridiculousness of the overreaction is what’s bringing out the laughs. Now, could Tony have accomplished that with different wording? A different tone? With a different outfit? For sure. Maybe he should have and maybe he shouldn’t have. It’s not for us to decide how we want artists to do what they do. It’s for them. If you view standup as a business that you own, sure, weigh in and choose how it’s done. But if you view comedy as an art form, then we can never dictate how they should be doing things. It is not up to us at all. And when we pressure comedians (getting their agents to drop them, having people threaten venues until gigs are cancelled) to always perform how WE want in every moment, what we’ve actually done is put unnatural pressure on the art form to be made into what we decide instead of what the artist wants. That’s dangerous.
-
+> 
 > So this is just some of the context necessary to understand what’s going on here. There’s tons more that I could only know by being in that room that day. I don’t know what the sound system was like. I don’t know what was in the news in the area that day. It all goes into how the crowd receives a performer. But I’m giving you SOME of the context.
-
+> 
 > Most likely, many of you have already made up your minds about these comics as humans. You’ve weighed in on how “you would have done it” or what’s ok and what’s not ok. And now that you have tons of new context, you likely won’t change your opinion at all. That’s human nature. Once our minds have been made up, we have trouble changing them. Despite new evidence, we want to continue holding to our emotion. Especially if we’ve posted our views in writing. That makes it even more difficult to reform an opinion. So this is not going to sway many people. But for those of you who can see that this isn’t quite what has been presented to you previously, maybe it’s time for you to speak out. Jump into the discourse about it. Honestly, we shouldn’t even be talking about somebody’s workout set from a bar room we’ve never been to. But now that we are, it’s really not fair to the performer or to standup comedy in general that a narrative derived from a sneaky, out-of-context edit is the only one out there.
-
+> 
 > Live comedy is the best! It’s wild and uncensored and exciting and hilarious and cringey and interesting and uncomfortable and just super fucking fun. It should never be released without permission from the comedian because sometimes we take chances. We try things that might not work but we need to try. To go for something to see what works and where the lines are. The only way to figure that out is by trying stuff in these types of shows. If it doesn’t go over, our punishment is that we have to deal with the bomb. Bombs sucks. But if people start filming these then the result is comics won’t be able to try stuff. We won’t be able to grow. It holds back the entire creative process. These aren’t standup specials. And when people see a bootleg set they tend to treat it like a special, to analyze it like we carefully picked out every word, to rate it against the best material of other comedians. And that’s not fair to the set, the performer, or to process.
-
+> 
 > I show this only because of the previous betrayal. Viva live standup comedy!
 
-> I’m reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was “I am.” The next word was “Hi I am, I am dad.” Thus, the first dad joke.
+I’m reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was “I am.” The next word was “Hi I am, I am dad.” Thus, the first dad joke.
 
-> Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted to like a bad joke. He says it’s not bad to appreciate the good that’s in it, as long as we consciously separate it out from the bad, and consciously detest the bad within it. But we also shouldn’t seek it out, and we should avoid it if we can, since evil morals very easily sneak into our hearts through humor, first gaining acceptance as harmless, and later gaining support as acceptable, an inevitable evil.
+Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted to like a bad joke. He says it’s not bad to appreciate the good that’s in it, as long as we consciously separate it out from the bad, and consciously detest the bad within it. But we also shouldn’t seek it out, and we should avoid it if we can, since evil morals very easily sneak into our hearts through humor, first gaining acceptance as harmless, and later gaining support as acceptable, an inevitable evil.
 
-> Personally I believe in free speech. In another book I published, the newest Doctor of the Church, St. John Henry Newman, emphasized that freedom of thought and freedom of speech is good, because a sort of Darwinism happens with bad ideas, where they simply die out because they just aren’t practical.
+Personally I believe in free speech. In another book I published, the newest Doctor of the Church, St. John Henry Newman, emphasized that freedom of thought and freedom of speech is good, because a sort of Darwinism happens with bad ideas, where they simply die out because they just aren’t practical.
 
 # Why I’m still single
 
@@ -2645,7 +2645,7 @@ But so far, that’s every women who’s flirted with me. Maybe that’s the who
 *10/25/2026*
 
 > “Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?”
-
+> 
 > 	Matan Even to a gym owner
 
 ## Results
@@ -2707,7 +2707,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 *10/26/2026*
 
 > “When life gives you lemons, don't make lemonade... make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?— Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons! I'm gonna get my engineers to invent a combustible lemon that burns your house down!”
-
+> 
 > 	Cave Johnson, Portal 2
 
 Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, threw it away, and left early.
@@ -2767,7 +2767,7 @@ While I’m writing this, I’m listening to Shepherd by Joep Beving. A year ago
 *11/6/2026*
 
 > “That’s what’s so illogical, you know, about being a smurf… what’s the point of living if you don’t have a dick?”
-
+> 
 > 	Donnie Darko
 
 ## Results
@@ -3005,7 +3005,7 @@ I’m so tired of doing this. I hate it so much, it’s so lonely. I think I’l
 *11/25/2026*
 
 > “Your boo's mean nothing, I've seen what makes you cheer.”
-
+> 
 > 	Rick Sanchez
 
 The following texts were sent to me today, regarding a brief interaction I had on Saturday with someone who I had forgotten about.
@@ -3049,7 +3049,7 @@ Then for her to text like this out of nowhere, it was just the nail in the coffi
 # Friends I’ve made and lost
 
 > “quakd is the bets game”
-
+> 
 > 	Quake Live player “Nice Beaver”
 
 Over the past year, I’ve met many people, and some of them I’ve texted with. I’ve deleted all their numbers.

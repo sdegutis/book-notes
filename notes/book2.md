@@ -274,3 +274,39 @@ And our government has done very evil things, documented.
 
 Anyone who insists that English can't end with prepositions
 is just being performative at this point.
+
+
+Ancient myths were probably based on true stories
+of people who lived from Adam to Noah, before the flood.
+There were probably so few people in the world,
+that God probably allowed demons to take on human form,
+and appear to men as obvious strangers to Adam's tree,
+and to have direct interactions with humans, to tempt them.
+God would allow this because humans should have believed Adam's story,
+and therefore recognize all of these creatures as demons in disguise,
+just like the ancient serpent that tricked Eve and was then revealed as the devil.
+Thus these demons became the characters of gods and demigods and other creatures
+in these stories that have over time become exaggerated to emphasize human morals.
+In those early days, people were probably significantly more physically fit.
+Not only did they obviously live for hundreds of years,
+but this shows that their genetics were different than ours,
+and it's entirely possible they were significantly stronger and somewhat larger than us.
+Hence the Bible calls them giants or men of renown or heroes of old.
+God would allow this for a few reasons.
+First, so they could more easily survive in the wilderness and defeat wild beasts.
+Second, so everyone had the sturdiness and strength to explore the whole world in one lifetime.
+God probably allowed them to live hundreds of years for a few reasons.
+First, so that the story of Adam could be verified in person by everyone born on earth.
+Second, so that everyone could learn moral life lessons by simply observing and asking everyone else.
+Third, so that each person could explore the whole world in one lifetime.
+Most likely this world exploration is how they discovered the legendary Leviathan and Behemoth.
+The depths of the sea and the jungles have not yet fully been explored by humanity today.
+God is probably saving such beasts for the end of the world, to humble proud humanity with chaos.
+The earliest people of Cain probably kept and embellished such stories for pure entertainment.
+The earliest people to Noah probably kept and revered such pure stories as lessons from God.
+Hence stories were passed down in two forms after the flood, myth and truth.
+Joseph probably collected stories of real life and told them to Jesus.
+Jesus probably collected stories of real life from everyone he met.
+Probably all of the parables of Jesus really did happen.
+This doesn't explain Lazarus dying, which Jesus possibly foresaw.
+Or perhaps a prophet foretold to the public that it would happen.

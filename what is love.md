@@ -3068,17 +3068,113 @@ She saw me again during my Looking For My Soul Mate experiment, and she's the on
 
 I saw this same girl one night when I was laying down to sleep on the sidewalk a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. I've never seen or heard from her again.
 
-## The hopeful girl (Angie)
+The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *smoking hot* and *incredibly* pretty, but that ultimately I know my decision to decline was for the best.
+
+## The teacher
 
 TODO
+
+- eccentric
+- met me while selling bad advice
+- suggested we get coffee
+- both gauging whether the other was homeless
+- asked if i was banned from mall
+- didnt have phone number, only email
+- extremely protestant, has bible with her notes in it
+- i emailed said shes definitely not meant to be with me
+
+## The eccentric girl (Angie)
+
+TODO
+
+- going to college
+- wants to live a quiet farm life
+- smokes weed
+- lived with homeless men in past
+- worked as waitress
+- tried to sell my car to her, no money
+- last he heard she doordashed
 
 ## The meth guy (Brenden)
 
+- kept using word ascend
+- told me a few times to kill myself
+- used the word nigger to gauge what kind of person i am
+- wanted to start a band
+- joined me in chicago when selling snowballs
+- saw evil sophia when talking to him, told her "we don't have to pretend like we know each other"
+
 TODO
+
+## The blonde guy
+
+- lived in his car
+- did an interview with him
+- played chess with him
+- he tried to debate religion with old lady
+- has a youtube channel to evangelize
+- at library often, seemed to have ongoing court case
+- told me once to stop eating there and breaking library rules
+
+The notes I took during our interview. I have no idea what half of them mean, as this was half a year ago.
+
+Man woman only.
+
+Similar interests.
+
+Exceptional.
+Prefer her to advance.
+Taller okay.
+
+Wait til marriage.
+Can't date more than one.
+Because not really waiting.
+
+Personality over looks but looks great.
+Christian or willing to convert. Humility.
+Political? Bonus if same. Wouldn't turn away.
+No if abortion or porn.
+Conservative too high maintenance.
+
+Infidelity.
+Gentle. Kind. Honest. Brave.
+
+If they're soulmates they want all time together.
+
+We have more chance than rich men.
+They're mostly gold diggers.
+
+Disagreements woman should listen.
+Women not leaders.
+Shouldn't be pastors except speak up.
+
+Arbitrate should just be obvious to listeners.
+
+Men have a little of both. Women don't. Genes.
+
+Masculine traits.
+Strength. Leadership. More men martyrs. Wired to be self sacrifice. Bravery. Fortitude.
+
+Feminine traits.
+Nurturing. Softer. More loving. Less blunt more graceful elegant more effective in dynamics.
+
+No real difference in mercy justice.
+Men are more merciful because we can handle it.
+Women are more judgemental and deservedly so.
+Both parents have same but do it differently.
+
+
+
+
 
 ## The weed guy (Chris)
 
 TODO
+
+- compliments everyone
+
+- first girlfriend was a psycho
+- told her "just let me stay until the winter is over"
 
 - This girl wants nothing from me.
 - Makes me want to get a job, already put my resume together.
@@ -3092,6 +3188,18 @@ TODO
 
 TODO
 
+## The amateur filmmaker
+
+TODO
+
+## The two travelers
+
+TODO
+
+- almost breakup?
+- tarp
+- met in high school
+
 ## The homeless tent man
 
 I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
@@ -3100,7 +3208,15 @@ I talked to him once, and he brought up God, but had very odd beliefs about God 
 
 ## The wandering homeless girl (Amber)
 
+TODO
 
+## Bertha
+
+TODO
+
+## The Panera girls
+
+TODO
 
 ## The chess player
 

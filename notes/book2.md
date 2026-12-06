@@ -275,6 +275,7 @@ And our government has done very evil things, documented.
 Anyone who insists that English can't end with prepositions
 is just being performative at this point.
 
+## Mythologies
 
 Ancient myths were probably based on true stories
 of people who lived from Adam to Noah, before the flood.
@@ -310,3 +311,37 @@ Jesus probably collected stories of real life from everyone he met.
 Probably all of the parables of Jesus really did happen.
 This doesn't explain Lazarus dying, which Jesus possibly foresaw.
 Or perhaps a prophet foretold to the public that it would happen.
+
+## Biblical proof of the Assumption
+
+The proof is two lines, right in Matthew 27:52-53.
+
+I've asked many people to explain this verse, and nobody had any clue, or seemed to have any interest. But I think it solves one of the most important debates about Catholic doctrine.
+
+> the tombs also were opened, and many bodies of the saints who had fallen asleep were raised, and coming out of the tombs after his resurrection they went into the holy city and appeared to many.
+
+This is told by Matthew right in the middle of the Crucifixion story, which is extremely anachronistic. My guess as to why he puts it right here is because it's related to the earth shaking that he mentions one verse before.
+
+Most likely, when the whole earth shook in fear and reverence at the death of God, the tombs of the holy people of old were probably opened, the doors or sealing stones coming off or even being broken. We know that the curtain of the temple was torn in two, which was already quite thick. So it doesn't seem a stretch to say that stones could be broken to pieces from this giant earthquake.
+
+This solves the question of how people *know* that it's the holy people of old. Especially if some were dead for so long that nobody would recognize them, like the Patriarchs. It would mean that these graves were opened for the whole of Jerusalem to gawk at for a whole day and a half, from Friday afternoon to Sunday morning. During that time, they would be able to see and maybe even identify the holy people such as David or Abraham. Then on the third day, when many of them rose from the dead and walked around, there would be significant credible proof that it was the same buried people, who countless gawkers watched rise from the dead, have their bodies glorified, and walk right into the city.
+
+Then there's the question of where these people went, and why they aren't still there, and why there aren't records of them. After walking around for a bit, perhaps talking to some of the holy people in Jerusalem, and maybe even going to the Temple, they obviously rose into Heaven, their final place of eternal rest, which we are also designed for. While on earth, they most likely verified and confirmed that Jesus was risen from the dead, and that he was God in the flesh, and that his death opened their tombs and his resurrection gave them new undying flesh. This was likely talked about quite a bit by the people who loved God, who became Christians or were already, and they shared the story so much that Matthew writing about it could be verified by all. And this story was probably hated by people who hated God and refused to become Christians, so they let it die.
+
+This only proves that some holy people of old, perhaps Abraham, David, and Moses, rose from the dead and rose into heaven, making there be strong precedent. It doesn't say the same thing happened to Mary, who clearly outlived the Resurrection by a few weeks at least. But why would God let the Mother of God have a lesser reward than kings, prophets, and patriarchs?
+
+It may be that Revelation 12 is also proof. The chapter details the entire life of Jesus, from conception to death, from verses 2-5. It also details the whole life of Mary from 1-6. There is more about Mary in 13-14, but it's just a rehashing of verse 6, after giving context about Satan from verses 7-12, where he was defeated by the angels empowered by the life, death, and resurrection of Jesus, contained entirely in verse 5.
+
+In verse 14, we see that Mary is given the great wings of an angel, which last I checked had 6 foot wing span, making them veritable angel wings of the highest magnitude. She then goes into the wilderness in verses 6 and 14, and the dragon tries to drown her in verses 15-16. There are two questions here: what is the wilderness, and what is meant by the dragon's river that tries to swallow her up and fails.
+
+If we accept that verse 6 and 14 are talking about the same event, it's safe to assume that her being given angel wings is referring to her death and resurrection, right after the death and resurrection of Jesus in verse 5. The wilderness would then be heaven, but not the eternal paradise we will all see after Judgment Day comes, where the whole universe will be flourishing with life and beauty for all humans and angels to enjoy together forever. The wilderness would be the barren heaven that awaits being renewed (Romans 8:22) on that day.
+
+I'm not entirely sure about the river that the dragon pours out of his mouth to swallow her up with the flood, or why the earth protects her by swallowing it up before it reaches her, but I have a guess. The sea and the flood, and flowing bodies of water in general, represent the temptations of this tumultuous life. In Noah's day, evil people drowned in a flood caused by Satan. Now, he attempts to drown Mary in the same way, by temptations. Presumably it is a final temptation, right before her death, which she passes with the help of the earth. I'm even less sure what this means, that the earth swallowed up the river. My only guess is that the earth is related to the Garden of Eden which Adam and Eve had to tend to, and that Mary's temptation to be carried away by temptations was thwarted by her fulfilling her duties and laboring away quietly in peace and solitude, which allowed her to avoid all temptations of living in this world.
+
+## Mary's first temptation was by Gabriel
+
+In Revelation 12, John paints a picture of the entire life of Jesus and Mary, from the Annunciation of Gabriel to Mary, to the Assumption of Mary bodily into heaven.
+
+We know that the child she was pregnant with in verse 2 and bears in verse 5 is Jesus. Some people claim that the woman is the Church or that it's Israel. I'm not denying either claim, it may very well be both, I don't have time to think about that right now. But I'm claiming that, whether it is either of these or not, it is *also* literally the Blessed Virgin Mary.
+
+TODO: finish this

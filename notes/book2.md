@@ -345,3 +345,11 @@ In Revelation 12, John paints a picture of the entire life of Jesus and Mary, fr
 We know that the child she was pregnant with in verse 2 and bears in verse 5 is Jesus. Some people claim that the woman is the Church or that it's Israel. I'm not denying either claim, it may very well be both, I don't have time to think about that right now. But I'm claiming that, whether it is either of these or not, it is *also* literally the Blessed Virgin Mary.
 
 TODO: finish this
+
+## Random Notes
+
+Son of God vs son of man. Typically means whose principles you follow. However with Jesus it means one prophesied to be children of both by blood but of God's by will as Adam was meant to be.
+
+Birds chew their food before giving it to young. Parents should digest and understand doctrine before having children so they can reach them.
+
+She accused me of being controlling. She refused to allow me to get my friends phone numbers. Said it's the wife's job to plan hang outs. Mind you I was at least 30 and these men were around my age. But I believed her because I'm a gullible idiot. She controlled the budget directly for some years. When I managed it, she decided how much we needed for what expenses. Everything she said was mandatory. I did everything I could to please her, for the sake of trying to make her happy so I could finally have a happy home life. She was rarely ever happy with me. I even rose up against my bosses and demanded a raise to please her, which got me fired. She was completely in charge of food budget and food decisions. She overspent significantly on food all the time.

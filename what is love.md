@@ -3054,6 +3054,34 @@ Then for her to text like this out of nowhere, it was just the nail in the coffi
 
 Over the past year, I’ve met many people, and some of them I’ve texted with. I’ve deleted all their numbers.
 
+## The philosopher girl (Nina)
+
+TODO
+
+## The hopeful girl (Angie)
+
+TODO
+
+## The meth guy (Brenden)
+
+TODO
+
+## The weed guy (Chris)
+
+TODO
+
+- This girl wants nothing from me.
+- Makes me want to get a job, already put my resume together.
+- Every guy manly, but physical touch from a woman, even on the forehead, melts.
+
+## Evil Sophia
+
+TODO
+
+## Good Sophia
+
+TODO
+
 ## The poetry girl
 
 I forgot her name. During the Ad Hoc Art Exhibit, I met a young woman who said she sells poetry in the park. She stopped and looked at my sign with deep curiosity. I asked her what she thought gave art its value. She said this is a topic she personally thinks about a lot. She bought one, I suggested it could be worth $1 or even a pack of gum, and she gave me $10.
@@ -3232,3 +3260,23 @@ The next day I was feeling sad that she would be moving soon. So I texted asking
 
 # Epilogue
 
+TODO
+
+- A bit like Dr. Alexandre Manette.
+- Forgot my purpose, wandering.
+- Made a lot of money on first book.
+- Lived in an empty house, slept on couch only.
+- Lonely, empty, purposeless.
+- Prayed, unsure how to please and serve God.
+- Priests gave no clear guidance at all, useless, bad advice.
+- Debated religion on TikTok until they turned on me.
+- Cursed God and man, in a living hell.
+- Ate and drank all day every day.
+- Ran out of money, book sales decreased.
+- No more software clients, Dunkin can't afford obligations.
+- Began to live in my car.
+- Worked on software tried to sell it, not a single sale.
+
+- Remembered that I consecrated myself.
+- Gave all suffering away to Mary.
+- Started listening to Bible again.

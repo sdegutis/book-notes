@@ -542,8 +542,6 @@ I don't wear plastic but not for the environment.
 
 
 
-> You can have my isolation. You can have the hate that it brings. You can have my absence of faith. You can have my everything. Help me, you tear down my reason.  
-> 	Michael Reznor
 
 
 

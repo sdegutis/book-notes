@@ -3180,13 +3180,17 @@ TODO
 - Makes me want to get a job, already put my resume together.
 - Every guy manly, but physical touch from a woman, even on the forehead, melts.
 
-## The evil girl (Sophia)
+## The principled man
 
-TODO
-
-## The good girl (Sophia)
-
-TODO
+- anti AI
+- first saw him when i was laying down outside
+- he treated me like a normal person
+- we talked about our corporate jobs
+- he said he was anti AI
+- saw him again once before moving
+- saw him again after moving back
+	+ said his boss hasnt fired him
+	+ but told him not to preach anti AI
 
 ## The amateur filmmaker
 

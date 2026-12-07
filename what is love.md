@@ -887,7 +887,7 @@ A good number of people clearly in bad moods looked at it, read it, and looked a
 
 Some couples or groups of friends looked at it, a woman realizing what it was and being excited, talking to the person or people she's with about it as they walked on, and continued walking on, clearly unable to convince them to participate.
 
-Second, I was immediately surprised at the cartoonishness of the portrait. I thought it would be at least *somewhat* realistic in *some* of its features. I chalk this one up to me just being an idiot. In retrospect, anyone willing to participate would obviously look at this as a throwaway artpiece, not worth investing any serious amount of time or skill into.
+Second, I was immediately surprised at the cartoonishness of the portrait. I thought it would be at least *somewhat* realistic in *some* of its features. I chalk this one up to me just being an idiot. In retrospect, anyone willing to participate would obviously look at this as a throwaway art piece, not worth investing any serious amount of time or skill into.
 
 Also, from a distance, most of the words are too small, and there are too many words. Even the title is too small. I really need to nail down the important stuff, use extremely few words, and make them all very big.
 

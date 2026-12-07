@@ -261,6 +261,9 @@ are Adam's unjust kingdom in response to Eve.
 Hence its love of aggression, love of rules,
 aversion to any and all change, and misogyny.
 
+The right are justice without mercy.
+The left are mercy without justice.
+
 Mary had the moon under her feet.
 This is my main reason for doubting the moon landing.
 It's as if proud humanity really said

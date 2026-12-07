@@ -312,7 +312,9 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 *12/22/2025*
 
-> TODO: quote that actor maybe? from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
+> "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanno Ranaudo."
+> 
+> Chazz Palminteri
 
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
 
@@ -876,7 +878,9 @@ And I'm getting more tired each week.
 
 *3/16/2026*
 
-> TODO: find quote
+> "Anything not saved will be lost."
+>
+> Nintendo Wii quite message
 
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 
@@ -1419,7 +1423,9 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 
 *3/29/2026*
 
-> TODO: find quote
+> "Your boo's mean nothing, I've seen what makes you cheer."
+> 
+> 	Rick Sanchez
 
 ## Prologue
 
@@ -1575,7 +1581,7 @@ I'm fairly excited to see what people think of this movie. Whether you love it o
 
 *5/1/2026*
 
-> When you grow up, your heart dies.
+> "When you grow up, your heart dies."
 > 
 > 	Allison Reynolds, The Breakfast Club
 
@@ -1870,9 +1876,9 @@ What survey do you think I should do next week?
 
 *6/28/2026*
 
-> "Political power grows out of the barrel of a gun."
+> "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
 > 
-> 	Mao Zedong
+> Thomas More, *A Man For All Seasons*
 
 I did this survey in a *much* busier part of downtown than my usual spot. Because of that, there are two sides, front and back, and both became absolutely full.
 
@@ -2151,9 +2157,9 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 *9/27/2026*
 
-> "Your boo's mean nothing, I've seen what makes you cheer."
+> "Do you think a potential solution to feminism is to give them all lobotomies?"
 > 
-> 	Rick Sanchez
+> Matan Even to a young woman
 
 ## Results
 
@@ -2286,9 +2292,9 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *10/2/2026*
 
-> "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars!*?"
+> "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars*!?"
 > 
-> 	Charlton Heston's Thomas More
+> 	Thomas More, *A Man For All Seasons*
 
 ## Results
 
@@ -2344,7 +2350,7 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 *10/5/2026*
 
-> TODO: "I don't like sand."
+> "I don't like sand."
 > 
 > Anakin Skywalker
 
@@ -2504,7 +2510,9 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 *10/18/2026*
 
-> TODO: find quote
+> Prince Humperdinck: For the last time, surrender!
+> 
+> Westley: DEATH FIRST!
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
@@ -2696,7 +2704,9 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-> TODO: quote from Always Sunny about science being wrong
+> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle and everybody else on earth look like a *bitch*."
+>
+> Mac, Always Sunny
 
 ## Results
 
@@ -2874,9 +2884,9 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 *11/7/2026*
 
-> "Do you think a potential solution to feminism is to give them all lobotomies?"
-> 
-> Matan Even to a young woman
+> "Some men think the Earth is round, others think it flat; it is a matter capable of question. But if it is flat, will the King's command make it round? And if it is round, will the King's command flatten it? No, I will not sign."
+>
+> Thomas More, *A Man For All Seasons*
 
 ## Results
 
@@ -3513,6 +3523,10 @@ That night, afters she left, I sent her a photo of Dick Cheney, telling her that
 The next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying "that's weird as fuck" and "lose my number". It didn't occur to me until years later that we could see each other again, all one of us had to do was move or travel.
 
 # Epilogue
+
+> "It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to, than I have ever known."
+>
+> Sydney Carton
 
 TODO
 

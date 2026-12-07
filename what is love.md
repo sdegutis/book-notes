@@ -6,21 +6,21 @@ It was a beautiful, sunny afternoon. I was walking through the city in a great m
 
 There were so many people relaxing, chatting, reading taking in the scenery. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
 
-“Did it hurt?” I prompted.
+"Did it hurt?" I prompted.
 
-“Did what hurt?" she replied, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
+"Did what hurt?" she replied, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
 
-“When you fell over there. I saw it. You didn't think anyone saw it, but I saw it, and I was laughing at you. You're a clumsy lil lady, aren't you?" I teased, intentionally butchering the pick-up line.
+"When you fell over there. I saw it. You didn't think anyone saw it, but I saw it, and I was laughing at you. You're a clumsy lil lady, aren't you?" I teased, intentionally butchering the pick-up line.
 
 We immediately clicked. I mentioned that I just finished talking with that well dressed guy over there, and she said that he came up and hit on her the other day, still dressed to the nines. We agreed he was boring and a little creepy. After putting a few more cracks in the ice, I got her number, and I told her I was going to go mess with more strangers for fun, because I was on a roll.
 
 But after only about twenty minutes, she was still on my mind, because we clicked so well. So instead of texting her later, I came back, and she was still there.
 
-“Want to come troll people with me?" I offered.
+"Want to come troll people with me?" I offered.
 
-“Sure, what do you have in mind?"
+"Sure, what do you have in mind?"
 
-“Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Of course, we'll have to hold hands to really sell the story.”
+"Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Of course, we'll have to hold hands to really sell the story."
 
 We sat down and joined one couple's conversation. We joined another couple's Uno game. We saw a guy sitting in his kayak, trying to take a selfie, so I had him throw the camera to me, and I took his photo for him, and threw it back. Other such shenanigans ensued, and it was a blast.
 
@@ -28,19 +28,19 @@ Once or twice throughout the night, I bought us a drink at the bar next door. We
 
 As one point, when we were sitting by ourselves, she noticed that my neck had a rashy mark from my necklace, which she said was an allergic reaction.
 
-“I'm a nurse, trust me on this, it's from the copper in your necklace,” she said, as she touched my neck. She told me she's moving to another city for her career in a week.
+"I'm a nurse, trust me on this, it's from the copper in your necklace," she said, as she touched my neck. She told me she's moving to another city for her career in a week.
 
 We went back to the place where we met, and it was almost nine o'clock. We laughed and reminisced about all the crazy fun we had.
 
 It felt like the perfect moment. What a perfect day with a perfect stranger who matched my energy so perfectly. Could life get more perfect?
 
-“I wish this moment could last forever,” I sighed.
+"I wish this moment could last forever," I sighed.
 
-“Look,” she said, smiling and pointing out the countdown that was being projected on the skyscraper in front of us.
+"Look," she said, smiling and pointing out the countdown that was being projected on the skyscraper in front of us.
 
-“What is it for?"
+"What is it for?"
 
-“Anything you want,” she hinted.
+"Anything you want," she hinted.
 
 I didn't get it. Why was there a countdown? It wasn't new years. Why was she pointing it out to me? More than anything else, I just felt lost.
 
@@ -50,7 +50,7 @@ But it started counting down again! So she pointed it out, hoping I would finall
 
 But the kiss never crossed my mind.
 
-“Thanks, I had a good time,” she said as she got up and left. It felt so abrupt, and I felt even more lost.
+"Thanks, I had a good time," she said as she got up and left. It felt so abrupt, and I felt even more lost.
 
 It was the most fun day of my life, and at the same time the most soul crushing day. I thought I met my soulmate, but things didn't line up. Was something wrong with me? Was something missing within me? Or did fate intervene? What is just not meant to be?
 
@@ -58,93 +58,93 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 *12/05/2026*
 
-> “And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word “love” means, except beauty, obligation, sentimentality, fear.”
+> "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word "love" means, except beauty, obligation, sentimentality, fear."
 > 
 > 	Andre, My Dinner with Andre
 
 ## Discussions
 
-One person said you're “just in sync” when you're in love.
+One person said you're "just in sync" when you're in love.
 
-One person said “it wouldn't hurt if it wasn't love.”
+One person said "it wouldn't hurt if it wasn't love."
 
-One person said love “is just a feeling.”
+One person said love "is just a feeling."
 
-One person said “it's miserable when it's over,” and added “it's miserable when it's happening.”
+One person said "it's miserable when it's over," and added "it's miserable when it's happening."
 
-One person said “you just know.”
+One person said "you just know."
 
 One person who put *No* said she wasn't looking for love, as she was in college, but if it happens then it happens.
 
 *One person who put No* said they didn't think it was real.
 
-*One person said “I don't think I've ever felt it.”
+*One person said "I don't think I've ever felt it."
 
-*A group of people who put Yes* encouraged each other to put Yes* saying “with Jesus.”
+*A group of people who put Yes* encouraged each other to put Yes* saying "with Jesus."
 
-*One man who put No* said “I've been thinking about her for 7 years,” and added “no luck,” confirming he meant it was not reciprocated.
+*One man who put No* said "I've been thinking about her for 7 years," and added "no luck," confirming he meant it was not reciprocated.
 
-*One person said being in love is “like home.”
+*One person said being in love is "like home."
 
-*One married woman said “for the right person, it's awesome*.”
+*One married woman said "for the right person, it's awesome*."
 
-*One person said “it was lust, a sex thing.”
+*One person said "it was lust, a sex thing."
 
-*One person said “he's the one person in the world I can open myself up to and feel good about it.”
+*One person said "he's the one person in the world I can open myself up to and feel good about it."
 
-*One young man said “it's a feeling, a feeling only.”
+*One young man said "it's a feeling, a feeling only."
 
-*One man said “it's the highest high,” and “it's half the burden,” adding “it's where 1+1=3.”
+*One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
 
-*One young woman who put No* said she's “not the type of person who falls in love easily.”
+*One young woman who put No* said she's "not the type of person who falls in love easily."
 
-*One woman said you can tell because “it's the energies” and love makes you “want to keep pushing.”
+*One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
 
-*One young woman who put No* said he's “not someone I'd be with forever.”
+*One young woman who put No* said he's "not someone I'd be with forever."
 
-*One man said “we were going to get married, she asked me to marry her, and she still cheated.”
+*One man said "we were going to get married, she asked me to marry her, and she still cheated."
 
 *I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
 
-*One young woman who put No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. “That was so smooth, did you say that to everyone?” she said. “No, I just thought you were cute,” I replied. “Unfortunately I'm a lesbian.” she said. But she iterated how smooth that was before she and her friend left.
+*One young woman who put No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
 
 # Do you deserve love?
 
 *12/12/2025*
 
-> “He punched a hole in the moon for me.”
+> "He punched a hole in the moon for me."
 > 
 > 	Ramona Flowers
 
-The results are in from last Sunday's survey! The verdict, most people believe they do deserve love, a few don't, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought “no” but didn't want to participate for whatever reason.
+The results are in from last Sunday's survey! The verdict, most people believe they do deserve love, a few don't, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought "no" but didn't want to participate for whatever reason.
 
 ## The conversations
 
-I am surprised at how few “no“s there were! We got about 8 in all.
+I am surprised at how few "no"s there were! We got about 8 in all.
 
 The scratched off word was some abbreviation a guy on drugs added.
 
-The first “no” was by a philosophy major who took issue with the word “deserve” (how philosophy major of him!) saying that it implies that love can be earned, when it can't.
+The first "no" was by a philosophy major who took issue with the word "deserve" (how philosophy major of him!) saying that it implies that love can be earned, when it can't.
 
-Another “no” was by someone who said there are so many people being shot and killed, implying that if they don't even get to live, how could we say we deserve more than that?
+Another "no" was by someone who said there are so many people being shot and killed, implying that if they don't even get to live, how could we say we deserve more than that?
 
-Another one or two “no“s was due to a heartache, but they said they knew they'd get over it as time went on.
+Another one or two "no"s was due to a heartache, but they said they knew they'd get over it as time went on.
 
-There were two separate guys that stopped to have a really good conversation with me and each other at the same time about it. The first one said “no” because he said love is transactional in practice, and so in the real world, love is never deserved for its own sake, but rather traded for something. The second guy said something similar, but I don't remember it very well.
+There were two separate guys that stopped to have a really good conversation with me and each other at the same time about it. The first one said "no" because he said love is transactional in practice, and so in the real world, love is never deserved for its own sake, but rather traded for something. The second guy said something similar, but I don't remember it very well.
 
 ## Answers not given
 
-There were a few answers for “no” that I was expecting people to say, but nobody did.
+There were a few answers for "no" that I was expecting people to say, but nobody did.
 
 The first is that I don't deserve love because I have done more wrong than right, more harm than healing, more bad than good. I expected at least one person beside me to say that they feel too guilty for their past mistakes, and aren't sure they have made up for them enough quite yet. But no.
 
-The second is more pragmatic. I expected at least one person to say they don't deserve love, whether romantic or friendship, simply because they are boring. I so often feel that I would not “perform” well enough, that nobody would enjoy my company, even over a simple cup of coffee, and therefore I am not good enough to spend time with, let alone be loved.
+The second is more pragmatic. I expected at least one person to say they don't deserve love, whether romantic or friendship, simply because they are boring. I so often feel that I would not "perform" well enough, that nobody would enjoy my company, even over a simple cup of coffee, and therefore I am not good enough to spend time with, let alone be loved.
 
 ## Is meaningful love conditional?
 
 Another survey I want to do is around this question. Most of us believe every person should be loved unconditionally to some degree, simply because they are a human being. And that unconditional love, perhaps a mother's love, is the basis and foundation for their mental health and security.
 
-But it seems that some love *should* be conditional. Otherwise, it would be nothing special when someone says those three words “I love you”, or when a person is chosen by a romantic partner, and it wouldn't hurt so much to be rejected, either by a partner, or a friend or friend group.
+But it seems that some love *should* be conditional. Otherwise, it would be nothing special when someone says those three words "I love you", or when a person is chosen by a romantic partner, and it wouldn't hurt so much to be rejected, either by a partner, or a friend or friend group.
 
 In this case, it seems that some love must be deserved, or perhaps earned. And maybe even continually. And maybe this is a good thing. Maybe it keeps us on our toes in a good way, sharpening our skills and cultivating our talents. Maybe it keeps us asking ourselves exactly *how* we make the world a better place, how we positively relate to others, and maybe even what our purpose is in this life.
 
@@ -152,13 +152,13 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *12/14/2025*
 
-> “Without pain, without sacrifice, we would have nothing.”
+> "Without pain, without sacrifice, we would have nothing."
 > 
 > 	Tyler Durden
 
 Wow, it's the first survey ever that's not a landslide! In fact, it was kind of close! We have 50 yes's, and 60 no's by my count.
 
-I wasn't super happy with my wording, after one guy early on pointed out that it was almost a double negative. After he said that, I couldn't unsee it, and kept wondering how many people put the opposite answer that they meant to. All the “no” answers would imply that they believe love should always be unconditional.
+I wasn't super happy with my wording, after one guy early on pointed out that it was almost a double negative. After he said that, I couldn't unsee it, and kept wondering how many people put the opposite answer that they meant to. All the "no" answers would imply that they believe love should always be unconditional.
 
 ## Not a good start
 
@@ -166,17 +166,17 @@ I started it late. I got to the sign spot at 10:30, after going to Mass and havi
 
 ## The conversations
 
-One middle aged woman who put a tally for “yes” said “cheaters” and clarified by adding “if they break your trust” or something similar.
+One middle aged woman who put a tally for "yes" said "cheaters" and clarified by adding "if they break your trust" or something similar.
 
-One young woman who said “yes” explained that many young men feel entitled to love. She gave an example of a situation that made it to the news, where a boy was rejected by a girl for prom, and many people rallied to support him and put her down.
+One young woman who said "yes" explained that many young men feel entitled to love. She gave an example of a situation that made it to the news, where a boy was rejected by a girl for prom, and many people rallied to support him and put her down.
 
 Two young women stopped and debated for a while with each other about it. It was the first in depth conversation I had today with anyone about the sign. I don't remember all the points they made. But one of them made a distinction between loving someone and being present in their lives, saying you can love someone but still set boundaries and not let toxic people be in your life.
 
 One guy who seemed to be a Hindu, and another guy who has a lot of leather and tattooed, both stopped at the same time to say that it's too ambiguous. That there are too many kinds of love, too many kinds of relationships, and they both said that in some of them it should be conditional, in others it shouldn't be.
 
-One guy said “yes” and voluntarily added the word “pedophiles” angrily afterwards, implying that he believes they do not deserve love.
+One guy said "yes" and voluntarily added the word "pedophiles" angrily afterwards, implying that he believes they do not deserve love.
 
-One old guy looked at the sign and looked away. Then I said “I like your hat” because he was wearing an old fashioned hat. He said thanks. Then turned and asked about the sign. I explained it and he cast his vote. Then he said “find a way to make the world a better place” or words to that effect. Then he turned and walked off.
+One old guy looked at the sign and looked away. Then I said "I like your hat" because he was wearing an old fashioned hat. He said thanks. Then turned and asked about the sign. I explained it and he cast his vote. Then he said "find a way to make the world a better place" or words to that effect. Then he turned and walked off.
 
 I admit, I had a harder time remembering the conversational answers today, or taking notes of which kind of people said what answer. It was very, very, very cold, and that may be why. I don't know. I do know I had to warm up in Panera several times, and I felt so out of place bringing a whole sign in and out of there. Which I didn't used to feel.
 
@@ -204,7 +204,7 @@ This is an earlier sign I did, about mid November, which is why it's such thin m
 
 I intentionally left the question vague and put only four vague answers. I'm surprised how many people put Kinda, it's pretty much tied with None.
 
-For most of the people who put 100%, I would say something along the lines of, “really? are you being honest?" One of them was a young woman with her friend, and as she walked away fairly cheerfully, she said “yes, last week I tried to kill myself!" And she practically skipped away.
+For most of the people who put 100%, I would say something along the lines of, "really? are you being honest?" One of them was a young woman with her friend, and as she walked away fairly cheerfully, she said "yes, last week I tried to kill myself!" And she practically skipped away.
 
 I think a few of those who said they were at 100% had heart aches from heart breaks, and admitted that they knew they were going to get better.
 
@@ -212,7 +212,7 @@ I think a few of those who said they were at 100% had heart aches from heart bre
 
 *12/19/2025*
 
-> “You must take this form for me, this form that I embrace with my soul, and these patches of color on canvas. And you, and so many people, are one... are one. This is how I will preserve you in so many, many people. What is wrong with that? Can this be against you? No... No! This is not you. You are alien. You are distant. You are more and more alien to the one I know. My vision of you is fading. But at the same time, I see you more and more clearly. How can this be? But it is not you. So it is not true that I preserve you in so many people, in so many souls.”
+> "You must take this form for me, this form that I embrace with my soul, and these patches of color on canvas. And you, and so many people, are one... are one. This is how I will preserve you in so many, many people. What is wrong with that? Can this be against you? No... No! This is not you. You are alien. You are distant. You are more and more alien to the one I know. My vision of you is fading. But at the same time, I see you more and more clearly. How can this be? But it is not you. So it is not true that I preserve you in so many people, in so many souls."
 
 It seems to me that, when a person likes a work of art, it says far more about the person than the art. Sure, art may be better or worse according to its intended genres. But when the style and content of the work resonate with a person, it says a lot about what they value in life, what they don't, and what they're trying to understand better.
 
@@ -226,7 +226,7 @@ You can stream it for free on Formed.org, a Catholic video streaming website, by
 
 ## The purpose of Beauty
 
-> “I wasn't aware of the danger. How long did it last? I don't know. The Russians, tired of shooting, finally stopped. I was becoming bored, wondering when someone would come up to fetch me. How much longer will God's patience bear human stupidity? I outpaced death, but I saw beautiful images only. I had no thoughts of eternity or my soul. I only thought about the poetic and heroic side of the thing. Only a simple woman had properly assessed the real value of things. She considered the redemption of my soul. It was with joy that I welcomed the idea of calling for a priest. Immediately, I imagined how beautiful that was going to be: a dying insurgent, and an old capuchin with a long white beard. How beautiful I deemed it. An indecently obese man appeared. His massive figure, not in the least soulful, was so distant from what I had imagined, that I didn't want to confess, or even to speak to him.”
+> "I wasn't aware of the danger. How long did it last? I don't know. The Russians, tired of shooting, finally stopped. I was becoming bored, wondering when someone would come up to fetch me. How much longer will God's patience bear human stupidity? I outpaced death, but I saw beautiful images only. I had no thoughts of eternity or my soul. I only thought about the poetic and heroic side of the thing. Only a simple woman had properly assessed the real value of things. She considered the redemption of my soul. It was with joy that I welcomed the idea of calling for a priest. Immediately, I imagined how beautiful that was going to be: a dying insurgent, and an old capuchin with a long white beard. How beautiful I deemed it. An indecently obese man appeared. His massive figure, not in the least soulful, was so distant from what I had imagined, that I didn't want to confess, or even to speak to him."
 
 Throughout the whole movie, there seems to be an implied sense of almost a romantic concept of beauty, that an ideal moment does in fact exist, or perhaps an ideal series of moments, and that these moments ought to be pursued actively. The above quote spells it out explicitly within the first 10 minutes, setting the tone for the rest of the movie.
 
@@ -236,7 +236,7 @@ For a while now, I have been trying to chase those moments without fear, knowing
 
 ## The nature of Art
 
-> “Have you ever considered, Max, that we can transform little, ridiculously little, apart from ourselves; as artists, we merely try to understand and reflect in our work, an unexpected insight into ourself, which, slowly transformed, has suddenly realized its own transformation. Then people come along, take an interest in the work of art, and, through that interest, engage the artist, who can so change his skin like a chameleon. They need this kind of engagement to transcend themselves. It does not cost them much.”
+> "Have you ever considered, Max, that we can transform little, ridiculously little, apart from ourselves; as artists, we merely try to understand and reflect in our work, an unexpected insight into ourself, which, slowly transformed, has suddenly realized its own transformation. Then people come along, take an interest in the work of art, and, through that interest, engage the artist, who can so change his skin like a chameleon. They need this kind of engagement to transcend themselves. It does not cost them much."
 
 This is the beginning of a dialogue early on, where two characters debate with each other about the nature and purpose of art. It continues as a few more characters join and interject their opinions. But Adam's recent interest in helping the homeless becomes the new topic of discussion, until the two topics converge in the end.
 
@@ -248,7 +248,7 @@ Because of that experience, I began learning that piano piece, and need just ano
 
 ## Being misunderstood
 
-> “I cannot find my way. It seems to me that all this is a continuous running away \[...\] in a certain sense from oneself. But no, after all, Max is himself. He lives in the same world as every one of us. Yet Max does not have to run away. He has no sense of being chased. So this does not mean running away from oneself.”
+> "I cannot find my way. It seems to me that all this is a continuous running away \[...\] in a certain sense from oneself. But no, after all, Max is himself. He lives in the same world as every one of us. Yet Max does not have to run away. He has no sense of being chased. So this does not mean running away from oneself."
 
 It's hard to find a single quote that epitomizes this theme, but it's thoroughly spread throughout the film, from the very beginning to the very end.
 
@@ -258,7 +258,7 @@ But the moment he tries to explain his internal conflict, or even the fact that 
 
 ## Internal conflict
 
-> “There are things that have not yet matured. You are still really on the other side. But something is pulling you over. \[...\] But I am afraid that you will go blind. When you are deprived of your music, and this does not mature, it will be very dark. I do not know how long that darkness will last.”
+> "There are things that have not yet matured. You are still really on the other side. But something is pulling you over. \[...\] But I am afraid that you will go blind. When you are deprived of your music, and this does not mature, it will be very dark. I do not know how long that darkness will last."
 
 A strong current throughout the movie is the internal conflict Adam has. He is wrestling with questions, some of which he can't even make out yet, but he knows they are there. Some of the art connoisseurs who examine his artwork notice and discuss, through his art, an intense tension within the artist.
 
@@ -302,7 +302,7 @@ One woman put other and said we have multiple soulmates and multiple life cycles
 
 One woman said everyone has one soulmate together, Jesus.
 
-One man who was somewhat disoriented put other and said “fuck these hoes”.
+One man who was somewhat disoriented put other and said "fuck these hoes".
 
 One young woman said no and said it's actually optimistic because what if your soulmate dues while you're still alive and now you don't have one anymore?
 
@@ -324,7 +324,7 @@ Some people said you have to grow with each other and work towards becoming soul
 
 *12/29/2025*
 
-Yesterday was way too rainy to do a sign, so I waited for someone to come by for a conversation, a very uneventful day. So instead, I'll post about last week, when I did a “trade hats” sign.
+Yesterday was way too rainy to do a sign, so I waited for someone to come by for a conversation, a very uneventful day. So instead, I'll post about last week, when I did a "trade hats" sign.
 
 I started off with a fedora that I had, but which didn't quite match my outfit, which is why I had the idea. It was raining, but not as bad as yesterday, so the sign got a bit soaked.
 
@@ -344,7 +344,7 @@ Finally, a guy who was likely a homeless crackhead traded me and pulled one out 
 
 *1/4/2026*
 
-> “It's gonna be okay! Or it's not, I don't know.”
+> "It's gonna be okay! Or it's not, I don't know."
 > 
 > 	Good Luck, Have Fun, Don't Die
 
@@ -434,13 +434,13 @@ As a Catholic, I do firmly believe there is a mystical connection. I am convince
 
 If this is true, then it can be applied to all forms of art just as well. The pain you suffer throughout life is stored up in a treasury of sorts. Whatever endeavor you then apply yourself to, the pain is also applied to. The efficacy of the thing is magnified significantly. If it's art, then it's intended beauty is reproduced within its viewers. I think this is why the writings of the saints were so inspiring and produced so many conversions, and why Fulton Sheen was able to convert so many people.
 
-Dulling the pain through alcohol or drugs diminishes its effect. This is why Mary didn't say “we have no wine” but “they have no wine.” She did not drink any wine herself. Neither did Joseph. Art, or any creation, is most efficacious when it is carved out of pain.
+Dulling the pain through alcohol or drugs diminishes its effect. This is why Mary didn't say "we have no wine" but "they have no wine." She did not drink any wine herself. Neither did Joseph. Art, or any creation, is most efficacious when it is carved out of pain.
 
 # How alone do you feel?
 
 *1/12/2026*
 
-> “Life is pain, Highness. Anyone who says differently is selling something.”
+> "Life is pain, Highness. Anyone who says differently is selling something."
 > 
 > 	Dread Pirate Roberts
 
@@ -450,7 +450,7 @@ I'm writing this the next morning, and I wasn't paying very great attention yest
 
 Most people who answered are split between None and Kinda. They vastly outweigh those who are split between Very and 100%. I was very surprised. I thought there'd be fewer None and more Very. Could be selection bias, though. Maybe they felt too sad or afraid to answer.
 
-As usual, I didn't ask many people to do the survey. I would just stand there, and hold the marker out. A few times I softly said “survey?" when I saw people whose answer I was particularly curious about. Most of them just kept walking.
+As usual, I didn't ask many people to do the survey. I would just stand there, and hold the marker out. A few times I softly said "survey?" when I saw people whose answer I was particularly curious about. Most of them just kept walking.
 
 This is the first survey where I used a pencil to try and space the letters properly. I didn't use a ruler though, I just eyeballed it, so it still turned out a bit weird. But it seemed better proportioned than before! Ruler next week.
 
@@ -464,25 +464,25 @@ The proportions are different this time. I'm guessing it's because I've gotten b
 
 I didn't write any of the interactions down immediately afterwards like I did before. Partly because it was so cold that my fingers were barely working. Also, two weeks ago, a group of three gang members tried to steal my phone. And last week, someone stole my joke sign and ran off.
 
-One young woman who looked very sad in her eyes put two marks for 100%, telling me “it's 200%."
+One young woman who looked very sad in her eyes put two marks for 100%, telling me "it's 200%."
 
-One young man who looked somewhat high, and both sad and angry in his eyes, drew a giant “100”. It looks like he also crossed it off, but I don't remember that part.
+One young man who looked somewhat high, and both sad and angry in his eyes, drew a giant "100". It looks like he also crossed it off, but I don't remember that part.
 
 In fact, almost everyone who put 100% looked very, very sad in their eyes. I really wanted to comfort them, but I couldn't do much. I told some that I felt the same way, I told some that I hoped it got better, and all left with an awkward goodbye. There's not much I can do.
 
-One young woman with her friend did ask “what's the catch?" They felt very comfortable when I said that I would put any details people give in my book. Maybe I should put this info on the sign itself next time.
+One young woman with her friend did ask "what's the catch?" They felt very comfortable when I said that I would put any details people give in my book. Maybe I should put this info on the sign itself next time.
 
 Two young women were across the street, and saw my sign, and after a little discussion, they turned to cross my way, literally crossing during a red light between cars, instead of the way they planned to cross. One told me she was convinced by the other to do the survey, because it's fun to do these kinds of social experiments. They said something like, it's not like now we can't go ice skating afterwards.
 
-One woman, who had to be about 55 and had short hair, put None or Kinda, I forget which. She told me, “it's hard to feel alone with so much activism.” She said a little more that I can't remember. To her, companionship apparently seems to mean having political solidarity.
+One woman, who had to be about 55 and had short hair, put None or Kinda, I forget which. She told me, "it's hard to feel alone with so much activism." She said a little more that I can't remember. To her, companionship apparently seems to mean having political solidarity.
 
-One woman, who had to be about 65, passed me by, then stopped, turned around, and asked rather angrily, “what will you do with it?" After I answered, she again rather angrily said, “and then what?" After I said I would put the results in my book, she turned and walked off. I still have no idea what she could possibly have been so upset about.
+One woman, who had to be about 65, passed me by, then stopped, turned around, and asked rather angrily, "what will you do with it?" After I answered, she again rather angrily said, "and then what?" After I said I would put the results in my book, she turned and walked off. I still have no idea what she could possibly have been so upset about.
 
-One middle aged woman, who I think put None, told me that she liked a quote from a yogi who said “there is no other.” I told her it reminded me of a quote from the philosopher Bill Hicks, not realizing she would recognize that name. I didn't tell her the quote, only that it was in the song Third Eye by Tool. I was glad she didn't realize my comparison was not a positive one. I was not at all in the mood to have a religious debate. She was all smiles too.
+One middle aged woman, who I think put None, told me that she liked a quote from a yogi who said "there is no other." I told her it reminded me of a quote from the philosopher Bill Hicks, not realizing she would recognize that name. I didn't tell her the quote, only that it was in the song Third Eye by Tool. I was glad she didn't realize my comparison was not a positive one. I was not at all in the mood to have a religious debate. She was all smiles too.
 
 One young man put None, telling me that he moved here 6 months ago, and it can be lonely when you move to a new place, until you meet people and find the local drug supply. I guess to him loneliness means not having people to do drugs with. I suppose everyone's definition of friendship means having people who you can spend time with.
 
-One young woman, who was very friendly, began to ask me about my answer and why. I did tell her it was 100%. She asked why, and I said it's like that saying, you can be in a room full of people but still feel completely alone. She said “are you okay with it?" I said “yeah, you just get used to it.”
+One young woman, who was very friendly, began to ask me about my answer and why. I did tell her it was 100%. She asked why, and I said it's like that saying, you can be in a room full of people but still feel completely alone. She said "are you okay with it?" I said "yeah, you just get used to it."
 
 That's all I remember off the top of my head.
 
@@ -500,7 +500,7 @@ It seems to me that, if you like any music, it says something about your persona
 
 *1/20/2026*
 
-It was way too cold to do a survey last Sunday. And a few days beforehand, my question “How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds.
+It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds.
 
 So that gave me an idea. I've been wanting to do a social experiment, where I hold up a sign inviting people to a group discussion at a specific time on a specific topic. Why not do it with this one?
 
@@ -568,7 +568,7 @@ This is in fact true for *all babies.* They're useless drains on society, except
 
 For most of last month, I felt that I consumed far more value than I contributed, and that anyone else could have contributed it instead, and they'd probably do a better job too, and it made me feel utterly worthless and defeated.
 
-That's also my answer to the theological question that I've never heard a satisfactory answer for yet: how can sins against no one in particular be grave? The typical answer has always been “it's against God,” and I never liked that answer. But now it all makes sense to me: it's grave because you're *destroying* the person you could and should *become*, the person that society *needs you* to become.
+That's also my answer to the theological question that I've never heard a satisfactory answer for yet: how can sins against no one in particular be grave? The typical answer has always been "it's against God," and I never liked that answer. But now it all makes sense to me: it's grave because you're *destroying* the person you could and should *become*, the person that society *needs you* to become.
 
 Because *everyone* is unique. *Every single person* has value that *only they* can give to the world. I'm fully convinced of it.
 
@@ -576,7 +576,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 *2/15/2026*
 
-> “Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that.”
+> "Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that."
 > 
 > 	GLaDOS
 
@@ -620,7 +620,7 @@ One person said it depends on the day. I fully agree with that, I varies a lot f
 
 Another young man I met last week, who I showed the song Sol and Luna by Joep Beving to last week, took the survey, and I saw him again after the survey and told him about the woman who put Never. He said it's got to be hard going through life like that, that you'd have to have the lowest self esteem ever, and I think he said it seems like a fate worse than death. I am reminded of that Nathan Fielder sketch.
 
-Afterwards, as I was posting the blog at McDonald's, I saw an acquaintance and asked his thoughts. He said “sometimes” and said it's because at work he puts in a good effort, and with relationships too, but he said “sometimes I have my head up my ass.”
+Afterwards, as I was posting the blog at McDonald's, I saw an acquaintance and asked his thoughts. He said "sometimes" and said it's because at work he puts in a good effort, and with relationships too, but he said "sometimes I have my head up my ass."
 
 ## My thoughts
 
@@ -638,17 +638,17 @@ Another thing I noticed is that who I surround myself with does affect how worth
 > 
 > 	Donnie Darko
 
-I started sketching a few weeks ago. I was bored and browsing reddit and came across the “reddit gets drawn badly” sub. So I took a shot at it while at McDonald's using an index card and pencil I had with me. After about two weeks, I had done about 33 or so sketches of people on reddit asking to be drawn.
+I started sketching a few weeks ago. I was bored and browsing reddit and came across the "reddit gets drawn badly" sub. So I took a shot at it while at McDonald's using an index card and pencil I had with me. After about two weeks, I had done about 33 or so sketches of people on reddit asking to be drawn.
 
 People have told me I have a natural gift for it. Still not sure what good it's for, or how I can make any use of this talent.
 
-*Update 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my “talent.”
+*Update 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
 
 # Honk if you hate honking
 
 *2/22/2026*
 
-> “This might sound crazy, but *AHHHHHHH!!!!!!*”
+> "This might sound crazy, but *AHHHHHHH!!!!!!*"
 > 
 > 	Norm MacDonald
 
@@ -668,9 +668,9 @@ The first side got filled up fast, because the first people to take it were very
 
 Two problems with this one.
 
-First, the wording was too ambiguous. I wanted an option that meant “men should *never* ask women out, *only* women should do the asking” but that didn't translate well when people read “preferred” or “ideal”. They just took those to mean an emphatic “yes”. I tried explaining that to a few people, but gave up on that fairly quickly.
+First, the wording was too ambiguous. I wanted an option that meant "men should *never* ask women out, *only* women should do the asking" but that didn't translate well when people read "preferred" or "ideal". They just took those to mean an emphatic "yes". I tried explaining that to a few people, but gave up on that fairly quickly.
 
-Second, the wording was inconsistent in the redo. There's a big difference between “should” and “can”.
+Second, the wording was inconsistent in the redo. There's a big difference between "should" and "can".
 
 ## Results
 
@@ -679,27 +679,27 @@ No!		32
 Unideal	30  
 Fine		112  
 Ideal!		63  
-“I'm gay”	12
+"I'm gay"	12
 
-If we add “no” to “not ideal” (roughly 62) and “fine” to “ideal/preferred” (roughly 175) then it looks like a 1:3 ratio.
+If we add "no" to "not ideal" (roughly 62) and "fine" to "ideal/preferred" (roughly 175) then it looks like a 1:3 ratio.
 
 About twice as many people think yes, it's at least fine if not great for women to ask men out.
 
 That's actually fairly surprising, to have such a low ratio, considering Chicago is so liberal.
 
-Also, near the beginning of the second version, someone added “I'm gay” and a few people put themselves. Some people accidentally added to it when they meant “ideal!"
+Also, near the beginning of the second version, someone added "I'm gay" and a few people put themselves. Some people accidentally added to it when they meant "ideal!"
 
 ## Demographics
 
-Most of the people who put “no” and “not ideal” were young people, which was very surprising. A few were middle aged. You'd think younger people would be more progressive, and older people would be more traditional.
+Most of the people who put "no" and "not ideal" were young people, which was very surprising. A few were middle aged. You'd think younger people would be more progressive, and older people would be more traditional.
 
-In fact, one older woman asked who put “no” when there was only one, and I said it was an older woman, and she said “oh that makes sense, it's a generation thing.”
+In fact, one older woman asked who put "no" when there was only one, and I said it was an older woman, and she said "oh that makes sense, it's a generation thing."
 
 I think all old people only put ideal or fine. I don't think any old people put no or unideal.
 
 Fine/ideal were fairly mixed in age, ethnicity, culture. No/unideal were fairly mixed in ethnicity, culture, and gender.
 
-I took this note after the survey but don't remember what it means: “More men than women seemed to put ideal/preferred.”
+I took this note after the survey but don't remember what it means: "More men than women seemed to put ideal/preferred."
 
 It seems that older people are generally more liberal, and younger people are generally more progressive!
 
@@ -707,9 +707,9 @@ It seems that older people are generally more liberal, and younger people are ge
 
 There weren't that many conversations.
 
-For the people who put “no” I said “more old fashioned, eh?" But most didn't answer or just smiled, a small few said yes or nodded.
+For the people who put "no" I said "more old fashioned, eh?" But most didn't answer or just smiled, a small few said yes or nodded.
 
-A young woman who identifies as a “guy,” yet seems very traditionally feminine, wrote “well frick, someone's got to” on the second survey. Interesting that she implied that men aren't asking women out.
+A young woman who identifies as a "guy," yet seems very traditionally feminine, wrote "well frick, someone's got to" on the second survey. Interesting that she implied that men aren't asking women out.
 
 Related to that, one confident young man who seems like a gym bro, said that it's dangerous for men to ask women out, because if they read the situation wrong, all it takes is one accusation of harassment, and he gets MeToo'd and his life is ruined.
 
@@ -717,15 +717,15 @@ One young man who I think identifies as gay and is usually dressed very effemina
 
 One person said it's the man's job to lead in a relationship.
 
-## “What is masculinity?"
+## "What is masculinity?"
 
 I actually did this survey on Saturday instead of Sunday like I usually do. After talking to some priests, I agree with them that surveys are too much work for Sunday, and I'm not getting the rest that my soul needs that day.
 
-So this Sunday, I intended to take the day off, and enjoy some cigars. I made an ad hoc cardboard sign that said “aura farming corner” as social commentary on how people look at me because of how I'm dressed, and smoked my cigar near that sign for a while, and a few people snapped some photos, and a few guys laughed or said something approving.
+So this Sunday, I intended to take the day off, and enjoy some cigars. I made an ad hoc cardboard sign that said "aura farming corner" as social commentary on how people look at me because of how I'm dressed, and smoked my cigar near that sign for a while, and a few people snapped some photos, and a few guys laughed or said something approving.
 
 During that time, I ran into a young man I met and talked to a few times, and we talked about potential surveys about masculinity. He brought up a Dostoevsky's book, which I'm sure he said was *The Underground Man* but I think he meant *Notes from Underground*, and Kierkegaard's book *The Sickness Unto Death*. I gave him a cigar and he smoked it all wrong.
 
-But besides that, it was such a boring day, and I have no one in my life to talk to, so I made another ad hoc cardboard sign that said “what is masculinity?" and affixed it to the light post with a stick. I almost think resourcefulness is a masculine trait.
+But besides that, it was such a boring day, and I have no one in my life to talk to, so I made another ad hoc cardboard sign that said "what is masculinity?" and affixed it to the light post with a stick. I almost think resourcefulness is a masculine trait.
 
 I got only two answers from people who I've talked to before. The first was that its entirely a social construct, and that it's pushed on boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are.
 
@@ -749,7 +749,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 
 *3/7/2026*
 
-> “What the hell is wrong with your face?”
+> "What the hell is wrong with your face?"
 > 
 > 	Matan Even to Steiny
 
@@ -817,7 +817,7 @@ And I saw about 5 or 6 more students I knew, and excitedly told them about the e
 
 Later a fairly extroverted man, neither young nor old, in the midst of his friend group, took the third card as he walked by, saying it sounded interesting. He probably threw it away shortly after.
 
-The fourth one was a young black man with a group of his friends who I had seen before. They did one of my surveys and I think saw some of my funny signs. They asked if they could interview me for their own social media the other day, and I said no, but this time I said sure. They handed me a mic and asked two questions: “what would make this city a better place?" and I said “if more people made little sacrifices to help others.” They said “very unique answer” and said “final question” (they only asked two questions), “what's your palace, your happy place?" I said I had none. They offered some examples or suggestions, and I said “nope” “really?" “yeah I'm just tired of this life, I'm ready to go.” They tried to dap but I did a fist bump, I never learned how to dap up and I was holding their mic. Then I walked away, and they probably threw the index card out too.
+The fourth one was a young black man with a group of his friends who I had seen before. They did one of my surveys and I think saw some of my funny signs. They asked if they could interview me for their own social media the other day, and I said no, but this time I said sure. They handed me a mic and asked two questions: "what would make this city a better place?" and I said "if more people made little sacrifices to help others." They said "very unique answer" and said "final question" (they only asked two questions), "what's your palace, your happy place?" I said I had none. They offered some examples or suggestions, and I said "nope" "really?" "yeah I'm just tired of this life, I'm ready to go." They tried to dap but I did a fist bump, I never learned how to dap up and I was holding their mic. Then I walked away, and they probably threw the index card out too.
 
 I created a reddit thread for The Travelling Note Card. If nothing comes of it after a week, then I'll consider it a failed experiment, but still, lessons learned. *Update:* Only one person posted in the thread. I have since deleted the sub. It was a failed experiment, but worth a try I suppose.
 
@@ -855,9 +855,9 @@ Then three young men came up and added two lines of curly hair and a Bindi (the 
 
 Then someone added a nose chain and someone added a neck line, I think.
 
-Then a young couple added a French beret hat and the blue “wings” which I think he said were meant to be part of her flowing dress?
+Then a young couple added a French beret hat and the blue "wings" which I think he said were meant to be part of her flowing dress?
 
-The woman also added eyes using one stroke each, marking the first time people started getting very creative with their “3 strokes” rule.
+The woman also added eyes using one stroke each, marking the first time people started getting very creative with their "3 strokes" rule.
 
 Then someone added I think just a red heart?
 
@@ -893,7 +893,7 @@ Also, from a distance, most of the words are too small, and there are too many w
 
 I also need to not get distracted by conversations with friends. There's a good chance I would have recognized the problematic people if I hadn't been distracted while they approached.
 
-I feel like the subject I chose, “an imaginary woman's close-up” was too limiting. Perhaps it needs to be a full body portrait. I would be hesitant to choose anything other than a person, for a few reasons. First, because people have the right balance of simplicity and complexity. Second, because everyone knows what a person looks like, but I can't imagine any other object that's as universally known.
+I feel like the subject I chose, "an imaginary woman's close-up" was too limiting. Perhaps it needs to be a full body portrait. I would be hesitant to choose anything other than a person, for a few reasons. First, because people have the right balance of simplicity and complexity. Second, because everyone knows what a person looks like, but I can't imagine any other object that's as universally known.
 
 Finally, I felt like the canvas was too small. This is just a gut feeling. I can't think of any concrete issues with this one, which was about 3x2 feet.
 
@@ -903,13 +903,13 @@ I'll probably do this again next Sunday, but I have a few ideas of how to do it 
 
 First, use fewer words, and bigger words.
 
-I think “Collaborative Art” is good, but needs to be 2x or 3x as big.
+I think "Collaborative Art" is good, but needs to be 2x or 3x as big.
 
 Most of the rules can be omitted.
 
-I think I'll keep 3 strokes per person, but get rid of the “per 30 minute period” and emphasize that they must be *simple* strokes.
+I think I'll keep 3 strokes per person, but get rid of the "per 30 minute period" and emphasize that they must be *simple* strokes.
 
-I'm not sure whether the time needs to be there. Maybe “until 6:00pm today” is good enough.
+I'm not sure whether the time needs to be there. Maybe "until 6:00pm today" is good enough.
 
 I *almost* want to do two separate canvases, one that's meant to be realistic, and one that's meant to be cartoonish.
 
@@ -928,11 +928,11 @@ Like last week, I again did a survey in front of St. Peter's, the Catholic Churc
 
 This time, I wanted to see how often people are in mortal sin. Obviously it's a vulnerable question, so I didn't expect many answers. But I got five!
 
-All answers were from after Mass except my own (I put “daily”). Everyone simply said their answers verbally except for one man:
+All answers were from after Mass except my own (I put "daily"). Everyone simply said their answers verbally except for one man:
 
-The first answer was a big “X” next to “never”, which an extremely confident, obese Italian man drew.
+The first answer was a big "X" next to "never", which an extremely confident, obese Italian man drew.
 
-The only woman to answer said “daily” and I applaud her honesty. One man said “weekly” and another said “yearly” and that's it.
+The only woman to answer said "daily" and I applaud her honesty. One man said "weekly" and another said "yearly" and that's it.
 
 The reason I chose this question is because I have a few theories. I believe most people probably fall into mortal sin at least monthly. I believe women probably think they sin less than men, and I think men agree. I have theories on which types of people think they sin more or less than others. I also believe priests are not actually helping most people to quit their habitual sins.
 
@@ -958,7 +958,7 @@ Next week, I want to do another survey, but I am very concerned that the one sec
 
 *3/19/2026*
 
-> “It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business.”
+> "It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business."
 > 
 > 	David Bowie
 
@@ -984,7 +984,7 @@ There are certain subjective experiences that I have had, which were so intensel
 
 I would almost *pay them* to experience that art, simply because of how desperately my heart longed to recreate an experience it loved within another heart.
 
-There is so much more to life than money. Being evil is a quick an easy way to make significant money, and money does not improve the quality significantly. Yet we're here in this world, “and the laborer deserves his wages.” So there is value in art.
+There is so much more to life than money. Being evil is a quick an easy way to make significant money, and money does not improve the quality significantly. Yet we're here in this world, "and the laborer deserves his wages." So there is value in art.
 
 I did this sign for about 2 or 3 hours, which was enough time to think of my answer:
 
@@ -996,7 +996,7 @@ I did this sign for about 2 or 3 hours, which was enough time to think of my ans
 
 I think it's just enough for one of these to be present to give art value. The more are present, the more the value increases.
 
-I almost added \#4 as “Significance of the Creator” meaning, for example, if your favorite singer drew it, it would inherently have more value to you, but that's really just a specific variation of \#3.
+I almost added \#4 as "Significance of the Creator" meaning, for example, if your favorite singer drew it, it would inherently have more value to you, but that's really just a specific variation of \#3.
 
 What do you think? What gives art its value? How do you know how to price your art? How do you decide what to pay for art?
 
@@ -1150,11 +1150,11 @@ A good number of people did a double take a smiled. Many of them took photos. So
 
 Someone asked if my soulmate has to have any political preference and I said no. In retrospect I think ideally she would be apolitical, thinking politics is mostly for show, but I'm not firm on that.
 
-One young woman I know, who back in December wanted to hook up and was disappointed that I wouldn't (“are you still trying to be virtuous?” she said), read the sign today and suggested that maybe I'm looking for a female version of myself. It was an interesting thought I hadn't considered. After some thought, I think I'm just looking for someone in the same state of mind, with a common disillusionment. I'd be okay if she was wildly different in most ways.
+One young woman I know, who back in December wanted to hook up and was disappointed that I wouldn't ("are you still trying to be virtuous?" she said), read the sign today and suggested that maybe I'm looking for a female version of myself. It was an interesting thought I hadn't considered. After some thought, I think I'm just looking for someone in the same state of mind, with a common disillusionment. I'd be okay if she was wildly different in most ways.
 
 Another young woman I know, also a college student, and one who feels like a little sister to me, came up and we talked for a while about many things. I told her about what the other young man said before I did the sign, and she suggested that it comes from the fact that he's so young and inexperienced. She suggested that the about me section should be equal in length to the about her section to be fair and balanced. I protested that my book and snowball business counted as about 5 slots.
 
-One guy who was probably high on weed but generally seemed normal functioning, asked me “what, did someone kidnap her?" And after trying to explain it a few times he seemed to not get the idea behind the sign and walked on. It was kinda funny how much he seemed almost annoyed at me and my sign while at the same time seeming to not care at all.
+One guy who was probably high on weed but generally seemed normal functioning, asked me "what, did someone kidnap her?" And after trying to explain it a few times he seemed to not get the idea behind the sign and walked on. It was kinda funny how much he seemed almost annoyed at me and my sign while at the same time seeming to not care at all.
 
 Near the very end, a young black woman came up and asked if she has to be in her 30s and I said yeah. She said she is just a number baby and she's 25 and has 3 kids, as she walked back to her group. Her tone was clearly that she was joking but perhaps genuinely down.
 
@@ -1166,11 +1166,11 @@ I kept the sign. Not sure what to do with it. Maybe use it again some day.
 
 I tried to get across a few points about my dream girl as concisely as I could. Hence the short lines.
 
-The last line, “misses a smell she can't remember,” for example, is to find a woman who is tired of a life of self indulgence and superficiality, who longs for a time when life was more vibrant and colorful and innocent and wholesome and true.
+The last line, "misses a smell she can't remember," for example, is to find a woman who is tired of a life of self indulgence and superficiality, who longs for a time when life was more vibrant and colorful and innocent and wholesome and true.
 
 The idea that the woman should be shorter and younger than the man is deeply rooted in the idea of Adam and Eve and their creation in Genesis 2. A man has a mission and must invite the right woman into it. This is also why women wait for men to ask them out or ask for their number. They instinctively know that if they do the initiating, then they have veered off the path of their own happy destiny.
 
-“Doesn't care what she looks like anymore,” and in fact barely puts herself together and has given up on makeup, is also based on Adam and Eve and the dragon, the first love triangle ever, which I will have to elaborate more on in my book. But the short version is that she no longer wants to create her own vision of reality physically through brute force.
+"Doesn't care what she looks like anymore," and in fact barely puts herself together and has given up on makeup, is also based on Adam and Eve and the dragon, the first love triangle ever, which I will have to elaborate more on in my book. But the short version is that she no longer wants to create her own vision of reality physically through brute force.
 
 I didn't put my requirement that she swore off sex like I planned to, because I wanted to keep the sign PG. But the idea is that she sees that by itself sex is empty, and she longs for a deeper connection. It's not to say it can't strengthen a connection, but that it's not a useful means to building one.
 
@@ -1186,7 +1186,7 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 ## Prologue
 
-The sign was originally going to be “do you *feel* like God loves you?" Because I rarely do, and I was going to do it outside St. Peter's again. The only time I *feel* like he does is when I'm first waking up in the morning under warm, soft, cozy blankets and my mind is blank. I did do this survey outside St. Peter's but I made it more generic in case I wanted to do it elsewhere.
+The sign was originally going to be "do you *feel* like God loves you?" Because I rarely do, and I was going to do it outside St. Peter's again. The only time I *feel* like he does is when I'm first waking up in the morning under warm, soft, cozy blankets and my mind is blank. I did do this survey outside St. Peter's but I made it more generic in case I wanted to do it elsewhere.
 
 One or two priests have said I shouldn't work on Sundays and should find something else to do, like a hobby or helping at a soup kitchen, but I think this counts as one of the seven spiritual works of mercy, which are allowed today.
 
@@ -1223,13 +1223,13 @@ One group of three black friends all put Rarely. I found it odd because they see
 
 A few people asked if there was a Sometimes, and I had to explain that Often is meant to be somewhere between Rarely and Usually but I couldn't think of a better word. So they all put Often, except one person drew a tally between Often and Usually, and another person called out Sometimes and I drew a tally next to that one for them. In retrospect, I think Sometimes probably means Rarely.
 
-A large Ukrainian or something man came by and did his answer and asked for my answer and I said Rarely and he gave me a fist bump and then said something like “I love you bro” and walked away. I can't describe how it went down that well in words, but just know that in person, it was one of the coolest things ever, not even a little weird. He was just *that guy.*
+A large Ukrainian or something man came by and did his answer and asked for my answer and I said Rarely and he gave me a fist bump and then said something like "I love you bro" and walked away. I can't describe how it went down that well in words, but just know that in person, it was one of the coolest things ever, not even a little weird. He was just *that guy.*
 
 I saw another young couple that I had met before and they remembered me but I don't remember our conversation, only that I met them before, and only because the girl's eyes were so locked in and so big and so round and so doey. The couple were also probably high as frick though because they said they feel loved by the sun and the moon who look after them from above or something. I'm not doing justice to how little what they said made sense. She stared at me silently with blank, happy eyes for *so long* bro, literally.
 
 ## Events
 
-One of my close acquaintances stopped by but was running late for something. She said “are you good?" and her question threw me off, because usually people only ask that when something is wrong, and I wasn't aware of giving off any such vibe. I asked her what she meant and she clarified asking if I'm okay, and I said “never, but you're running late.” So she left, and I forgot to ask if she watched that movie yesterday that she said she was going to and which I recommend to people. I doubt it, but it doesn't matter.
+One of my close acquaintances stopped by but was running late for something. She said "are you good?" and her question threw me off, because usually people only ask that when something is wrong, and I wasn't aware of giving off any such vibe. I asked her what she meant and she clarified asking if I'm okay, and I said "never, but you're running late." So she left, and I forgot to ask if she watched that movie yesterday that she said she was going to and which I recommend to people. I doubt it, but it doesn't matter.
 
 It was freezing and sometimes raining so I took a lot of breaks in that little area and sang some songs from my playlist of genre bending cover songs. Among the ones that fit the theme for today was Mad World (Gary Jules did it better), and Creep. I wanted to see what would happen if I sang to myself in public. It turns out nothing. People just ignore you. As I was walking away from the cigar shop, a young woman walked by who was singing audibly with her headphones on, a rare treat. I almost stopped her to say I was just doing that before I bought my cigar, but didn't.
 
@@ -1237,7 +1237,7 @@ I gave a few people a light with my giant lighter including a homeless woman who
 
 I helped someone move a solid wood desk about half a block. For those two minutes I felt like a useful human being.
 
-I saw a Panera employee try to get some police officers attention and failed to so I asked what's up and she said there's a guy in Panera bothering people so I offered to help defuse the situation which is one of my unusual talents, I've defused and deescalated arguments and fights in public many times; on the train, in fast food places or drive thrus, it's an incredibly fun gift, but one I rarely get to use. She said sure and we went over there but the guy left already. Shortly after, police came to Panera. Later police came again to Panera and I asked, “again?" One said yeah and another said “it wasn't you was it? Lol.”
+I saw a Panera employee try to get some police officers attention and failed to so I asked what's up and she said there's a guy in Panera bothering people so I offered to help defuse the situation which is one of my unusual talents, I've defused and deescalated arguments and fights in public many times; on the train, in fast food places or drive thrus, it's an incredibly fun gift, but one I rarely get to use. She said sure and we went over there but the guy left already. Shortly after, police came to Panera. Later police came again to Panera and I asked, "again?" One said yeah and another said "it wasn't you was it? Lol."
 
 Around 6pm this guy who was 4 inches taller than me came over and asked if my sign was religious, and started ranting about politics and evangelicals for literally 20 minutes, saying people on the left need to get guns, how women are dying because of right wingers, how he used to live in his car for a decade, among many other things. At some point, when he was very heated about a certain topic, I said I can't agree with him on his moral stance because I'm Catholic, and I wondered if he would get violent over it, but he didn't. Anyway he made me miss my train. A lot of people looked like they wanted to do my survey but kept walking presumably because he was there, until one young black woman came up with her friends and just butted in and started doing the sign, at which point the man ranted 20 seconds more about something and finally left.
 
@@ -1249,13 +1249,13 @@ I rarely get pissed off by anything or anyone while doing my signs, even when ga
 
 One couple who were about 65 and looked like vegan hikers wandered by, looking at their phone and trying to figure out how to get to their destination.
 
-As the man passed me by smilingly, he didn't even look at my sign, but looked at me smilingly, and shook his head no, and waved his hand as if to say “pass,” and kept walking by.
+As the man passed me by smilingly, he didn't even look at my sign, but looked at me smilingly, and shook his head no, and waved his hand as if to say "pass," and kept walking by.
 
 I saw him come back my way about 2 minutes later, and while his wife was checking directions, the man smilingly looked at my sign for a solid 10 seconds while he stood there waiting for her to figure out the directions.
 
-As they walked past me again, I said “survey?" He smilingly said “sorry I don't have any money” as he walked past me with his navigator wife. I replied “I said nothing about money” while they were still in earshot and they kept walking. I said “that was rude” but they didn't turn around.
+As they walked past me again, I said "survey?" He smilingly said "sorry I don't have any money" as he walked past me with his navigator wife. I replied "I said nothing about money" while they were still in earshot and they kept walking. I said "that was rude" but they didn't turn around.
 
-I felt some emotions in that moment. I didn't say anything else, but if I had to put words to those emotions retrospectively, they'd be: “The heck dude. You had plenty of time to read my sign, and clearly read some of it, and saw nothing about money. And I didn't ask for money, or mention money, and I'm wearing $600 Hugo Boss pants, a $400 wool overcoat, and $160 Timberlands. I'm deeply offended.”
+I felt some emotions in that moment. I didn't say anything else, but if I had to put words to those emotions retrospectively, they'd be: "The heck dude. You had plenty of time to read my sign, and clearly read some of it, and saw nothing about money. And I didn't ask for money, or mention money, and I'm wearing $600 Hugo Boss pants, a $400 wool overcoat, and $160 Timberlands. I'm deeply offended."
 
 Of course I didn't say any of this, and my emotions might have overreacted, but how arrogant do you have to be to smilingly stare at a survey with *very* few words, being held by an expensively dressed man, and assume he's begging?
 
@@ -1275,7 +1275,7 @@ We talked for a bit, and I shared my cookies with him. I showed him my survey, a
 
 I know a few people who care about me, and seemingly not for any selfish reasons, nor as a mere reflection of their own conceit, but just out of genuine and selfless compassion. When I talk to those people, I feel loved.
 
-My tentative plan next week is to do “Do you feel worthy of love?" I wonder what makes a person feel that way or not. This time I'll add “bonus question: why?" like I planned to do this week but didn't.
+My tentative plan next week is to do "Do you feel worthy of love?" I wonder what makes a person feel that way or not. This time I'll add "bonus question: why?" like I planned to do this week but didn't.
 
 # When I'm happy
 
@@ -1287,7 +1287,7 @@ This morning, I have been drawing quick sketches of people on reddit asking to b
 
 I am afraid to go darker (though it looks darker in person). I just love it so much. I think it *perfectly* captures her soul, a sense of innocent, naive, childish, wholesome peace. The kind *everyone* should experience.
 
-My first two thoughts when I saw her was, “wow, she looks *exactly* like someone I know,” and, “wow, she's so *beautiful.*" I don't remember which one came first. It turns out she looks just like one of the librarians here.
+My first two thoughts when I saw her was, "wow, she looks *exactly* like someone I know," and, "wow, she's so *beautiful.*" I don't remember which one came first. It turns out she looks just like one of the librarians here.
 
 Most of the time, when I draw people on reddit asking to be drawn, it's just for practice, and it's fun, but there's a medium threshold for who I choose. I choose men who are handsome and women who are beautiful, and only when they're in relatively still and calm poses, for some reason.
 
@@ -1319,7 +1319,7 @@ I wonder if this is where the cultural habit came from of wishing people a good 
 
 But most especially, loving someone who *needs* love, makes me happy. This is, I think, where I got my set of qualifications for a potential soulmate from. I think, in general, my heart yearns to love those who need love the most. People who have made mistakes, who perhaps think they don't deserve love, or who maybe the world agrees don't deserve love. These are the ones that call out to my heart, "*love me!*" and my soul responds "*bet!*"
 
-It lines up with a verse that just came to mind, “we love because he first loved us.” (1 John 4:19) So, I guess that's a pretty cool little divine proof that my thoughts are on point.
+It lines up with a verse that just came to mind, "we love because he first loved us." (1 John 4:19) So, I guess that's a pretty cool little divine proof that my thoughts are on point.
 
 Don't get me wrong. None of what I'm saying implies anything creepy. I have thoughts like this all the time, about people on the train, at restaurants, people I see walking down the street, or even my friends, and these thoughts go as quickly as they come, and I forget about people as quickly as anyone else, unless they become a part of my life. I am just comfortable enough in my own innocent intentions to be vulnerable about my deepest thoughts here, especially knowing damn well nobody reads this thing.
 
@@ -1327,7 +1327,7 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 
 *3/28/2026*
 
-> “I guess some people are just born with tragedy in their blood.”
+> "I guess some people are just born with tragedy in their blood."
 > 
 > 	Richard Kelly
 
@@ -1343,7 +1343,7 @@ I remember one acquaintance passing me by, smiling and waving at me, and when I 
 
 For the bonus question, at least a few people thought they should write it down, and I had to explain it was meant to be a conversational discussion question.
 
-Nobody could really answer the bonus question beyond “we are all worthy of love, because we are all human.”
+Nobody could really answer the bonus question beyond "we are all worthy of love, because we are all human."
 
 One or two people said that it's complicated, because there's different kinds of love. I agree with that. Love from family, friends, and romantic partner, are all different.
 
@@ -1365,7 +1365,7 @@ Besides that, I don't remember *anything* about the demographics or answers or c
 
 This morning (Sunday), I used the same exact survey outside St. Peter's after Mass. I want to start doing my surveys over there too since I'm Catholic and to mix things up a bit. And since I was reusing a mostly finished survey, it hopefully gave those people more confidence to try the survey.
 
-The homeless guy I've met a few times answered me with Sometimes, and said people “poop on him,” telling he he means they treat him like he's not even a person.
+The homeless guy I've met a few times answered me with Sometimes, and said people "poop on him," telling he he means they treat him like he's not even a person.
 
 Two Catholics put Never. There were two more answers that I didn't pay enough attention to.
 
@@ -1437,21 +1437,21 @@ One person put Yes three times in a row!
 
 One fun young couple came up and asked me to explain it, and the young woman asked if she could put a Please Stop just to mess with people, and she put two, one far apart from the other intentionally. I like their style!
 
-One young woman jokingly almost put Please Stop but put yes. Her friend said “I encourage young talent.” I guess I'm young now?
+One young woman jokingly almost put Please Stop but put yes. Her friend said "I encourage young talent." I guess I'm young now?
 
 A policeman tallied yes, and that I got some good surveys. That was unexpected!
 
 A good five or ten people who have done my surveys before explicitly said while tallying yes that they love my surveys. That made me really happy.
 
-I think it was one of them who said, “please don't quit the surveys, they're enjoyable.” That also made me very happy.
+I think it was one of them who said, "please don't quit the surveys, they're enjoyable." That also made me very happy.
 
 Someone, perhaps the same person who said that last thing, asked if I'm going to keep doing them in the coming months, and was happy when I said yes!
 
-Several times, people walked by who did a double take and a visible look like “huh?" I didn't add them though.
+Several times, people walked by who did a double take and a visible look like "huh?" I didn't add them though.
 
 Many times, there were people who work or live locally who I've seen many times before, who still didn't look at my survey, or merely glanced at it briefly, not long enough to read it. They very obviously would have put Please Stop. I wanna say it was like 20 people.
 
-The one and only time I asked someone “what topics” when they put Some Topics, they quickly said something that I didn't quite catch as they were walking away, as if they didn't really feel comfortable having a conversation, and that's exactly why I haven't been asking anyone follow-up questions. It's hard for me to feel out the vibe of when someone wants to stay and chat, and when they don't. I'll have to practice more. Speedrunning my character arc is fun but hard.
+The one and only time I asked someone "what topics" when they put Some Topics, they quickly said something that I didn't quite catch as they were walking away, as if they didn't really feel comfortable having a conversation, and that's exactly why I haven't been asking anyone follow-up questions. It's hard for me to feel out the vibe of when someone wants to stay and chat, and when they don't. I'll have to practice more. Speedrunning my character arc is fun but hard.
 
 One young woman who did the survey passed me again later and saw the Please Stops and as she walked passed shared her sympathy with me over it. That was so sweet!
 
@@ -1461,7 +1461,7 @@ Near the end, I gave some art students my business card, telling them I tried my
 
 Three young men came up and asked what I thought of Palestine, and I said I'm apolitical. They said by paying taxes I'm supporting genocide. Two of them said they were Jewish. I said I pay taxes to avoid going to jail and it's not really up to me what happens to the taxes. At first they were somewhat confrontational, but after they asked about my surveys and I explained what they were like, one of them tallied yes, and they kind of changed tone.
 
-He was about to use his own pen, but I wasn't sure what he was going to try to write. So I said he has to use my marker, and when he asked why, I said it's just part of the rules. I wanted to say, “sorry, I don't make the rules,” which is funny because I do, in fact, make the rules lol. But I forgot.
+He was about to use his own pen, but I wasn't sure what he was going to try to write. So I said he has to use my marker, and when he asked why, I said it's just part of the rules. I wanted to say, "sorry, I don't make the rules," which is funny because I do, in fact, make the rules lol. But I forgot.
 
 Another guy in their group asked if he could write his own category and I said no. I brought up random subjects, such as complimenting their beards, and soon afterwards, they left all friendly, but called out some mantra about Palestine or something as they walked away. I didn't hear it.
 
@@ -1483,7 +1483,7 @@ This survey also had the effect of introducing many people to my signs and the i
 
 *4/5/2026*
 
-> “Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter.”
+> "Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter."
 > 
 > 	Adam Chmielowski
 
@@ -1493,7 +1493,7 @@ This movie is why I started smoking cigars, about 5 or 6 years ago. It's the onl
 
 ## Prelude
 
-Blick was closed, so I almost didn't do a survey today. But I found one of my old surveys, by the cardboards! It was the “do you *feel* loved?" survey, so I took it to St. Peter's and got a few answers there. Someone coming out of Mass recognized me from my State St surveys! That was cool.
+Blick was closed, so I almost didn't do a survey today. But I found one of my old surveys, by the cardboards! It was the "do you *feel* loved?" survey, so I took it to St. Peter's and got a few answers there. Someone coming out of Mass recognized me from my State St surveys! That was cool.
 
 In general, Catholics coming out of Mass don't seem to look up at my surveys. They just tend to walk past and keep looking forward, disproportionately more than random strangers on State St. My theory is that Catholics are generally a cowardly breed, terrified that a dragon lurks around every corner, waiting to steal your phone and wallet, scam you out of your bank account details, or call you evil for being pro-life. And I say this as a fellow Catholic, as constructive criticism, a sort of tough love I suppose. If God is on your side, shouldn't you have at least a *little* courage?
 
@@ -1501,7 +1501,7 @@ Then I came over to the State St. spot, put posterboard down blank side up, and 
 
 ## Prologue
 
-After he left, I stared at my poster for a while, imagining ideas. I wasn't in the mood to do any religious topics, even though it was easter. And the movie Our God's Brother (1997) had just been on my mind. So I had the idea to “advertise” it to people I've met out there. It seems like a providential coincidence that there happened to be an art school nearby, and my favorite movie for the past 5 or 6 years has been hugely about the nature and purpose of art.
+After he left, I stared at my poster for a while, imagining ideas. I wasn't in the mood to do any religious topics, even though it was easter. And the movie Our God's Brother (1997) had just been on my mind. So I had the idea to "advertise" it to people I've met out there. It seems like a providential coincidence that there happened to be an art school nearby, and my favorite movie for the past 5 or 6 years has been hugely about the nature and purpose of art.
 
 The only problem was I didn't want the title to scare people off like it did with me, thinking it was a boring religious movie. First of all, it's far from boring if you're even slightly similar to me. And despite it having a vaguely religious subplot, the movie is actually just the philosophical ruminatings about art, destiny, purpose, life, love, and everything in between, by the Polish philosopher Karol Wojtyła, who later became Pope John Paul II. I will die on the hill that this is truly a movie about art, beauty, purpose, and communication as I explained in that chapter.
 
@@ -1535,7 +1535,7 @@ Someone knew Polish and understood the sign! Then he said something back to me i
 
 ## Epilogue
 
-On the train, I looked it as “Our God's Brother full version” and found it right away. Then I looked it up as “Brat Naszego Boga full versio” and found a Polish dub. Hopefully people figure it out.
+On the train, I looked it as "Our God's Brother full version" and found it right away. Then I looked it up as "Brat Naszego Boga full versio" and found a Polish dub. Hopefully people figure it out.
 
 Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, since I last watched it. The dialogue is so dense, yet so comprehensive and full of philosophical imagery. I forgot just how very much of it is related directly to art, at least the first two acts must be.
 
@@ -1574,7 +1574,7 @@ I started late so I ended late also, which I think affected the results. Early o
 
 I've been wanting to put a Song of the Day for a while, because I think music is the main way a culture speaks its heart.
 
-> “Finger deep within the border line. Show me that you love me, and that we belong together. Relax, turn around, and take my hand.”
+> "Finger deep within the border line. Show me that you love me, and that we belong together. Relax, turn around, and take my hand."
 
 Stinkfist by Tool makes me wonder if Romance is dying or dead.
 
@@ -1602,7 +1602,7 @@ A small group of about 3 friends added the Raquel column and 15 votes for it. A 
 
 Someone drew a cat. She drew a cat in a previous survey. It seems she's the official cat lady of my surveys.
 
-One drunk guy put “GAYS NO” and clarified to me that “for the gays, romance isn't dead.” That would have been *sooo misledaing and distracting* to my survey, so I had to cross it off. Ugh.
+One drunk guy put "GAYS NO" and clarified to me that "for the gays, romance isn't dead." That would have been *sooo misledaing and distracting* to my survey, so I had to cross it off. Ugh.
 
 ## My thoughts
 
@@ -1614,7 +1614,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 
 *5/2/2026*
 
-> “But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something.”
+> "But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something."
 > 
 > 	Andre, My Dinner with Andre
 
@@ -1634,7 +1634,7 @@ The song of the day is (I can't get no) Satisfaction, by Cat Power. I like this 
 
 I was mostly able to take notes this time, since it wasn't too cold! On the flip side, they were fairly useless notes, since I trusted too much in my memory. So we'll have to make do.
 
-One person said “I like where I'm at in life.”
+One person said "I like where I'm at in life."
 
 One person said they moved from their home town and feel more fulfilled. That person's friend said she's doing what she wants finally and feels fulfilled.
 
@@ -1650,9 +1650,9 @@ One guy who put kinda said he just lost his job. I told him he'll find another, 
 
 A Christian woman from out of town, visiting her friend who was with her, had a short discussion with me about how you can only find fulfillment in Jesus. I pushed her with hard questions because I really have a pet peeve about evangelists, but she was sincere and sweet and I agreed with most of what she said.
 
-A happy old black man, taller than me, didn't mark the survey, but stood and looked for a minute, and then said “I'm 6 feet above ground, and not 6 feet under ground—literally 6 feet above ground! I wouldn't say 100, I'd say 1,000%! No, 10,000%! And you don't have it!" When I told him “yes I do, it already says 10,000%" we had a laugh, and he said “then 100,000%!" and we had another laugh, and he walked away. Good times, good times.
+A happy old black man, taller than me, didn't mark the survey, but stood and looked for a minute, and then said "I'm 6 feet above ground, and not 6 feet under ground—literally 6 feet above ground! I wouldn't say 100, I'd say 1,000%! No, 10,000%! And you don't have it!" When I told him "yes I do, it already says 10,000%" we had a laugh, and he said "then 100,000%!" and we had another laugh, and he walked away. Good times, good times.
 
-One person who put No said “I'm 20, how can I feel fulfilled?" Touche, young person, touche.
+One person who put No said "I'm 20, how can I feel fulfilled?" Touche, young person, touche.
 
 One young man who put Kinda said he's on track to go to Very and 100, but has work to do to get there.
 
@@ -1668,15 +1668,15 @@ One person who put Kinda siad they're still searching out their purpose.
 
 One young man who put Kinda said they have goals. Then he commented that I'm a different kind of person. I replied that I suppose I'm a bit unusual.
 
-One person said they feel accomplished. (I forgot what they put, it just says “Yes” in my notes.)
+One person said they feel accomplished. (I forgot what they put, it just says "Yes" in my notes.)
 
 One person who put No said we never get the stuff we want.
 
-(A few notes that I have absolutely no idea what they mean. “Kinda good stuff I like that”—I think my fingers were starting to stop obeying me at this point. Or maybe it's an inside joke between me at that moment, and only me at that moment but not the future me who's writing this blog?)
+(A few notes that I have absolutely no idea what they mean. "Kinda good stuff I like that"—I think my fingers were starting to stop obeying me at this point. Or maybe it's an inside joke between me at that moment, and only me at that moment but not the future me who's writing this blog?)
 
-Someone said he read my last blog! He said “I don't believe that you don't believe in true love.” And I was caught off guard. And as he was continuing to walk by, he said “I read your blog” or something to that effect. Ha! Someone reads this!!! Color me surprised.
+Someone said he read my last blog! He said "I don't believe that you don't believe in true love." And I was caught off guard. And as he was continuing to walk by, he said "I read your blog" or something to that effect. Ha! Someone reads this!!! Color me surprised.
 
-One person put Kinda, and clarified “but in a good way,” saying because if you reach the top, then what's left to do? Two guys gave that answer in a row, just a few minutes apart. Interestingly, several people started to put that answer and give that reason, independently of each other, throughout the next few hours. I wonder why that happened.
+One person put Kinda, and clarified "but in a good way," saying because if you reach the top, then what's left to do? Two guys gave that answer in a row, just a few minutes apart. Interestingly, several people started to put that answer and give that reason, independently of each other, throughout the next few hours. I wonder why that happened.
 
 One person said Kinda, working toward projects.
 
@@ -1708,7 +1708,7 @@ Ignore the song of the day on the sign. It was a mistake putting it there. I was
 
 After I woke up, I went to Planet Fitness, but wasn't able to work out as hard for some reason. Then I went to Mass, and I kept finding my eyes closing all by themselves, and hard to reopen.
 
-Around noon, I went to do my survey, but couldn't think of a topic. So I bought a cigar and thought about it for a while. All sorts of interesting topics came to mind. I almost picked “what's your favorite season?" But it just didn't feel *right* for today.
+Around noon, I went to do my survey, but couldn't think of a topic. So I bought a cigar and thought about it for a while. All sorts of interesting topics came to mind. I almost picked "what's your favorite season?" But it just didn't feel *right* for today.
 
 So I thought of how I was feeling, and why I felt so low energy compared to the day before. And it hit me: I was feeling *hopeless* for some reason. And I realized it was because I feel so irreparably incompetent. And that this *incompetencia sin parangón* continually stands in the way of my happiness. And that feeling was growing stronger throughout the day. So I chose this topic on feeling hopeless.
 
@@ -1744,7 +1744,7 @@ At least one person mentioned politics as part of their reasoning for hopelessne
 
 Someone asked my answer, and I said I felt hopeless earlier, but I just needed a nap. Even though I exaggerated and didn't nap, the rest I got actually did help.
 
-Someone came up to me near the end of my survey, someone who had just done my survey a few minutes prior. She said, “hey stranger, do you like KitKats?" I said “I do!" And she gave me one. And I said “for me?" in disbelief. I don't remember anything after that, except that I ate the KitKat right away, and couldn't stop smiling for the next few minutes straight. That small act of kindness really made my whole day.
+Someone came up to me near the end of my survey, someone who had just done my survey a few minutes prior. She said, "hey stranger, do you like KitKats?" I said "I do!" And she gave me one. And I said "for me?" in disbelief. I don't remember anything after that, except that I ate the KitKat right away, and couldn't stop smiling for the next few minutes straight. That small act of kindness really made my whole day.
 
 If anyone remembers their answer and I didn't write it here, please put it in the comments for everyone else! If I remember any more, I'll add them to the comments, too.
 
@@ -1808,7 +1808,7 @@ Among Public/Other, some specific answers given were:
 
 - Church (only 2 people said this!)
 
-Someone who put app said “embarrassing, I know.”
+Someone who put app said "embarrassing, I know."
 
 ## Takwaways
 
@@ -1832,7 +1832,7 @@ What survey do you think I should do next week?
 
 *6/28/2026*
 
-> “Political power grows out of the barrel of a gun.”
+> "Political power grows out of the barrel of a gun."
 > 
 > 	Mao Zedong
 
@@ -1844,15 +1844,15 @@ But still, some people instinctively reached for the marker to tally it. And whe
 
 There's clearly an imbalance here. But I think a few things skew the results.
 
-First, “No” is such an unpopular opinion, especially in a liberal city, that many people probably felt ashamed to declare it publicly. Especially if they were around friends/family/coworkers who disagreed, or if they thought I might be recording them for social media.
+First, "No" is such an unpopular opinion, especially in a liberal city, that many people probably felt ashamed to declare it publicly. Especially if they were around friends/family/coworkers who disagreed, or if they thought I might be recording them for social media.
 
-Second, in a city like Chicago, people might not feel *safe* saying “No”. Although I've never really seen violence in my time in Chicago, I do know people who refuse to even *eat* in the loop because of it, so apparently there's a stigma or stereotype about the city, that if you make the wrong move, you put yourself in danger. And perhaps some people think saying “no” could be such a wrong move.
+Second, in a city like Chicago, people might not feel *safe* saying "No". Although I've never really seen violence in my time in Chicago, I do know people who refuse to even *eat* in the loop because of it, so apparently there's a stigma or stereotype about the city, that if you make the wrong move, you put yourself in danger. And perhaps some people think saying "no" could be such a wrong move.
 
-Third, it may feel like a losing battle, just looking at the results. So they may think to themselves “what's the point in voting? we've already lost.” Just a guess, based on some of the sad faces I saw looking at the results.
+Third, it may feel like a losing battle, just looking at the results. So they may think to themselves "what's the point in voting? we've already lost." Just a guess, based on some of the sad faces I saw looking at the results.
 
 A lot of people from cars and buses signalled or called out their answers, which was very fun and different than I'm used to. I kind of want to do another survey in that same spot for that reason. It just feels so nice connecting with strangers in a fun new way like that.
 
-A few people who said no, I think they were trolling, just to add to the “No” category to ragebait others. Because some of them seemed to be doing it very tongue in cheek, holding back a laugh.
+A few people who said no, I think they were trolling, just to add to the "No" category to ragebait others. Because some of them seemed to be doing it very tongue in cheek, holding back a laugh.
 
 Anyway I'm writing this almost two months later, so that's all I can remember.
 
@@ -1860,7 +1860,7 @@ Anyway I'm writing this almost two months later, so that's all I can remember.
 
 *8/22/2026*
 
-> “There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work.”
+> "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
 > 
 > 	Jacob Collier
 
@@ -1882,7 +1882,7 @@ There is a fundamental Catholic belief that any suffering you endure patiently f
 
 ## How did I survive?
 
-First, I was able to easily make money every weekend, by holding a sign that said “Terrible Advice Only $3”, partly to innovate a way that homeless people could earn money, and partly because I did not think begging would be dignified.
+First, I was able to easily make money every weekend, by holding a sign that said "Terrible Advice Only $3", partly to innovate a way that homeless people could earn money, and partly because I did not think begging would be dignified.
 
 Some homeless people I met told me they were making $50 a day on weekdays and $100 on weekends, at least. I tried suggesting they do what I do to *earn* money, but even if they were making less than me, they said no.
 
@@ -1906,7 +1906,7 @@ One man, who worked in IT, stopped one morning on the way to work, to have a con
 
 One young woman, on the way to work in the morning, asked if she could pray over me. So we held hands and she prayed a sincere prayer for me. She also gave me $20.
 
-Woke up one morning near the construction site I was sleeping near, to overhear two construction guys talking. They had one of my old signs inside the construction site for some reason (I didn't put it there), and one said to the other, “yeah, he does Awkward Small Talk for $2.”
+Woke up one morning near the construction site I was sleeping near, to overhear two construction guys talking. They had one of my old signs inside the construction site for some reason (I didn't put it there), and one said to the other, "yeah, he does Awkward Small Talk for $2."
 
 More good things happened, but I'll save that for my book.
 
@@ -1920,13 +1920,13 @@ Many women (and some men) flirted with me when I was selling Terrible Advice by 
 
 One night when I was sleeping, I woke up and found two water bottles next to me. Apparently someone gave them to me, how nice of them. I went back to sleep. I woke up again, because a group of black teenage girls were pouring those water bottles on me.
 
-One night, a very drunk, very large man told me to stop sleeping on the sidewalk, and to go find a spot under a bridge. He was clearly ready to get violent, and he was just “breathing threats and murder”, like Saul on the road to Damascus.
+One night, a very drunk, very large man told me to stop sleeping on the sidewalk, and to go find a spot under a bridge. He was clearly ready to get violent, and he was just "breathing threats and murder", like Saul on the road to Damascus.
 
 I saw him again a few nights later. He was across the street with his friend, shouting insults at me. So I literally stood up for myself. He then crossed the street. My attempt to deescalate it by introducing myself and trying to shake his hand, was useless. He was too drunk and too angry. He just kept walking into me with his alcohol-sweat drenched shirt pressing up against my clean button-up, and his alcohol-saturated breath distracting me from thinking of what to say or do. Later, his friend came back and apologized to me, and offered me his leftover food, which I declined.
 
 One evening, I finished dinner at Panera on State St. and noticed their bathroom was out of toiler paper. It was slow, and two lazy employees were chatting. I let them know about it and they did nothing. An hour later I let them know again, and as I walked away one told the other I was pissing her off. An hour later, I let them know again, still nothing. Finally, 20 minutes before closing, I asked if they could fix it. They said no, they have none, a truck would be coming. First thing in the morning, 6am sharp, as soon as they opened, I went in and told one of the hard working employees, and he immediately put some in their bathroom. They had it all along. Those two girls should be fired. Better that they're fired, learn their lesson, and go to heaven, than remain lazy liars, and go to hell forever.
 
-One night, a very fat black woman in what looked like a police uniform, but which I now know to be a security guard uniform, who I believe worked at the SAIC residence on State St., came over when I was praying the Rosary and laying down, and loudly told me to move. She lied and told me it was illegal to be homeless (it's not). She looked like a police officer so it tricked me into thinking she was. She threatened to spray me with pepper spray if I didn't move. She didn't listen to almost anything I said, and just kept shouting “MOVE.” She grabbed my blanket and walked 50 feet south and threw it on the ground. I hope she gets fired, but more importantly, I hope she develops *any* compassion. Heaven certainly doesn't let bullies and liars like her in. I've been bullied my whole life, and I was disappointed that I gave in again. So the next night, I slept in that same spot, preparing myself to be pepper sprayed for standing up for myself, but she didn't come over and tell me to move.
+One night, a very fat black woman in what looked like a police uniform, but which I now know to be a security guard uniform, who I believe worked at the SAIC residence on State St., came over when I was praying the Rosary and laying down, and loudly told me to move. She lied and told me it was illegal to be homeless (it's not). She looked like a police officer so it tricked me into thinking she was. She threatened to spray me with pepper spray if I didn't move. She didn't listen to almost anything I said, and just kept shouting "MOVE." She grabbed my blanket and walked 50 feet south and threw it on the ground. I hope she gets fired, but more importantly, I hope she develops *any* compassion. Heaven certainly doesn't let bullies and liars like her in. I've been bullied my whole life, and I was disappointed that I gave in again. So the next night, I slept in that same spot, preparing myself to be pepper sprayed for standing up for myself, but she didn't come over and tell me to move.
 
 Eventually I had to buy Off! bug spray, because waking up to mosquito bites was *extremely* unpleasant. It mostly worked, but it was expensive.
 
@@ -1942,7 +1942,7 @@ I'm still recovering from the trauma of being bullied and threatened, and losing
 
 *9/6/2026*
 
-> “He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious…”
+> "He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious…"
 > 
 > 	@SailaUnderscore
 
@@ -1954,7 +1954,7 @@ No		140	71%
 
 Finally, another survey! I'm mostly recovered from the summer.
 
-One person saw me buying a sign, and asked what the survey was today, and said “I hope everyone who says yes gets therapy!"
+One person saw me buying a sign, and asked what the survey was today, and said "I hope everyone who says yes gets therapy!"
 
 For most of the first 12 yes's and 12 no's, it was tied! That surprised me a lot, and I thought it would end tied.
 
@@ -1976,11 +1976,11 @@ In terms of gender, the Yes's seemed equal.
 
 I didn't see a single counter-culturally dressed person put Yes. They all put No.
 
-One woman asked why anyone would put Yes, and I said “you'd have to ask the 15 who did.” She noted that there could be a difference between being attracted to it and choosing it.
+One woman asked why anyone would put Yes, and I said "you'd have to ask the 15 who did." She noted that there could be a difference between being attracted to it and choosing it.
 
-One young man said he used to be “an asshole” and was influenced by “alpha-male” culture, but that he found people who accepted him for who he is.
+One young man said he used to be "an asshole" and was influenced by "alpha-male" culture, but that he found people who accepted him for who he is.
 
-A few people asked “what do you mean by toxic?" Some remarked that there's different kinds of toxic. One person said “everyone's toxic to someone.”
+A few people asked "what do you mean by toxic?" Some remarked that there's different kinds of toxic. One person said "everyone's toxic to someone."
 
 A few people said some toxic traits are good, and some bad. Half of these people put Yes, half put No.
 
@@ -1996,13 +1996,13 @@ As a Catholic, it goes back to Adam, Eve, and the *hot dragon man*, the first lo
 
 This is the very nature of *all* temptations. But in the context of relationships, it's the nature of who to choose as a partner.
 
-The younger and more inexperienced people, as Adam and Eve were, are likely to choose someone who is more “fun” in the moment, not realizing that the very same traits which enable that “fun” are the same traits that will bite them right in the ass later on.
+The younger and more inexperienced people, as Adam and Eve were, are likely to choose someone who is more "fun" in the moment, not realizing that the very same traits which enable that "fun" are the same traits that will bite them right in the ass later on.
 
 But Joseph and Mary, who had the same test, were able to pass it, because they believed that peace and sanity are more useful and precious than the delusional and momentary fun purchased at their expense. This seems to be the same conclusion many people learn the hard way, either from their own lives or those who came before them.
 
-In this analogy, I'm equating “following rules” with “avoiding toxic relationships” not because they're identical, but because following rules is simply to avoid pain. Rules are usually carved out from the suffering of those who learned the hard way. Their rejection seems to come from distrust of those who created them. Often this distrust is quite merited, so it's not entirely obvious which rules to follow.
+In this analogy, I'm equating "following rules" with "avoiding toxic relationships" not because they're identical, but because following rules is simply to avoid pain. Rules are usually carved out from the suffering of those who learned the hard way. Their rejection seems to come from distrust of those who created them. Often this distrust is quite merited, so it's not entirely obvious which rules to follow.
 
-So if one rule is “avoid toxic relationships”, it could be why young people ignore it. Maybe these rule makers are just gatekeeping all the fun. Or maybe they're idiots who have no idea how cool toxic people really are. Or maybe they were just too weak to handle toxic people, but we aren't. These are just my guesses as to why someone would choose toxic relationships.
+So if one rule is "avoid toxic relationships", it could be why young people ignore it. Maybe these rule makers are just gatekeeping all the fun. Or maybe they're idiots who have no idea how cool toxic people really are. Or maybe they were just too weak to handle toxic people, but we aren't. These are just my guesses as to why someone would choose toxic relationships.
 
 # How do you feel about God?
 
@@ -2021,7 +2021,7 @@ There were much fewer results than there typically are. I think it's for two rea
 
 First, it's wordier, more verbose. A good sign is short and sweet. Too busy, and people ignore it.
 
-Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or “evangelizing”, typical sickening Protestant behavior, and a deeply flawed misunderstanding, as true evangelization is simply *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich life like salt does to food. That's my goal, hopefully one day I can become good.
+Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and a deeply flawed misunderstanding, as true evangelization is simply *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich life like salt does to food. That's my goal, hopefully one day I can become good.
 
 ## Demographics
 
@@ -2031,7 +2031,7 @@ Most of the young counter-cultural people voted 🙂, which surprised me very mu
 
 ## Song of the Day
 
-Someone pointed out that I forgot to add a “song of the day” and said he's coming back later and better see one, lol.
+Someone pointed out that I forgot to add a "song of the day" and said he's coming back later and better see one, lol.
 
 So I added Judith, by A Perfect Circle.
 
@@ -2043,11 +2043,11 @@ I forgot to ask what song she was listening to. I've rarely met anyone who's hea
 
 ## Conversations
 
-I didn't really ask anyone “why?" if they put either 🙂 or 😍, only if they put other answers.
+I didn't really ask anyone "why?" if they put either 🙂 or 😍, only if they put other answers.
 
 The first person to put 😐 was a guy who said he only did it to encourage others to.
 
-A couple people asked what my answer is, and I motioned to 👿, and one of them said, “you'll get there,” or something to that effect.
+A couple people asked what my answer is, and I motioned to 👿, and one of them said, "you'll get there," or something to that effect.
 
 One young woman I met a year ago rehashed some points she made back then, basically that she's not personally religious, but that she's not anti-religious either, and sees the benefit in it for people.
 
@@ -2061,7 +2061,7 @@ The first time, he came to tell me that nobody wants to know the truth, and that
 
 He said that religions are all just businesses. I said I agree that many are, but not Catholicism.
 
-He hinted at some history about the Vatican, and said that NIV and the King James Bible were the two main translations of the Bible. When I brought up the original Greek manuscripts, he said “well the Greeks didn't know anything, either.” I had to explain that it was Jews who wrote in Greek. (Though there's some evidence that St. Peter was Greek.)
+He hinted at some history about the Vatican, and said that NIV and the King James Bible were the two main translations of the Bible. When I brought up the original Greek manuscripts, he said "well the Greeks didn't know anything, either." I had to explain that it was Jews who wrote in Greek. (Though there's some evidence that St. Peter was Greek.)
 
 The second time, he came by and repeated these points, but more briefly, and left.
 
@@ -2095,7 +2095,7 @@ He said he was having a hard day, because he woke up from a terrifying zombie dr
 
 I'm split half and half. Half the time I'm 👿 and the other half 😍, almost nothing between.
 
-When I feel that I have no purpose, then my heart wanders around, looking for something to latch onto, whether food or relationships or games. Eventually, these disappoint me, and I become angry at God because nothing seems to satisfy me, and my soul screams at him, *“why have you made me this way!?"*
+When I feel that I have no purpose, then my heart wanders around, looking for something to latch onto, whether food or relationships or games. Eventually, these disappoint me, and I become angry at God because nothing seems to satisfy me, and my soul screams at him, *"why have you made me this way!?"*
 
 But when I accept reality for what it is, and accept the purpose I was given by God within the limitations that came with my life, my burnout goes away, my restlessness is cured, and I stop seeking happiness in everything else except for fulfilling my purpose. And I find such joy in that fulfillment, that I fall more and more in love with God.
 
@@ -2120,7 +2120,7 @@ People today did *not* know how to do tallies. So my counting them may not be 10
 
 Most of the time, I didn't ask why. If anyone put Same, then I didn't ask why. If someone looked in a rush, I didn't ask why.
 
-About half a dozen times, give or take, I got no response when asking “can I ask why?" They just thanked me and left. Partly I was too soft spoken today, feeling absolutely exhauted. And partly I think I worded it wrong. Later, I started asking “why do you think that?" and it got a lot more responses.
+About half a dozen times, give or take, I got no response when asking "can I ask why?" They just thanked me and left. Partly I was too soft spoken today, feeling absolutely exhauted. And partly I think I worded it wrong. Later, I started asking "why do you think that?" and it got a lot more responses.
 
 My memory is failing me a lot more often lately, so I took a lot of notes, but it was difficult, because I was getting so many answers in a row.
 
@@ -2152,13 +2152,13 @@ Another young man put Women and said it's because his favorite people are women,
 
 Two fat women put Women, one said that women wouldn't hurt someone randomly on a train. They came out of the book store and the other woman gave her answer, saying women are progressing more than men, both socially and emotionally.
 
-One young Latina woman put Woman and said it's because she “recently broke up out of a relationship.” I thought it was an odd way to phrase it.
+One young Latina woman put Woman and said it's because she "recently broke up out of a relationship." I thought it was an odd way to phrase it.
 
 One young man joked that he should write Men to even it out, but said he'd stay objective and wrote Same.
 
-One middle aged woman who put Women said women have “a certain intelligence about them,” and made a distinction between individuals and groups, seemingly implying that if you compare them at the same level, individual men are often better at something than individual women.
+One middle aged woman who put Women said women have "a certain intelligence about them," and made a distinction between individuals and groups, seemingly implying that if you compare them at the same level, individual men are often better at something than individual women.
 
-One man who temporarily set up a shop near me selling edibles, came over and put Women, saying they're better and ought to be. He used the phrase “in this reality.” Later, his friend met up with him and they came over to me and they asked me if I was homeless. I said I'm writing a book. Then one of them gave a more in depth answer about how this question is too complex to be answered this way, because it's not clear in what way they're being compared. I think he ultimately put Same.
+One man who temporarily set up a shop near me selling edibles, came over and put Women, saying they're better and ought to be. He used the phrase "in this reality." Later, his friend met up with him and they came over to me and they asked me if I was homeless. I said I'm writing a book. Then one of them gave a more in depth answer about how this question is too complex to be answered this way, because it's not clear in what way they're being compared. I think he ultimately put Same.
 
 A young woman who put Women said she feels more comfortable around women, and would rather hang out with women.
 
@@ -2166,21 +2166,21 @@ One young woman said both matter. I think she put Women though.
 
 One woman who put Woman said women just resonate better with her.
 
-Two fat women put Women, with one adding that “we're just better, men suck.”
+Two fat women put Women, with one adding that "we're just better, men suck."
 
 One very high black man put Men and said men can always do what women can't.
 
 One yound woman put Woman saying women are more empathetic.
 
-One young man asked “based on what?" After talking about the question, and how I intentionally left it vague, I don't think he marked an answer. I respect his answer the most.
+One young man asked "based on what?" After talking about the question, and how I intentionally left it vague, I don't think he marked an answer. I respect his answer the most.
 
-An older white couple both put Men, and the woman said “I can't do shit, I call him for everything.”
+An older white couple both put Men, and the woman said "I can't do shit, I call him for everything."
 
-One effeminate young man put Women, saying they're more kind, compassionate, sensitive, sensible, “directive,” and other feminine traits.
+One effeminate young man put Women, saying they're more kind, compassionate, sensitive, sensible, "directive," and other feminine traits.
 
-A rich white middle aged lady who passed me told me “go find a job” as she walked by, which is quite odd because I wasn't asking for money, and I was quite well dressed today for Mass. She didn't leave any time to converse about it. I feel sorry for whoever has to put up with her.
+A rich white middle aged lady who passed me told me "go find a job" as she walked by, which is quite odd because I wasn't asking for money, and I was quite well dressed today for Mass. She didn't leave any time to converse about it. I feel sorry for whoever has to put up with her.
 
-A young fat woman in a group put three tallies for Women, and when I said “can I ask why?" she said “no.”
+A young fat woman in a group put three tallies for Women, and when I said "can I ask why?" she said "no."
 
 Two people, a woman and a man dressed as a woman, both put Women. The woman said it's because she's a lesbian. The man said women are kinder and more compassionate, etc.
 
@@ -2192,7 +2192,7 @@ One young woman put Woman saying women created some of the most useful invention
 
 Another woman said she's a lesbian and put Women.
 
-An older women, who was singing Creep, put Women, saying women have “cool powers,” clarifying that giving birth was one of them.
+An older women, who was singing Creep, put Women, saying women have "cool powers," clarifying that giving birth was one of them.
 
 One very high black man missing teeth put 3 marks for Same and said he was in jail for 5 years, and that he thinks women are so beautiful, and he loves being out here seeing all the beautiful women, and he tells them they're beautiful whether they talk to him or not.
 
@@ -2200,17 +2200,17 @@ One young black man put Men saying women don't know what men have to go through.
 
 One woman put 3 marks for Men, laughed loudly, and left. She seemed like an ordinary middle aged woman who would day drink on the way to a Cubs game with a husband.
 
-One young man who was with a young woman put Women, saying it's because of all the stuff they had to go through. As they walked away, I heard her teasing him saying “that's big of you, man.”
+One young man who was with a young woman put Women, saying it's because of all the stuff they had to go through. As they walked away, I heard her teasing him saying "that's big of you, man."
 
 One young man put Same, and laughed at the votes for Men.
 
-One young man put Women, saying it's because “women.” Apparently it's self-evident.
+One young man put Women, saying it's because "women." Apparently it's self-evident.
 
-One young woman wearing a NIN shirt put Women saying they're cooler than men, and “men have no swag.” I felt personally attacked.
+One young woman wearing a NIN shirt put Women saying they're cooler than men, and "men have no swag." I felt personally attacked.
 
 One very, very old lady, probably about 80 years old, walking around with a walker, very very slowly, eventually read my survey, and said Women are better. She had several buttons pinned to her jacket, one of which was a pro-abortion button.
 
-A group of two teen couples answered, the girls saying Same and the boys saying Men, and they were very playfully arguing about it, the boys saying “who's gonna carry the law!" and the girls replying “who made you” and the boys retorting “where'd they get the semen from?"
+A group of two teen couples answered, the girls saying Same and the boys saying Men, and they were very playfully arguing about it, the boys saying "who's gonna carry the law!" and the girls replying "who made you" and the boys retorting "where'd they get the semen from?"
 
 One young woman, dressed very alternatively, put Women, saying that historically men have started more wars and colonialism, although she couldn't remeber the word for a while, until her friend helped her.
 
@@ -2218,11 +2218,11 @@ One young woman, I think an art student, put Women, saying that woman didn't cre
 
 One black man, who was very passionate, put Men, saying Eve was tempted and then she tempted Adam, and that women manipulate men in the same way still. He added that because Eve was made from Adam's rib, a woman's place is by a man's side, not in front or behind.
 
-One young woman put Women, saying women have been “downgraded” by men, but that women can do whatever men can do.
+One young woman put Women, saying women have been "downgraded" by men, but that women can do whatever men can do.
 
 A young effiminate man put Women, because women are beautiful, and men in power have messed things up.
 
-An old man said “none of the above.” When I asked if he meant Same, he said no, they're just different.
+An old man said "none of the above." When I asked if he meant Same, he said no, they're just different.
 
 At one point I saw a very old priest that I recognized from St. Peter's—I think he's retired now—walking about in normal clothes. I called out to him by name, and he probably didn't hear me. And he definitely didn't look at my sign, or at me, or towards me. At all. And he looked quite financially sound, not at all like a Franciscan, but at least middle class.
 
@@ -2230,7 +2230,7 @@ At one point I saw a very old priest that I recognized from St. Peter's—I thin
 
 Creep by Radiohead is hardly obscure, but some people I knew didn't know of it, and I think it's the perfect song for this question.
 
-One young woman mentioned the song, noting how in it, he chooses to be a loser. I said it's basically a man worshipping women, and I brought up the Galadriel quote, “all shall love me and despair.”
+One young woman mentioned the song, noting how in it, he chooses to be a loser. I said it's basically a man worshipping women, and I brought up the Galadriel quote, "all shall love me and despair."
 
 There's a really good alternative version of this song by a woman who sings it in a jazzy style, but it destroys the song entirely, because it's a despairing, sad song, and she makes it an upbeat, happy one. It also goes from the sad loser singing it, to the kind of woman he worships singing it, adding a sad layer of unfortunate irony.
 
@@ -2240,7 +2240,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *10/2/2026*
 
-> “Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars!*?”
+> "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars!*?"
 > 
 > 	Charlton Heston's Thomas More
 
@@ -2260,19 +2260,19 @@ Innocent was *entirely* women, except for one black man, who was also the only o
 
 ## Discussions
 
-The first tally was for Innocent. She said there was something about “him”, presumably the husband, that just seemed “off”.
+The first tally was for Innocent. She said there was something about "him", presumably the husband, that just seemed "off".
 
-Several people, all black, said “she's guilt *as fuck*", literally word for word.
+Several people, all black, said "she's guilt *as fuck*", literally word for word.
 
-A “party” bus full of women looked at my sign and cheered.
+A "party" bus full of women looked at my sign and cheered.
 
-A security guard from nearby said he was watching people tally and noticed it was “all white women.” I didn't notice they were white, but he seemed to take race seriously, so I trust his judgment on that. After that I started watching and noticed it was all white women except for one asian woman. He told me he researched it thoroughly and strongly believes she's guilty.
+A security guard from nearby said he was watching people tally and noticed it was "all white women." I didn't notice they were white, but he seemed to take race seriously, so I trust his judgment on that. After that I started watching and noticed it was all white women except for one asian woman. He told me he researched it thoroughly and strongly believes she's guilty.
 
-At least a few people who put Innocent said “the husband did it.”
+At least a few people who put Innocent said "the husband did it."
 
 One young woman who put Innocent said women's mental health isn't taken seriously.
 
-One young woman put Guilty at first, saying she thinks Lindsay had mental illness, but later came back to “erase” her answer, and put a tally under Innocent.
+One young woman put Guilty at first, saying she thinks Lindsay had mental illness, but later came back to "erase" her answer, and put a tally under Innocent.
 
 One woman who put Innocent said she saw a video of the family at a zoo and Lindsay was juggling the kids while the man was unconcerned and at ease. I'm paraphrasing it to the best of my memory.
 
@@ -2286,9 +2286,9 @@ A young woman videoed me, slowly, from all angles, including getting behind me. 
 
 There were *two* songs of the day. One for Innocent and one for Guilty.
 
-Innocent was *Pushit* by Tool. There's also the “Salival” version which is calmer and more drawn out, but just as intense and passionate.
+Innocent was *Pushit* by Tool. There's also the "Salival" version which is calmer and more drawn out, but just as intense and passionate.
 
-The point of *Pushit* is that sometimes a relationship can be so suffocating that the only exit seems to be murder-suicide. It even has the phrase “choke this infant here before me.” In fact, this survey idea came from me listening to it.
+The point of *Pushit* is that sometimes a relationship can be so suffocating that the only exit seems to be murder-suicide. It even has the phrase "choke this infant here before me." In fact, this survey idea came from me listening to it.
 
 Guilty was *My Name is Mud* by Primus. I've never heard any other Primus song, but a young man told me that whole album is great, so I'll have to check it out. The 1994 live performance of it where his suit is an American flag is one of the most locked in performances I've ever seen by any live band, ever.
 
@@ -2306,9 +2306,9 @@ No		58	39%
 
 About 2/3 of people say Yes, and only 1/3 say No.
 
-There are two sides, worded slightly differently, because the first side, where it says “perpetually,” seemed confusing to people, who were saying Yes too easily. So I worded it simpler on the back.
+There are two sides, worded slightly differently, because the first side, where it says "perpetually," seemed confusing to people, who were saying Yes too easily. So I worded it simpler on the back.
 
-Any time people asked to clarify, I said "*nothing* sexual, forever.” That changed a few minds: some who almost put Yes put No.
+Any time people asked to clarify, I said "*nothing* sexual, forever." That changed a few minds: some who almost put Yes put No.
 
 ## Demographics
 
@@ -2332,17 +2332,17 @@ One black man of about 60 who put No, said in a very vulgar way that he essentia
 
 One person who put No asked, then what's the point of a relationship?
 
-One young woman who put Yes said, “it's not for me, not my lifestyle, but it can be for someone else.”
+One young woman who put Yes said, "it's not for me, not my lifestyle, but it can be for someone else."
 
 One young man, who clearly goes to the gym, who seemed to be eastern European of some kind, probably an Orthodox Christian by his looks, put Yes, saying we are more than animals, and that love is higher than sexual pleasure. He added that he doesn't drink anymore either, and that it took him a year to get his creativity back after he left his formerly hedonistic lifestyle.
 
 A couple people misunderstood the question, and said Yes, but that it's just *platonic* love.
 
-A few people who walked by answered verbally saying "*romantic* love.” I have no idea what they meant, and I think they misunderstood the survey.
+A few people who walked by answered verbally saying "*romantic* love." I have no idea what they meant, and I think they misunderstood the survey.
 
-One young woman who takes my survey often, who seems to work somewhere nearby my spot, put No, saying sex deepens the connection. She said at some point in a relationship, she needs to “experience” the whole person.
+One young woman who takes my survey often, who seems to work somewhere nearby my spot, put No, saying sex deepens the connection. She said at some point in a relationship, she needs to "experience" the whole person.
 
-One young woman at the McDonald's in my hometown looked like she would have a thoughtful answer, because her aesthetic seems rather intentional, so I explained my book and asked for her answer. She said “I think it would be deeper.”
+One young woman at the McDonald's in my hometown looked like she would have a thoughtful answer, because her aesthetic seems rather intentional, so I explained my book and asked for her answer. She said "I think it would be deeper."
 
 ## Inspiration
 
@@ -2388,7 +2388,7 @@ Now that I think about it, I should have picked that one.
 
 *10/11/2026*
 
-> “The inner machinations of my mind are an enigma.”
+> "The inner machinations of my mind are an enigma."
 > 
 > 	Patrick Star
 
@@ -2410,7 +2410,7 @@ I was quite surprised how few people were tested. Some people brought up that it
 
 Many people who put Likely said they either have or may have ADHD. One said there are too many misdiagnoses.
 
-One relatively normal looking young man put Likely and said “I just ran 26 miles, something must be wrong with me.” For context, he just finished the Chicago Marathon.
+One relatively normal looking young man put Likely and said "I just ran 26 miles, something must be wrong with me." For context, he just finished the Chicago Marathon.
 
 One very flamboyant homosexual man said Likely explaining that he tries to sleep with everyone he meets.
 
@@ -2418,7 +2418,7 @@ Several people said it's a spectrum, so therefore we must all be on it.
 
 ## My thoughts
 
-There were a good number of “normal” looking people, who merely looked at the survey and didn't participate. But considering how many people put Likely for themselves, yet looked and talked absolutely normal in every way, I'm not sure that all the non-participants would put Doubtful. So I think it's safe to say these results are representative.
+There were a good number of "normal" looking people, who merely looked at the survey and didn't participate. But considering how many people put Likely for themselves, yet looked and talked absolutely normal in every way, I'm not sure that all the non-participants would put Doubtful. So I think it's safe to say these results are representative.
 
 It seems very odd that half of *all answers* were Likely, more than twice as many as put doubtful for themselves. Is it really likely that most people have autism?
 
@@ -2426,7 +2426,7 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 
 *10/11/2026*
 
-> “Do you think feminism will end when women realize how retarded they are?”
+> "Do you think feminism will end when women realize how retarded they are?"
 > 
 > 	Matan Even to Harland Williams
 
@@ -2478,7 +2478,7 @@ Most people who said Never Loved simply said the pain isn't worth it.
 
 One person said that the experience of having loved and lost that love builds character.
 
-Several people did not understand the question, and thought that “loved & lost” meant losing yourself.
+Several people did not understand the question, and thought that "loved & lost" meant losing yourself.
 
 Many people said that love is the greatest thing you can experience in this life, and that missing out on it would be a tragedy.
 
@@ -2504,15 +2504,15 @@ He was very philosophical in the best kind of way. I very much appreciated our e
 
 ## The protestant
 
-Near the very end, three people came up to me, a couple, and a very “joyful” young man. They asked a few more questions than people typically do about my survey, why I'm doing it, and what I think.
+Near the very end, three people came up to me, a couple, and a very "joyful" young man. They asked a few more questions than people typically do about my survey, why I'm doing it, and what I think.
 
 When I asked him what he thought of love, he first said he thinks love is dying for someone else. Then he said it's about being patient, which I said was like microdosing dying for someone else, but he was talking more than listening, so he didn't hear it. Then he said it's about being kind, at which point I realized he was just quoting 1 Corinthians 13.
 
-I called him out, saying, “oh, so you're a Christian.” He said, “so then you know the Lord?" I said, “obviously you're a protestant.” He laughed a little and said, “how can you tell?"
+I called him out, saying, "oh, so you're a Christian." He said, "so then you know the Lord?" I said, "obviously you're a protestant." He laughed a little and said, "how can you tell?"
 
-We didn't get to talking too much, but in retrospect, one of the most obvious clues, was his feigned and counterfeit “joy”.
+We didn't get to talking too much, but in retrospect, one of the most obvious clues, was his feigned and counterfeit "joy".
 
-I've seen this countless times among “devout” “Christians”, this effected joy, which in reality is actually giddiness, imitated from predecessors (in my opinion, going back to Eve), in an attempt to mask their underlying fear of death.
+I've seen this countless times among "devout" "Christians", this effected joy, which in reality is actually giddiness, imitated from predecessors (in my opinion, going back to Eve), in an attempt to mask their underlying fear of death.
 
 Protestants inherently fear death, because they know they still love sin, and because they know they're wrong that Jesus will forgive them for it.
 
@@ -2520,7 +2520,7 @@ Anyway, I didn't tell him any of that at the time, as our conversation was too s
 
 He did ask what I believe to be the gospel, which I'm convinced is a trap question which protestants tend to deploy in order to show off their superior Biblical knowledge (which he absolutely does not have in comparison with me) and win a little debate, for their own ego's satisfaction.
 
-“Christians” like him piss me off to no end.
+"Christians" like him piss me off to no end.
 
 I did tell him what I think it means to be a Christian though, that it meant sacrificing everything for the greater good.
 
@@ -2536,13 +2536,13 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 
 *10/18/2026*
 
-> “Do you think the funniest female comedian is funnier than a crow who knows several phrases?”
+> "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
 > 
 > 	Matan Even to a female comedian
 
 This is the first survey I did today, for a few hours before the other one.
 
-It was in response to Shane Gillis saying on Saturday Night Live, “women dress like whores at the gym now.”
+It was in response to Shane Gillis saying on Saturday Night Live, "women dress like whores at the gym now."
 
 ## Results
 
@@ -2558,17 +2558,17 @@ Among young people, the opinion was split evenly.
 
 One person who said Allowed said that everyone should be allowed to speak their mind freely, because it helps us know who to avoid or cancel.
 
-One woman said there should be a third option, “embarrassing.”
+One woman said there should be a third option, "embarrassing."
 
-One woman said there should be a third option, “both.” I had to explain to people that this was kind of implied, that putting Allowed didn't mean it wasn't *also* offensive.
+One woman said there should be a third option, "both." I had to explain to people that this was kind of implied, that putting Allowed didn't mean it wasn't *also* offensive.
 
-Some people who put Allowed said, “it's just a joke.”
+Some people who put Allowed said, "it's just a joke."
 
 One young man said it should be allowed even though he personally didn't find it funny or in good taste.
 
-The only obviously conservative person who put Allowed was a country man, clearly a father with his family. Everyone else did not have an obvious political bias. He didn't mark it himself, but as he walked by, he said “Allowed!" as he tapped the poster emphatically.
+The only obviously conservative person who put Allowed was a country man, clearly a father with his family. Everyone else did not have an obvious political bias. He didn't mark it himself, but as he walked by, he said "Allowed!" as he tapped the poster emphatically.
 
-One young man, a student of an art school, passed me by later during the second survey, and asked why I changed the survey question. While I was giving him an honest answer, he cut me off, clearly not listening to me, and said, “it's because you realized it was a stupid question, right?" Surprised by his rudeness, I replied, “no, it's a good question.” He said there was only one right answer, “offensive,” improvising a rant that I don't remember in the slightest.
+One young man, a student of an art school, passed me by later during the second survey, and asked why I changed the survey question. While I was giving him an honest answer, he cut me off, clearly not listening to me, and said, "it's because you realized it was a stupid question, right?" Surprised by his rudeness, I replied, "no, it's a good question." He said there was only one right answer, "offensive," improvising a rant that I don't remember in the slightest.
 
 ## Song of the Day
 
@@ -2582,7 +2582,7 @@ During this survey, a man came up to me, and stood talking with me for quite a w
 
 He told me that, at his university, there was extreme pressure both to avoid saying certain things, and to say certain things.
 
-He said that, as a Muslim man, some things he could not oblige in good conscience, such as putting his “preferred pronouns” on his bio.
+He said that, as a Muslim man, some things he could not oblige in good conscience, such as putting his "preferred pronouns" on his bio.
 
 I mentioned one of my favorite movies, A Man For All Seasons (1966), about St. Thomas More's downfall, all because the king tried to force him to declare something against his own conscience.
 
@@ -2594,7 +2594,7 @@ I started watching Kill Tony about a year ago, and have been a fan of drunk Shan
 
 So I wanted to take the general public's pulse on whether freedom of speech belongs in comedy.
 
-A few days after the SNL skit, while it was gaining controversy, I learned that Tony Hinchcliffe was “cancelled” five years ago for using an Asian slur in a set.
+A few days after the SNL skit, while it was gaining controversy, I learned that Tony Hinchcliffe was "cancelled" five years ago for using an Asian slur in a set.
 
 While looking into that situation, I came across a passionate essay written by Jewish comedian Ari Shaffir, on the necessity of free speech in comedy.
 
@@ -2604,17 +2604,17 @@ That essay was buried in the description of a YouTube video that he uploaded, so
 
 > Here's the entire sets of two comics in a row. Standup comedian Peng Dang and standup comedian Tony Hinchcliffe. I am only showing this because one of the comics had his set viciously edited and released without his consent. This here is what live standup is. It's raw. Comics riff off what previous comics say sometimes. That's just some of the context you would need to understand a joke when you're not in the actual room. Other contexts are that these two comics knew each other, so a bit of ball-busting is among performers on the same shows is never far from the norm. And another piece of context is that Tony is doing a guest set on this show. So nobody in the audience was expecting him to be performing there. In other words, these were not specifically his fans. They were actually fans of Peng who was on the lineup. So that's who's in the crowd and that's who is laughing at the jokes.
 > 
-> In this one, the first comic does a SUPER pandering, intentionally joke-free “bit” about wanting people to be nice to Asians. Plenty of other actual jokes about Asians in there as well, but the pandering plea is the important one to note. It's got a tiny joke at the end about soy sauce, but the meat of it was literally saying “please don't be so mean to us.” So the next comic, Tony, went with a contrast joke by going super obviously overboard mean to Asians. That contrast is where the humor is and that's what the crowd is laughing at. Those laughs you hear are the honest reactions of a crowd who saw ALL the context. It's in Austin, one of the most liberal cities in America. And they're all laughing. Liberal people are all laughing. And they're laughing because they understand the comedian doesn't hold those views. The ridiculousness of the overreaction is what's bringing out the laughs. Now, could Tony have accomplished that with different wording? A different tone? With a different outfit? For sure. Maybe he should have and maybe he shouldn't have. It's not for us to decide how we want artists to do what they do. It's for them. If you view standup as a business that you own, sure, weigh in and choose how it's done. But if you view comedy as an art form, then we can never dictate how they should be doing things. It is not up to us at all. And when we pressure comedians (getting their agents to drop them, having people threaten venues until gigs are cancelled) to always perform how WE want in every moment, what we've actually done is put unnatural pressure on the art form to be made into what we decide instead of what the artist wants. That's dangerous.
+> In this one, the first comic does a SUPER pandering, intentionally joke-free "bit" about wanting people to be nice to Asians. Plenty of other actual jokes about Asians in there as well, but the pandering plea is the important one to note. It's got a tiny joke at the end about soy sauce, but the meat of it was literally saying "please don't be so mean to us." So the next comic, Tony, went with a contrast joke by going super obviously overboard mean to Asians. That contrast is where the humor is and that's what the crowd is laughing at. Those laughs you hear are the honest reactions of a crowd who saw ALL the context. It's in Austin, one of the most liberal cities in America. And they're all laughing. Liberal people are all laughing. And they're laughing because they understand the comedian doesn't hold those views. The ridiculousness of the overreaction is what's bringing out the laughs. Now, could Tony have accomplished that with different wording? A different tone? With a different outfit? For sure. Maybe he should have and maybe he shouldn't have. It's not for us to decide how we want artists to do what they do. It's for them. If you view standup as a business that you own, sure, weigh in and choose how it's done. But if you view comedy as an art form, then we can never dictate how they should be doing things. It is not up to us at all. And when we pressure comedians (getting their agents to drop them, having people threaten venues until gigs are cancelled) to always perform how WE want in every moment, what we've actually done is put unnatural pressure on the art form to be made into what we decide instead of what the artist wants. That's dangerous.
 > 
 > So this is just some of the context necessary to understand what's going on here. There's tons more that I could only know by being in that room that day. I don't know what the sound system was like. I don't know what was in the news in the area that day. It all goes into how the crowd receives a performer. But I'm giving you SOME of the context.
 > 
-> Most likely, many of you have already made up your minds about these comics as humans. You've weighed in on how “you would have done it” or what's ok and what's not ok. And now that you have tons of new context, you likely won't change your opinion at all. That's human nature. Once our minds have been made up, we have trouble changing them. Despite new evidence, we want to continue holding to our emotion. Especially if we've posted our views in writing. That makes it even more difficult to reform an opinion. So this is not going to sway many people. But for those of you who can see that this isn't quite what has been presented to you previously, maybe it's time for you to speak out. Jump into the discourse about it. Honestly, we shouldn't even be talking about somebody's workout set from a bar room we've never been to. But now that we are, it's really not fair to the performer or to standup comedy in general that a narrative derived from a sneaky, out-of-context edit is the only one out there.
+> Most likely, many of you have already made up your minds about these comics as humans. You've weighed in on how "you would have done it" or what's ok and what's not ok. And now that you have tons of new context, you likely won't change your opinion at all. That's human nature. Once our minds have been made up, we have trouble changing them. Despite new evidence, we want to continue holding to our emotion. Especially if we've posted our views in writing. That makes it even more difficult to reform an opinion. So this is not going to sway many people. But for those of you who can see that this isn't quite what has been presented to you previously, maybe it's time for you to speak out. Jump into the discourse about it. Honestly, we shouldn't even be talking about somebody's workout set from a bar room we've never been to. But now that we are, it's really not fair to the performer or to standup comedy in general that a narrative derived from a sneaky, out-of-context edit is the only one out there.
 > 
 > Live comedy is the best! It's wild and uncensored and exciting and hilarious and cringey and interesting and uncomfortable and just super fucking fun. It should never be released without permission from the comedian because sometimes we take chances. We try things that might not work but we need to try. To go for something to see what works and where the lines are. The only way to figure that out is by trying stuff in these types of shows. If it doesn't go over, our punishment is that we have to deal with the bomb. Bombs sucks. But if people start filming these then the result is comics won't be able to try stuff. We won't be able to grow. It holds back the entire creative process. These aren't standup specials. And when people see a bootleg set they tend to treat it like a special, to analyze it like we carefully picked out every word, to rate it against the best material of other comedians. And that's not fair to the set, the performer, or to process.
 > 
 > I show this only because of the previous betrayal. Viva live standup comedy!
 
-I'm reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was “I am.” The next word was “Hi I am, I am dad.” Thus, the first dad joke.
+I'm reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was "I am." The next word was "Hi I am, I am dad." Thus, the first dad joke.
 
 Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted to like a bad joke. He says it's not bad to appreciate the good that's in it, as long as we consciously separate it out from the bad, and consciously detest the bad within it. But we also shouldn't seek it out, and we should avoid it if we can, since evil morals very easily sneak into our hearts through humor, first gaining acceptance as harmless, and later gaining support as acceptable, an inevitable evil.
 
@@ -2642,7 +2642,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-> “Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?”
+> "Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?"
 > 
 > 	Matan Even to a gym owner
 
@@ -2662,7 +2662,7 @@ Those who said *Fake* were almost entirely white people, but fairly diverse in g
 
 ## Discussions
 
-A half dozen people asked what I meant by supernatural. I said “anything from God to ghosts.”
+A half dozen people asked what I meant by supernatural. I said "anything from God to ghosts."
 
 A few people were Christians and put Real.
 
@@ -2692,7 +2692,7 @@ It wasn't a physical crashout. I wrote a little rant on the back of my survey ab
 
 Anyway, I threw away the survey and waited for my YouTube Premium downloads to finish. Matan Even hosted a debate I wanted to watch.
 
-While I was waiting, a young man approached me. He said he was “one of the Protestants from last week.” Apparently he read my article from last week where I described my interaction with them.
+While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 
 He said he had been thinking of me all week, and that he drove to Chicago to see me. How coincidental that he caught me just before I left.
 
@@ -2704,7 +2704,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 *10/26/2026*
 
-> “When life gives you lemons, don't make lemonade... make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?— Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons! I'm gonna get my engineers to invent a combustible lemon that burns your house down!”
+> "When life gives you lemons, don't make lemonade... make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?— Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons! I'm gonna get my engineers to invent a combustible lemon that burns your house down!"
 > 
 > 	Cave Johnson, Portal 2
 
@@ -2712,7 +2712,7 @@ Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, th
 
 I am Frankenstein's monster. I have been irreparably broken for as long as I can remember, though from nature or nurture is still quite unclear to me.
 
-In middle school, boys nicknamed me “alien” due to my lack of understanding of people. I have tried to make friends many times. But something in me is incompatible with it.
+In middle school, boys nicknamed me "alien" due to my lack of understanding of people. I have tried to make friends many times. But something in me is incompatible with it.
 
 A few years ago, I still had some hope left in me. So I decided to brute force my way out of this hell. I began to try again to form real friendships, to learn how to be normal, and to fall in love.
 
@@ -2744,7 +2744,7 @@ I started doing these surveys a year ago. Originally, they were not for my book.
 
 I had just lost my family and home to divorce. I had just lost my last software client to AI. It was Sunday, and I felt utterly alone.
 
-The first survey I remember doing was “how alone do you feel?" I just wanted to interact with someone, *anyone*. These surveys were the only reason I wasn't alone on my last birthday.
+The first survey I remember doing was "how alone do you feel?" I just wanted to interact with someone, *anyone*. These surveys were the only reason I wasn't alone on my last birthday.
 
 It seems I think differently than everyone else. This makes it impossible to make friends. But for some reason, I just kept on trying.
 
@@ -2752,7 +2752,7 @@ While doing my surveys, I have met many people. I've had many great, interesting
 
 By now, I've gotten used to the extreme isolation. I don't really want to talk to anyone anymore. The surveys are now just a painful reminder that I'm all alone.
 
-So I'll do one more survey, just to say goodbye. I'm torn between two potential questions, “can you earn love?" and “do you believe in destiny?"
+So I'll do one more survey, just to say goodbye. I'm torn between two potential questions, "can you earn love?" and "do you believe in destiny?"
 
 I'm glad someone suggested the destiny question. I've been thinking about it constantly for years. Part of me wonders if I'm cursed to isolation.
 
@@ -2764,7 +2764,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 *11/6/2026*
 
-> “That's what's so illogical, you know, about being a smurf… what's the point of living if you don't have a dick?”
+> "That's what's so illogical, you know, about being a smurf… what's the point of living if you don't have a dick?"
 > 
 > 	Donnie Darko
 
@@ -2806,13 +2806,13 @@ One man said many tradesmen are extremely overworked, and yet still have to come
 
 One man said that men can't show emotions.
 
-One guy who said it's fake said “just don't be a dick and women won't not like you.”
+One guy who said it's fake said "just don't be a dick and women won't not like you."
 
-Two women came up, and one said it's fake. The other said it's real, saying, “there's a stereotype that—no actually it's true—women hate men right now.”
+Two women came up, and one said it's fake. The other said it's real, saying, "there's a stereotype that—no actually it's true—women hate men right now."
 
 Two men together said fake, and said men are lonely because they're losers.
 
-One woman wrote “it's their fault.” A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on it it and ask me to make sure more people see it.
+One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on it it and ask me to make sure more people see it.
 
 # Are women still disadvantaged?
 
@@ -2841,27 +2841,27 @@ One woman said women are still fighting for the same rights as men.
 
 One man said there's not enough research into women's healthcare.
 
-One woman just said “I have seven brothers.”
+One woman just said "I have seven brothers."
 
-One older woman simply said “look at our ages, we've seen a lot.” Her friend, also an older woman, said Roe v Wade was overturned.
+One older woman simply said "look at our ages, we've seen a lot." Her friend, also an older woman, said Roe v Wade was overturned.
 
 One woman said there's a push towards more traditional roles, such as the trad-wife movement. She said if you're child-free, your friends would ask when you're going to have babies, and they almost question why you exist if you're not going to reproduce.
 
-One black woman said, “it's an odd question, similar to is racism still alive.”
+One black woman said, "it's an odd question, similar to is racism still alive."
 
-One foreign woman who put *No* said, “definitely not, it's the best time to be alive as a woman.”
+One foreign woman who put *No* said, "definitely not, it's the best time to be alive as a woman."
 
-One woman who put *No* said “I haven't experienced any disadvantages.”
+One woman who put *No* said "I haven't experienced any disadvantages."
 
 One man who put *No* said there are many women CEOs.
 
-One woman who put *Significantly* said “not until abortion is legalized.”
+One woman who put *Significantly* said "not until abortion is legalized."
 
 One woman who put *Significantly* said women are objectified and sexualized, that even from age 3 they are judged based on whether they are pretty.
 
-One woman who put *Significantly* said, “Cornell seven.”
+One woman who put *Significantly* said, "Cornell seven."
 
-One woman who put *A little* said “not disadvantaged, more like inconvenienced.”
+One woman who put *A little* said "not disadvantaged, more like inconvenienced."
 
 One man who put *Significantly* said we need a female president and abortion rights.
 
@@ -2869,7 +2869,7 @@ One woman who put *A little* said they are paid less and have to work harder.
 
 One man who said *No* gave an example, saying if a man ran through the streets naked, people would say he's crazy, but if a woman ran through the streets naked, people would assume she was robbed.
 
-One woman who put *Significantly* cited “femicide and rapes” and said we went backwards over the past 10 years.
+One woman who put *Significantly* cited "femicide and rapes" and said we went backwards over the past 10 years.
 
 One woman who put *Significantly* said there isn't really female representation in decisions such as abortion laws. Her friend who had the same answer said she and her mom do most of the work around the house, and she can't convince her dad or brother to do more, because they say it's not really their responsibility, and that she can't convince her mom, who is stuck in her ways.
 
@@ -2879,19 +2879,19 @@ One woman who put *Significantly* said his sister was raped 4 months ago.
 
 One woman who put *Significantly* cited the wage gap.
 
-One woman who put *No* said “if anything, we're more advantaged.”
+One woman who put *No* said "if anything, we're more advantaged."
 
 One young woman who put *Significantly* in bold, said she doesn't know why.
 
-One woman who put *Significantly* said, “your rights don't change when you cross a border; mine do.”
+One woman who put *Significantly* said, "your rights don't change when you cross a border; mine do."
 
-One woman who put *Significantly* said, “simple, everyday things are harder and more dangerous.”
+One woman who put *Significantly* said, "simple, everyday things are harder and more dangerous."
 
 One man who put *Significantly* cited misogyny in media, and the pay gap.
 
 One woman who put *Significantly* said it's not as much a problem here, but globally it's still a real problem, for example there is still child marriage in some places.
 
-One woman who put *No* said, “they're not; we can do whatever we want!"
+One woman who put *No* said, "they're not; we can do whatever we want!"
 
 One man who said *A little* said he hasn't experienced it because he lives in the suburbs and his mom has a PhD in psychology.
 
@@ -2917,17 +2917,17 @@ No		11	29%
 
 I did not plan to do another survey today. I only came to Chicago to go to Mass. When I got there, it was already 3pm, and I had to leave by shortly before 5pm.
 
-But I had a cigar, and time to kill, so I bought a sign, figuring why not. I had two topics left in my notes, and one was “is anyone irredeemable?"
+But I had a cigar, and time to kill, so I bought a sign, figuring why not. I had two topics left in my notes, and one was "is anyone irredeemable?"
 
 About 3/4 think some people are beyond hope.
 
 ## Discussions
 
-A few people who put *No* said “Trump” or “politicians.”
+A few people who put *No* said "Trump" or "politicians."
 
-One person who put *No* said “rapists.”
+One person who put *No* said "rapists."
 
-A few people who put *No* simply said “Jesus,” or “I'm a Christian.” For a few of them, I tried to clarify that I meant in *this* life, and not simply that a person can go to heaven. But it was hardly worth saying for every person.
+A few people who put *No* simply said "Jesus," or "I'm a Christian." For a few of them, I tried to clarify that I meant in *this* life, and not simply that a person can go to heaven. But it was hardly worth saying for every person.
 
 There was a discussion about whether redemption means being rehabilitated or paying off a debt owed to society.
 
@@ -2972,7 +2972,7 @@ I don't think there's any place for me in this world. I've tried for so long to 
 
 I can't find my people. And I'm too old and tired to keep looking.
 
-Maybe that's tomorrow's survey question: “Have you found your people?"
+Maybe that's tomorrow's survey question: "Have you found your people?"
 
 # Have you found your people?
 
@@ -2998,11 +2998,11 @@ I don't remember the other answers.
 
 I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be done doing them now.
 
-# “Don't include me in your book”
+# "Don't include me in your book"
 
 *11/25/2026*
 
-> “Your boo's mean nothing, I've seen what makes you cheer.”
+> "Your boo's mean nothing, I've seen what makes you cheer."
 > 
 > 	Rick Sanchez
 
@@ -3046,9 +3046,9 @@ Then for her to text like this out of nowhere, it was just the nail in the coffi
 
 # Friends I've made and lost
 
-> “quakd is the bets game”
+> "quakd is the bets game"
 > 
-> 	Quake Live player “Nice Beaver”
+> 	Quake Live player "Nice Beaver"
 
 Over the past year, I've met many people, and some of them I've texted with. I've deleted all their numbers.
 
@@ -3276,7 +3276,7 @@ She was 19 and in college, and told me her parents were overprotective, and kept
 
 We only saw each other in person two times after the first meeting. I pushed her away several times through texts, but she kept texting me back. One of those times, she offered me oral sex if I came to Skokie, which I declined. Some days I hate that Catholicism is true.
 
-One day I pushed her away permanently, saying “genuinely, fuck you, lose my number.” It was not because of anything she had done wrong or offensive, but purely because I was so utterly lonely, and she had a reasonably busy life. I was simply hurting very badly by how few texts I get from anyone, ever, and I took it out on her in that one text. I never heard from her again.
+One day I pushed her away permanently, saying "genuinely, fuck you, lose my number." It was not because of anything she had done wrong or offensive, but purely because I was so utterly lonely, and she had a reasonably busy life. I was simply hurting very badly by how few texts I get from anyone, ever, and I took it out on her in that one text. I never heard from her again.
 
 This was mid summer.
 
@@ -3322,11 +3322,11 @@ Then these two black girls came up to me, and I was relatively annoyed at this g
 
 He kept trying to debate us, and you could see his eyes light up when he was asked a question that he had memorized an answer for. It was so annoying and sad.
 
-Anyway, one of the young black women was crushing him in this little “debate” and I had gained a lot of respect for her. I asked her to help light my cigar while her friend talked with him, and she used her hands as a wind shield for me.
+Anyway, one of the young black women was crushing him in this little "debate" and I had gained a lot of respect for her. I asked her to help light my cigar while her friend talked with him, and she used her hands as a wind shield for me.
 
-Anyway, we talked a bit, and I got her number. I called her the “evangelist killer” because of how she demolished his arguments.
+Anyway, we talked a bit, and I got her number. I called her the "evangelist killer" because of how she demolished his arguments.
 
-After I posted that article, her friend “D” commented on it, back when this website had comments.
+After I posted that article, her friend "D" commented on it, back when this website had comments.
 
 We texted a few times, she said she was likely autistic, and I asked her quite a lot about that, but I don't remember much else we talked about. I do remember one time I tried to impress her by telling her about a piano song I was learning.
 
@@ -3336,7 +3336,7 @@ I eventually became very despairing again, and it came through in my texts. She 
 
 This was last winter, so I'm likely forgetting a lot of details, and possibly misremembering what I do remember.
 
-I've seen her friend “D” pass by at least once. She just walks by awkwardly and avoids me, and even avoids making eye contact with me.
+I've seen her friend "D" pass by at least once. She just walks by awkwardly and avoids me, and even avoids making eye contact with me.
 
 ## The thrift store girl
 
@@ -3422,9 +3422,9 @@ In a sample prologue I wrote, which I probably won't be including in my book, I 
 
 First, I got her number shortly after meeting her, before the events of that story happened.
 
-That night, afters she left, I sent her a photo of Dick Cheney, telling her that it was a “dick pic.” She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
+That night, afters she left, I sent her a photo of Dick Cheney, telling her that it was a "dick pic." She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
 
-The next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying “that's weird as fuck” and “lose my number”. It didn't occur to me until years later that we could see each other again, all one of us had to do was move or travel.
+The next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying "that's weird as fuck" and "lose my number". It didn't occur to me until years later that we could see each other again, all one of us had to do was move or travel.
 
 # Epilogue
 

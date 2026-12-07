@@ -58,7 +58,9 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 *12/05/2026*
 
-> TODO: find quote
+> Inigo Montoya: Who are you?
+> 
+> Man in Black: No one of consequence.
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
@@ -125,6 +127,14 @@ One person who put *No* said she wasn't looking for love, as she was in college,
 *I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
 
 *One young woman who put No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
+
+# Is true love real?
+
+> "Death cannot stop true love. All it can do is delay it for a while."
+>
+> Westley
+
+TODO: fill out this section
 
 # Do you deserve love?
 
@@ -344,7 +354,9 @@ Some people said you have to grow with each other and work towards becoming soul
 
 *12/29/2025*
 
-> TODO: find quote
+> "This might sound crazy, but *AHHHHHHH!!!!!!*"
+> 
+> 	Norm MacDonald
 
 Yesterday was way too rainy to do a sign, so I waited for someone to come by for a conversation, a very uneventful day. So instead, I'll post about last week, when I did a "trade hats" sign.
 
@@ -436,7 +448,9 @@ So overall, this guilt of not remembering people is very seriously making me rec
 
 *1/8/2026*
 
-> TODO: find quote
+> Bart: "This is the worst day of my life."
+> 
+> Homer: "The worst day of your life *so far*!"
 
 A few months ago, I was walking down an empty road. It was late, everyone was asleep already. Winter had just begun, and it was snowing gently, but the wind was still blowing leaves from trees. The dim street lamps pointed out leaves and snow and a few of the houses.
 
@@ -468,9 +482,8 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 *1/12/2026*
 
-> "Life is pain, Highness. Anyone who says differently is selling something."
-> 
-> 	Dread Pirate Roberts
+> Narrator: When people think you're dying, they really, really listen to you, instead of just...
+> Marla Singer: --- instead of just waiting for their turn to speak?
 
 ## The results
 
@@ -676,9 +689,13 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 
 *3/2/2026*
 
-> TODO: "Will you go on a date with me?"
+> "If I asked you on a real date, would you go?"
+> "Let me preface this by saying, he invited me to his birthday party, I couldn't go, and he was like, you can take me on a date instead of that. That's not you asking me out on a date, you gotta take the lead, and be like Sara--"
+> "Sara, will you go on a date with me?"
+> Sara blushing, "are you asking right now?"
+> "Yeah."
 > 
-> Zach to Sara Saffari
+> Zach Justice to Sara Saffari
 
 ## Two sides
 
@@ -1033,27 +1050,18 @@ These are some ideas I wrote down late last year.
 ## Social Experiments
 
 - Upvote/downvote, but physically somehow
-
 - Aura farming sign; did this already
-
 - Ad hoc ad space; meant for Black Friday
-
 - 5 minute friend; tried it, just got weird looks
-
 - Podcast with 72 hosts; random unrealistic idea
-
 - Free 3 minute vent; the winner so far
-
 - What's your talent? Let people show off.
-
 - Do improv with me; too similar to Terrible Advice
-
 - Trade weird hats; I have a new weird hat, too!
 
 ## Surveys
 
 - Do you feel fulfilled?
-
 - Is your job ethical?
 
 ## Discussions
@@ -1061,21 +1069,13 @@ These are some ideas I wrote down late last year.
 These can't be surveys because they're too open ended.
 
 - What are you missing for your happiness?
-
 - What are you passionate about?
-
 - What gets you out of bed in the morning?
-
 - How do you become worthy of romantic love?
-
 - How are you making the world better?
-
 - What is masculinity?
-
 - What is femininity?
-
 - How do you fall in love?
-
 - Can romantic love be celibate?
 
 ## Grind
@@ -1083,21 +1083,13 @@ These can't be surveys because they're too open ended.
 These are services I sell for anywhere from $1 to $3. This helps me afford signs, markers, and cigars. It's also fun for me, and brings joy and laughter to some people.
 
 - Premium Gaslighting; tried it, but it's hard!
-
 - Bad jokes / $3
-
 - Negative rizz lessons / $2
-
 - Awkward small talk / $3
-
 - Terrible gift ideas / $3
-
 - Ad hoc ad space
-
 - Story that's maybe true / $3
-
 - Snowballs for sale / $1
-
 - Terrible advice / $3
 
 ## Help Sign Guy Find Love
@@ -1152,9 +1144,7 @@ Maybe I'll do this sign today.
 
 *3/21/2026*
 
-> "This might sound crazy, but *AHHHHHHH!!!!!!*"
-> 
-> 	Norm MacDonald
+> TODO: find quote
 
 Today I wanted to see what would happen if I put out an advertisement for my soulmate. I had no idea what to expect, except that I almost definitely would not find her today.
 
@@ -1212,7 +1202,9 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 *3/22/2026*
 
-> TODO: find quote
+> "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special. Then, bam, it's on the side of the road."
+> 
+> Marla Singer
 
 ## Prologue
 
@@ -1736,7 +1728,9 @@ Or maybe not, I don't know. I'm just guessing. What do you think?
 
 *5/3/2026*
 
-> TODO: find quote
+> "Good luck trying to save her!"
+> 
+> Marla Singer
 
 Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did 11 years ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
 
@@ -1796,7 +1790,9 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 *5/10/2026*
 
-> TODO: find quote
+> "Life is pain, Highness. Anyone who says differently is selling something."
+> 
+> 	Dread Pirate Roberts
 
 I did a different survey for a few hours, until some group of hooligans came up and defaced it with mean spirited words.
 
@@ -1808,7 +1804,9 @@ Anyway, above is the survey I did last Friday. I don't remember any of the conve
 
 *5/17/2026*
 
-> TODO: find quote
+> "You met me at a very strange time in my life."
+> 
+> Tyler Durden
 
 ## Song of the day
 
@@ -2794,11 +2792,13 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 
 *10/31/2026*
 
-> TODO: find quote
+> Prince Humperdinck: Surrender!
+> 
+> Westley: You mean you wish to surrender to me? Very well, I accept.
 
 I started doing these surveys a year ago. Originally, they were not for my book. I did them because I had nothing else to do.
 
-I had just lost my family and home to divorce. I had just lost my last software client to AI. It was Sunday, and I felt utterly alone.
+I had just lost my family and home to divorce. I had lost my last software client to AI. It was Sunday, and I felt utterly alone.
 
 The first survey I remember doing was "how alone do you feel?" I just wanted to interact with someone, *anyone*. These surveys were the only reason I wasn't alone on my last birthday.
 
@@ -2874,7 +2874,9 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 *11/7/2026*
 
-> TODO: find quote
+> "Do you think a potential solution to feminism is to give them all lobotomies?"
+> 
+> Matan Even to a young woman
 
 ## Results
 
@@ -2957,7 +2959,9 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 *11/8/2026*
 
-> TODO: find quote
+> Frodo: "I wish the Ring had never come to me. I wish none of this had happened."
+> 
+> Gandolf: "So do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given to us. There are other forces at work in this world, Frodo, besides the will of evil. Bilbo was meant to find the Ring, in which case, you also were meant to have it. And that is an encouraging thought."
 
 ## Results
 
@@ -2969,7 +2973,11 @@ No		46	%24
 
 *11/16/2026*
 
-> TODO: find quote
+> Matan Even: "Alright that's it, this isn't my house, but please leave this place immediately \[...] I guess that's it, I have to film with Long Neck now."
+> 
+> Bonnie Blue: "Oh, well, I hope you enjoy your time in the UK."
+> 
+> Matan Even: "I hope horrible things happen to you for the rest of your life."
 
 ## Results
 
@@ -2997,7 +3005,9 @@ There was a discussion about whether redemption means being rehabilitated or pay
 
 *11/21/2026*
 
-> TODO: find quote
+> You know, it's very strange. I have been in the revenge business so long, now that it's over, I don't know what to do with the rest of my life.
+> 
+> Inigo Montoya
 
 ## Results
 
@@ -3042,7 +3052,11 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 *11/22/2026*
 
-> TODO: find quote
+> Gretchen: You're weird.
+> 
+> Donnie: Sorry.
+> 
+> Gretchen: No, that was a compliment.
 
 ## Results
 
@@ -3268,7 +3282,7 @@ TODO
 - tarp
 - met in high school
 
-## The homeless tent man
+## The homeless tent guy
 
 I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
 
@@ -3279,6 +3293,10 @@ I talked to him once, and he brought up God, but had very odd beliefs about God 
 TODO
 
 ## Bertha
+
+TODO
+
+## Dan
 
 TODO
 
@@ -3321,6 +3339,8 @@ We met in Chicago this past summer while I was living there, and smoked and talk
 We then texted for months over the summer about the struggles of being a young man in the city.
 
 One day I texted him while in a bad mood, saying I give up on life. Usually he would encourage me to keep going. This time he just never texted back. That was months ago.
+
+## The urbex guy
 
 ## The hippie
 

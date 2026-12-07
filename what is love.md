@@ -62,6 +62,10 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 > 
 > 	Andre, My Dinner with Andre
 
+*Answer*		#		%
+Yes			175	85%
+No			30		15%
+
 ## Discussions
 
 One person said you're "just in sync" when you're in love.
@@ -2006,7 +2010,7 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 # How do you feel about God?
 
-> "Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?"
+> "Would you let a Jew work out in your gym without paying, if he claimed that the membership was promised to him by God four thousand years ago?"
 > 
 > 	Matan Even to a gym owner
 
@@ -2110,6 +2114,10 @@ When I'm restless, this frustrates me, in the original sense of the word *frustr
 That said, I don't think it's entirely off the table. When I thought I needed it for my happiness, God prevented it. But now that it would be an optional nice thing, and considering it could help me understand love better, which would definitely be a huge help in writing my book, I think God is more likely to allow me to find such love.
 
 # Who's better? Men or Women?
+
+> "Your boo's mean nothing, I've seen what makes you cheer."
+> 
+> 	Rick Sanchez
 
 *9/27/2026*
 
@@ -3003,10 +3011,6 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 # "Don't include me in your book"
 
 *11/25/2026*
-
-> "Your boo's mean nothing, I've seen what makes you cheer."
-> 
-> 	Rick Sanchez
 
 The following texts were sent to me today, regarding a brief interaction I had on Saturday with someone who I had forgotten about.
 

@@ -2512,7 +2512,7 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 > Prince Humperdinck: For the last time, surrender!
 > 
-> Westley: DEATH FIRST!
+> Westley: *Death first!*
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
@@ -2704,9 +2704,9 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle and everybody else on earth look like a *bitch*."
+> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*."
 >
-> Mac, Always Sunny
+> Mac, *Always Sunny*
 
 ## Results
 
@@ -2768,7 +2768,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 > "When life gives you lemons, don't make lemonade... make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?— Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons! I'm gonna get my engineers to invent a combustible lemon that burns your house down!"
 > 
-> 	Cave Johnson, Portal 2
+> 	Cave Johnson, *Portal 2*
 
 Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, threw it away, and left early.
 
@@ -3015,9 +3015,17 @@ There was a discussion about whether redemption means being rehabilitated or pay
 
 *11/21/2026*
 
-> You know, it's very strange. I have been in the revenge business so long, now that it's over, I don't know what to do with the rest of my life.
+> Cromwell: "There are these men, you know, upright, steadfast men, who want themselves to be the constant factor in the situation, which of course, they can't be; the situation rolls forward in any case."
 > 
-> Inigo Montoya
+> Rich: "So what happens?"
+>
+> Cromwell: "Well, if they've got any sense, they get out of the way."
+>
+> Rich: "What if they haven't got any sense?"
+>
+> Cromwell: "What, none at all? Oh, why, then they're only fit for heaven."
+>
+> *A Man For All Seasons (1988)*
 
 ## Results
 
@@ -3067,6 +3075,8 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 > Donnie: Sorry.
 > 
 > Gretchen: No, that was a compliment.
+>
+> *Donnie Darko*
 
 ## Results
 

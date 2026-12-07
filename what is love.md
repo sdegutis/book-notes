@@ -58,9 +58,11 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 *12/05/2026*
 
-> Inigo Montoya: Who are you?
+> "Who are you?"
 > 
-> Man in Black: No one of consequence.
+> "No one of consequence."
+> 
+> *The Princess Bride*
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
@@ -74,9 +76,9 @@ The journey begins about a year ago, with the first survey I took notes on.
 
 *12/05/2026*
 
-> "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word "love" means, except beauty, obligation, sentimentality, fear."
+> "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
-> 	Andre, My Dinner with Andre
+> 	*My Dinner with Andre*
 
 *Answer*		#		%
 Yes			175	85%
@@ -132,7 +134,7 @@ One person who put *No* said she wasn't looking for love, as she was in college,
 
 > "Death cannot stop true love. All it can do is delay it for a while."
 >
-> Westley
+> *The Princess Bride*
 
 TODO: fill out this section
 
@@ -142,7 +144,7 @@ TODO: fill out this section
 
 > "He punched a hole in the moon for me."
 > 
-> 	Ramona Flowers
+> 	*Scott Pilgrim vs. the World*
 
 The results are in from last Sunday's survey! The verdict, most people believe they do deserve love, a few don't, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought "no" but didn't want to participate for whatever reason.
 
@@ -182,7 +184,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 > "Without pain, without sacrifice, we would have nothing."
 > 
-> 	Tyler Durden
+> 	*Fight Club*
 
 Wow, it's the first survey ever that's not a landslide! In fact, it was kind of close! We have 50 yes's, and 60 no's by my count.
 
@@ -226,7 +228,7 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 > Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness.
 > 
-> 	Butters, South Park
+> 	Butters, *South Park*
 
 This is an earlier sign I did, about mid November, which is why it's such thin marker and hard to read. Because of that, I don't remember many of the specific answers.
 
@@ -384,7 +386,7 @@ At least one person who traded hats recognized me from my previous signs, and th
 
 > "It's gonna be okay! Or it's not, I don't know."
 > 
-> 	Good Luck, Have Fun, Don't Die
+> 	*Good Luck, Have Fun, Don't Die*
 
 ## The results
 
@@ -448,9 +450,11 @@ So overall, this guilt of not remembering people is very seriously making me rec
 
 *1/8/2026*
 
-> Bart: "This is the worst day of my life."
+> "This is the worst day of my life."
 > 
-> Homer: "The worst day of your life *so far*!"
+> "The worst day of your life *so far*!"
+>
+> *The Simpsons*
 
 A few months ago, I was walking down an empty road. It was late, everyone was asleep already. Winter had just begun, and it was snowing gently, but the wind was still blowing leaves from trees. The dim street lamps pointed out leaves and snow and a few of the houses.
 
@@ -482,7 +486,7 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 *1/12/2026*
 
-> Narrator: When people think you're dying, they really, really listen to you, instead of just...
+> Narrator: When people think you're dying, man, they really, really listen to you, instead of just...
 > Marla Singer: --- instead of just waiting for their turn to speak?
 
 ## The results

@@ -496,7 +496,7 @@ It seems to me that, if you like any music, it says something about your persona
 
 *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 
-# Discussing the loneliness epidemic
+## Discussing the loneliness epidemic
 
 *1/20/2026*
 
@@ -2456,9 +2456,7 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
-It came about because I thought of this phrase:
-
-> It’s better to have loved and lost, than to have never loved at all.
+It came about because I thought of this phrase: "It’s better to have loved and lost, than to have never loved at all."
 
 We’ve almost all heard that phrase, but I wondered if it was true.
 

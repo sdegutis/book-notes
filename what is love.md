@@ -56,6 +56,8 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 # Introduction
 
+> TODO: find quote
+
 TODO
 
 # Have you ever been in love?
@@ -665,10 +667,6 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 # Should women ask men out?
 
 *3/2/2026*
-
-> TODO: "I don't like sand."
-> 
-> Anakin Skywalker
 
 > TODO: "Will you go on a date with me?"
 > 
@@ -2340,7 +2338,9 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 *10/5/2026*
 
-> TODO: find quote
+> TODO: "I don't like sand."
+> 
+> Anakin Skywalker
 
 ## Results
 

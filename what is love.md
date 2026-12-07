@@ -1876,8 +1876,8 @@ What survey do you think I should do next week?
 
 *6/28/2026*
 
-> "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
-> 
+> "Some men think the Earth is round, others think it flat; it is a matter capable of question. But if it is flat, will the King's command make it round? And if it is round, will the King's command flatten it? No, I will not sign."
+>
 > Thomas More, *A Man For All Seasons*
 
 I did this survey in a *much* busier part of downtown than my usual spot. Because of that, there are two sides, front and back, and both became absolutely full.
@@ -2884,8 +2884,8 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 *11/7/2026*
 
-> "Some men think the Earth is round, others think it flat; it is a matter capable of question. But if it is flat, will the King's command make it round? And if it is round, will the King's command flatten it? No, I will not sign."
->
+> "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
+> 
 > Thomas More, *A Man For All Seasons*
 
 ## Results

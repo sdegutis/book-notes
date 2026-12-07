@@ -2006,6 +2006,10 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 # How do you feel about God?
 
+> "Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?"
+> 
+> 	Matan Even to a gym owner
+
 *9/19/2026*
 
 ## Results
@@ -2642,9 +2646,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-> "Would you let a Jew work out in your gym without paying if he claimed that the membership was promised to him by God four thousand years ago?"
-> 
-> 	Matan Even to a gym owner
+TODO: quote from Always Sunny about science being wrong
 
 ## Results
 

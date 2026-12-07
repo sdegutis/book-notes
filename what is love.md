@@ -292,7 +292,7 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 *12/22/2025*
 
-TODO: quote that actor maybe? from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
+> TODO: quote that actor maybe? from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
 
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
 
@@ -333,6 +333,8 @@ Some people said you have to grow with each other and work towards becoming soul
 # Trade hats?
 
 *12/29/2025*
+
+> TODO: find quote
 
 Yesterday was way too rainy to do a sign, so I waited for someone to come by for a conversation, a very uneventful day. So instead, I'll post about last week, when I did a "trade hats" sign.
 
@@ -406,7 +408,7 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 *1/7/2026*
 
-TODO: quote from Chris (Cap America)?
+> TODO: quote from Chris (Cap America)?
 
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
@@ -423,6 +425,8 @@ So overall, this guilt of not remembering people is very seriously making me rec
 # The role of pain in art and creation
 
 *1/8/2026*
+
+> TODO: find quote
 
 A few months ago, I was walking down an empty road. It was late, everyone was asleep already. Winter had just begun, and it was snowing gently, but the wind was still blowing leaves from trees. The dim street lamps pointed out leaves and snow and a few of the houses.
 
@@ -849,6 +853,8 @@ And I'm getting more tired each week.
 
 *3/16/2026*
 
+> TODO: find quote
+
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 
 Out of nowhere, I had the idea to host a piece of collaborative art. The idea is that everyone only gets a few strokes, and there's almost no formal cooperation, yet strangers have to complete a common goal together: draw the close-up portrait of an imaginary woman.
@@ -1013,6 +1019,8 @@ What do you think? What gives art its value? How do you know how to price your a
 # Future Ideas
 
 *3/20/2026*
+
+> TODO: find quote
 
 These are some ideas I wrote down late last year.
 
@@ -1198,6 +1206,8 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 *3/22/2026*
 
+> TODO: find quote
+
 ## Prologue
 
 The sign was originally going to be "do you *feel* like God loves you?" Because I rarely do, and I was going to do it outside St. Peter's again. The only time I *feel* like he does is when I'm first waking up in the morning under warm, soft, cozy blankets and my mind is blank. I did do this survey outside St. Peter's but I made it more generic in case I wanted to do it elsewhere.
@@ -1294,6 +1304,8 @@ My tentative plan next week is to do "Do you feel worthy of love?" I wonder what
 # When I'm happy
 
 *3/27/2026*
+
+> TODO: find quote
 
 I am not happy, generally. I am often distracted or thoughtless, and sometimes giddy or excited, and sometimes content or peaceful, or sometimes nostalgic or poignant. But never happy.
 
@@ -1408,6 +1420,8 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 # Do you like my surveys?
 
 *3/29/2026*
+
+> TODO: find quote
 
 ## Prologue
 
@@ -1716,6 +1730,8 @@ Or maybe not, I don't know. I'm just guessing. What do you think?
 
 *5/3/2026*
 
+> TODO: find quote
+
 Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did 11 years ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
 
 ## Prologue
@@ -1774,6 +1790,8 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 *5/10/2026*
 
+> TODO: find quote
+
 I did a different survey for a few hours, until some group of hooligans came up and defaced it with mean spirited words.
 
 So I just dropped the survey on the ground, walked about 30 feet away slowly, and sat down feeling completely defeated. Even before that, I already felt so defeated all day. But that was the nail in the coffin.
@@ -1783,6 +1801,8 @@ Anyway, above is the survey I did last Friday. I don't remember any of the conve
 # Where did you meet your romantic partner?
 
 *5/17/2026*
+
+> TODO: find quote
 
 ## Song of the day
 
@@ -2320,6 +2340,8 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 *10/5/2026*
 
+> TODO: find quote
+
 ## Results
 
 *Answers*	\#	%  
@@ -2475,6 +2497,8 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 # Loved and Lost, or Never Loved?
 
 *10/18/2026*
+
+> TODO: find quote
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
@@ -2646,6 +2670,8 @@ Personally I believe in free speech. In another book I published, the newest Doc
 
 *10/18/2026*
 
+> TODO: find quote
+
 I have met a surprising number of women who say that Lindsay Clancy is innocent. Many of them give no evidence except that either the husband gives them a bad feeling, or he most likely was abusive towards her, or that in some way was truly the monster.
 
 I have met a surprising number of women who say that feminism is good but purely because men are inherently dangerous creatures, who must be tamed by women into being civil.
@@ -2664,7 +2690,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-TODO: quote from Always Sunny about science being wrong
+> TODO: quote from Always Sunny about science being wrong
 
 ## Results
 
@@ -2760,6 +2786,8 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 
 *10/31/2026*
 
+> TODO: find quote
+
 I started doing these surveys a year ago. Originally, they were not for my book. I did them because I had nothing else to do.
 
 I had just lost my family and home to divorce. I had just lost my last software client to AI. It was Sunday, and I felt utterly alone.
@@ -2784,7 +2812,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 *11/6/2026*
 
-> "That's what's so illogical, you know, about being a smurf… what's the point of living if you don't have a dick?"
+> "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
 > 
 > 	Donnie Darko
 
@@ -2837,6 +2865,8 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 # Are women still disadvantaged?
 
 *11/7/2026*
+
+> TODO: find quote
 
 ## Results
 
@@ -2919,6 +2949,8 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 *11/8/2026*
 
+> TODO: find quote
+
 ## Results
 
 *Answer*	\#	%  
@@ -2928,6 +2960,8 @@ No		46	%24
 # Is anyone irredeemable?
 
 *11/16/2026*
+
+> TODO: find quote
 
 ## Results
 
@@ -2954,6 +2988,8 @@ There was a discussion about whether redemption means being rehabilitated or pay
 # Have you found your place in the world?
 
 *11/21/2026*
+
+> TODO: find quote
 
 ## Results
 
@@ -2998,6 +3034,8 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 *11/22/2026*
 
+> TODO: find quote
+
 ## Results
 
 *Answer*	\#	%  
@@ -3022,7 +3060,9 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 
 > "quakd is the bets game"
 > 
-> 	Quake Live player "Nice Beaver"
+> 	Quake Live veteran "Nice Beaver!"
+>
+> (I asked how he got his name and he said it's an *Airplane!* quote.)
 
 Over the past year, I've met many people, and some of them I've texted with. I've deleted all their numbers.
 

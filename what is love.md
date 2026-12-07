@@ -54,6 +54,10 @@ But the kiss never crossed my mind.
 
 It was the most fun day of my life, and at the same time the most soul crushing day. I thought I met my soulmate, but things didn't line up. Was something wrong with me? Was something missing within me? Or did fate intervene? What is just not meant to be?
 
+# Introduction
+
+TODO
+
 # Have you ever been in love?
 
 *12/05/2026*
@@ -286,9 +290,9 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 # Are soul mates real?
 
-TODO: that actor from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
-
 *12/22/2025*
+
+TODO: quote that actor maybe? from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
 
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
 
@@ -400,9 +404,9 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 # Why I avoid becoming famous
 
-TODO: quote from Chris Cap America?
-
 *1/7/2026*
+
+TODO: quote from Chris (Cap America)?
 
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
@@ -657,6 +661,14 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 # Should women ask men out?
 
 *3/2/2026*
+
+> TODO: "I don't like sand."
+> 
+> Anakin Skywalker
+
+> TODO: "Will you go on a date with me?"
+> 
+> Zach to Sara Saffari
 
 ## Two sides
 
@@ -1124,11 +1136,11 @@ Maybe I'll do this sign today.
 
 # Looking for my Soulmate
 
+*3/21/2026*
+
 > "This might sound crazy, but *AHHHHHHH!!!!!!*"
 > 
 > 	Norm MacDonald
-
-*3/21/2026*
 
 Today I wanted to see what would happen if I put out an advertisement for my soulmate. I had no idea what to expect, except that I almost definitely would not find her today.
 
@@ -2008,11 +2020,11 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 # How do you feel about God?
 
+*9/19/2026*
+
 > "Would you let a Jew work out in your gym without paying, if he claimed that the membership was promised to him by God four thousand years ago?"
 > 
 > 	Matan Even to a gym owner
-
-*9/19/2026*
 
 ## Results
 
@@ -2113,11 +2125,11 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 # Who's better? Men or Women?
 
+*9/27/2026*
+
 > "Your boo's mean nothing, I've seen what makes you cheer."
 > 
 > 	Rick Sanchez
-
-*9/27/2026*
 
 ## Results
 
@@ -3252,7 +3264,7 @@ We talked a bit and I asked for her number. She agreed to plans to get coffee. A
 
 I was much too forward, but I didn't realize it. I texted her a few more times over the next week, feeling we already had a strong rapport, and she never texted back once, and we never got coffee. I'm an idiot.
 
-## The de-trans Catholic
+## The detransitioner
 
 He transitioned to female around 20, and now around 30 is transitioning back to male, and has recently begun to practice Catholicism again. He's in a band, and going to college for software.
 

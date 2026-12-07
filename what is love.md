@@ -286,6 +286,8 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 # Are soul mates real?
 
+TODO: that actor from A Bronx Tale who married the girl with the same first name as he dreamed, but he didn't know it until later
+
 *12/22/2025*
 
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
@@ -342,7 +344,9 @@ Fourth, a pink girl's hat.
 
 More people were starting to get on board with the hat trade by this point, seeing that I had a few marks on the sign, but they were all men, and the pink was a show stopper.
 
-Finally, a guy who was likely a homeless crackhead traded me and pulled one out of his bag. It was disgusting, so I threw it away and ended the hat trade. I was only out there for like 3 hours total I think.
+Finally, a guy who was likely a homeless crackhead, who didn't say a word, traded me and pulled a hat out of his bag. It was disgusting, so I threw it away and ended the hat trade. I was only out there for like 3 hours total I think.
+
+At least one person who traded hats recognized me from my previous signs, and thought the hat I was trading was my own, and asked if my hair was clean. I explained it wasn't mine, that it had already been traded, and she declined.
 
 # Are you ever anxious?
 
@@ -395,6 +399,8 @@ Perhaps it's relevant to share a rather strange thrift find from a few weeks ago
 I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it.
 
 # Why I avoid becoming famous
+
+TODO: quote from Chris Cap America?
 
 *1/7/2026*
 
@@ -647,18 +653,6 @@ I started sketching a few weeks ago. I was bored and browsing reddit and came ac
 People have told me I have a natural gift for it. Still not sure what good it's for, or how I can make any use of this talent.
 
 *Update 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
-
-# Honk if you hate honking
-
-*2/22/2026*
-
-> "This might sound crazy, but *AHHHHHHH!!!!!!*"
-> 
-> 	Norm MacDonald
-
-Today was too cold for a survey with me recovering from a week long cold.
-
-So more shenanigans instead. Made this sign and secured it with a stick.
 
 # Should women ask men out?
 
@@ -1129,6 +1123,10 @@ I met someone on Thursday who does street art like me, and checks off some of th
 Maybe I'll do this sign today.
 
 # Looking for my Soulmate
+
+> "This might sound crazy, but *AHHHHHHH!!!!!!*"
+> 
+> 	Norm MacDonald
 
 *3/21/2026*
 
@@ -3008,49 +3006,7 @@ I don't remember the other answers.
 
 I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be done doing them now.
 
-# "Don't include me in your book"
-
-*11/25/2026*
-
-The following texts were sent to me today, regarding a brief interaction I had on Saturday with someone who I had forgotten about.
-
-## The survey
-
-For context, she was a young autistic woman I met on Saturday. I was doing one of my surveys, and she stopped to talk to me, asking me many questions, seeming fairly excited.
-
-We talked for maybe 45 minutes, and seemed to think a lot alike. So I asked for her number, saying we should talk some more. It was clearly not flirtatious or romantic, to be clear.
-
-But after getting her number, I did bring that up, saying that ultimately I am looking for someone to fall in love with while remaining completely celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
-
-A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and I said I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
-
-She texted back a few times, and each time we talked for a little bit, and then I deleted her number. To be clear, not once was she ever changing her mind. We were simply talking about the nature of socializing itself. Most of the conversations I don't remember at all. I just remember her saying once that she was now uncomfortable with me. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
-
-At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me.
-
-After the fourth or so time of her texting me, us talking, and me deleting her number, I never heard back.
-
-The entire thing took place within a few hours.
-
-## The train
-
-A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. That's the last I see or hear of her. Until today.
-
-## The texts
-
-Today, out of nowhere, she texts me around lunch, with the following request:
-
-I already know her reason. I am weird, my texts were weird, and I make her uncomfortable. Ignoring her completely on the train was the wrong call, and likely added to the discomfort I made her feel. If she had just admitted any of that, I would have immediately acquiesced.
-
-But the fact that she came out immediately hostile here, demanding things of me, and treating me like a danger or a villain with ill intent, is so deeply hurtful, so incredibly offensive and unjustified, that this entire story *definitely* belongs in my book.
-
-What's most ironic is that, until she sent these texts, I had literally forgotten entirely about her, and the only part of my book she'd have had was the brief part in the last chapter.
-
-All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
-
-Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
-
-# Friends I've made and lost
+# People I've met
 
 > "quakd is the bets game"
 > 
@@ -3168,6 +3124,50 @@ Women are more judgemental and deservedly so.
 Both parents have same but do it differently.
 
 
+## The autistic girl
+
+
+### "Don't include me in your book"
+
+*11/25/2026*
+
+The following texts were sent to me today, regarding a brief interaction I had on Saturday with someone who I had forgotten about.
+
+### The survey
+
+For context, she was a young autistic woman I met on Saturday. I was doing one of my surveys, and she stopped to talk to me, asking me many questions, seeming fairly excited.
+
+We talked for maybe 45 minutes, and seemed to think a lot alike. So I asked for her number, saying we should talk some more. It was clearly not flirtatious or romantic, to be clear.
+
+But after getting her number, I did bring that up, saying that ultimately I am looking for someone to fall in love with while remaining completely celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
+
+A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and I said I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
+
+She texted back a few times, and each time we talked for a little bit, and then I deleted her number. To be clear, not once was she ever changing her mind. We were simply talking about the nature of socializing itself. Most of the conversations I don't remember at all. I just remember her saying once that she was now uncomfortable with me. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
+
+At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me.
+
+After the fourth or so time of her texting me, us talking, and me deleting her number, I never heard back.
+
+The entire thing took place within a few hours.
+
+### The train
+
+A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. That's the last I see or hear of her. Until today.
+
+### The texts
+
+Today, out of nowhere, she texts me around lunch, with the following request:
+
+I already know her reason. I am weird, my texts were weird, and I make her uncomfortable. Ignoring her completely on the train was the wrong call, and likely added to the discomfort I made her feel. If she had just admitted any of that, I would have immediately acquiesced.
+
+But the fact that she came out immediately hostile here, demanding things of me, and treating me like a danger or a villain with ill intent, is so deeply hurtful, so incredibly offensive and unjustified, that this entire story *definitely* belongs in my book.
+
+What's most ironic is that, until she sent these texts, I had literally forgotten entirely about her, and the only part of my book she'd have had was the brief part in the last chapter.
+
+All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
+
+Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
 
 
 

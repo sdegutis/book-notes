@@ -432,8 +432,6 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 *1/7/2026*
 
-> TODO: quote from Chris (Cap America)?
-
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
 For one thing, fame tempts to pride and arrogance. I already struggle with not being humble enough. I already have a difficulty placing others above myself, even though I know it's just the truth. Add to that the admiration of crowds and fans, and it's a recipe for absolute self destruction. There's a fine line between confidence and pride. I'm trying to figure that line out.
@@ -444,7 +442,7 @@ I feel so bad for all the famous celebrities whose dating pools and potential fr
 
 Another downside to fame that I only recently realized is that people recognize me but I don't recognize them. I am already very bad at remembering faces in general. But when I see a thousand faces per day, and interact with a hundred faces indirectly, and dozens of faces in personal conversations, they absolutely remember me, the weird looking guy holding a funny sign or survey out in Chicago. Which is why I feel so absolutely guilty and sorry when they later come up to me or pass me by, and say hi in a happy way, but I don't remember them, and their tone changes completely to disappointed. I also really don't like bearing false witness by pretending to recognize or remember them.
 
-So overall, this guilt of not remembering people is very seriously making me reconsider doing signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this. If you have any ideas, please let me know in the comments.
+So overall, this guilt of not remembering people is very seriously making me reconsider doing signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
 
 # The role of pain in art and creation
 
@@ -3307,6 +3305,10 @@ TODO
 I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
 
 I talked to him once, and he brought up God, but had very odd beliefs about God and religion. I found this to be true with nearly every homeless person I met, and nearly every drug addict I met, with some people being both.
+
+## Lucas (car video game generator guy)
+
+
 
 ## The wandering homeless girl (Amber)
 

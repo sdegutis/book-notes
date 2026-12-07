@@ -360,3 +360,23 @@ She accused me of being controlling. She refused to allow me to get my friends p
 John 21 was probably written near the end of his life, after Peter was martyred, whereas John 20 was probably written before that happened, earlier in his life. It's entirely possible that he edited and added passages or even chapters throughout his life. This would solve at least one difficulty, why there are two ending chapters. The final one, though, indicates that he basically gives up on trying to add important details, concluding by saying there wouldn't be enough paper in the world to do so.
 
 The religious debate on the show Always Sunny presents a strong argument that hasn't really been answered by scientists. It claims that science is often proven wrong later. This doesn't provide sufficient evidence for God or any religion, but it helps tear down the cult of science with strong logic against its supposed authority.
+
+## Quotes
+
+
+> "The law is not a light for you or any man to see by! The law is not an instrument of any kind! The law is a causeway, upon which, so long as he keep to it, the citizen may walk safely in matters of the conscience!"
+> 
+> 	Thomas More, *A Man For All Seasons*
+
+
+## Book checklist
+
+- [ ] Convert smart quotes
+- [ ] Convert em dashes
+- [ ] Check for words
+  - [ ] TODO, FIXME
+  - [ ] comments
+  - [ ] gospel by gen z
+- [ ] Make sure dates are under titles
+- [ ] Make sure all quotes have italic attribution
+- [ ] 

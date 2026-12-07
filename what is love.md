@@ -56,9 +56,17 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 # Introduction
 
+*12/05/2026*
+
 > TODO: find quote
 
-TODO
+This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
+
+I am nobody of consequence. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, he can take my place with vague familiarity as he navigates this journey.
+
+Each chapter was written throughout the past year, and I have left them almost completely as-is. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to paint a clearer picture of this overall story.
+
+The journey begins about a year ago, with the first survey I took notes on.
 
 # Have you ever been in love?
 
@@ -662,7 +670,7 @@ I started sketching a few weeks ago. I was bored and browsing reddit and came ac
 
 People have told me I have a natural gift for it. Still not sure what good it's for, or how I can make any use of this talent.
 
-*Update 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
+*Update December 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
 
 # Should women ask men out?
 

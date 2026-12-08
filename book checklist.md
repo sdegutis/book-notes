@@ -1,0 +1,9 @@
+- [ ] Convert smart quotes
+- [ ] Convert em dashes
+- [ ] Check for words
+  - [ ] TODO, FIXME
+  - [ ] comments
+  - [ ] gospel by gen z
+- [ ] Make sure dates are under titles
+- [ ] Make sure all quotes have italic attribution
+- [ ] 

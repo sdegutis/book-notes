@@ -66,7 +66,7 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-I am nobody of consequence. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, he can take my place with vague familiarity as he navigates this journey.
+I am nobody of consequence. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for every man, he can take my place with vague familiarity as he navigates this journey.
 
 Each chapter was written throughout the past year, and I have left them almost completely as-is. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to paint a clearer picture of this overall story.
 
@@ -98,37 +98,37 @@ One person said "you just know."
 
 One person who put *No* said she wasn't looking for love, as she was in college, but if it happens then it happens.
 
-*One person who put No* said they didn't think it was real.
+One person who put *No* said they didn't think it was real.
 
-*One person said "I don't think I've ever felt it."
+One person said "I don't think I've ever felt it."
 
-*A group of people who put Yes* encouraged each other to put Yes* saying "with Jesus."
+A group of people who put *Yes* encouraged each other to put *Yes* saying "with Jesus."
 
-*One man who put No* said "I've been thinking about her for 7 years," and added "no luck," confirming he meant it was not reciprocated.
+One man who put *No* said "I've been thinking about her for 7 years," and added "no luck," afterward confirming to me he meant it was not reciprocated. I couldn't remember the word "unrequited" in time.
 
-*One person said being in love is "like home."
+One person said being in love is "like home."
 
-*One married woman said "for the right person, it's awesome*."
+One married woman said "for the right person, it's awesome."
 
-*One person said "it was lust, a sex thing."
+One person said "it was lust, a sex thing."
 
-*One person said "he's the one person in the world I can open myself up to and feel good about it."
+One person said "he's the one person in the world I can open myself up to and feel good about it."
 
-*One young man said "it's a feeling, a feeling only."
+One young man said "it's a feeling, a feeling only."
 
-*One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
+One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
 
-*One young woman who put No* said she's "not the type of person who falls in love easily."
+One young woman who put *No* said she's "not the type of person who falls in love easily."
 
-*One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
+One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
 
-*One young woman who put No* said he's "not someone I'd be with forever."
+One young woman who put *No* said he's "not someone I'd be with forever."
 
-*One man said "we were going to get married, she asked me to marry her, and she still cheated."
+One man said "we were going to get married, she asked me to marry her, and she still cheated."
 
-*I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
+I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
 
-*One young woman who put No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
+One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
 
 # Is true love real?
 
@@ -358,9 +358,7 @@ Some people said you have to grow with each other and work towards becoming soul
 
 *12/29/2025*
 
-> "This might sound crazy, but *AHHHHHHH!!!!!!*"
-> 
-> 	Norm MacDonald
+> TODO: find quote
 
 Yesterday was way too rainy to do a sign, so I waited for someone to come by for a conversation, a very uneventful day. So instead, I'll post about last week, when I did a "trade hats" sign.
 
@@ -486,8 +484,9 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 *1/12/2026*
 
-> Narrator: When people think you're dying, man, they really, really listen to you, instead of just...
-> Marla Singer: --- instead of just waiting for their turn to speak?
+> Narrator: When people think you're dying, man, they really, really listen to you, instead of just---
+> 
+> Marla Singer: ---instead of just waiting for their turn to speak.
 
 ## The results
 
@@ -565,7 +564,7 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 > Hell's waking up every day and not even knowing why you're here.
 > 
-> 	Marv
+> 	Marv, *Sin City*
 
 Surveys are back! The weather is finally permitting again! This week's question was about whether we are needed.
 
@@ -693,13 +692,15 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 
 *3/2/2026*
 
-> "If I asked you on a real date, would you go?"
-> "Let me preface this by saying, he invited me to his birthday party, I couldn't go, and he was like, you can take me on a date instead of that. That's not you asking me out on a date, you gotta take the lead, and be like Sara--"
-> "Sara, will you go on a date with me?"
-> Sara blushing, "are you asking right now?"
-> "Yeah."
+> Zach Justice: "If I asked you on a real date, would you go?"
 > 
-> Zach Justice to Sara Saffari
+> Sara Saffari: "Let me preface this by saying, he invited me to his birthday party, I couldn't go, and he was like, you can take me on a date instead of that. That's not you asking me out on a date, you gotta take the lead, and be like Sara--"
+> 
+> Zach: "Sara, will you go on a date with me?"
+> 
+> Sara (blushing): "are you asking right now?"
+> 
+> Zach: "Yeah."
 
 ## Two sides
 
@@ -882,7 +883,7 @@ And I'm getting more tired each week.
 
 > "Anything not saved will be lost."
 >
-> Nintendo Wii quite message
+> Profound Nintendo Wii quite message
 
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 
@@ -1049,7 +1050,9 @@ What do you think? What gives art its value? How do you know how to price your a
 
 *3/20/2026*
 
-> TODO: find quote
+> "This might sound crazy, but *AHHHHHHH!!!!!!*"
+> 
+> 	Norm MacDonald
 
 These are some ideas I wrote down late last year.
 
@@ -1210,7 +1213,7 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 > "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special. Then, bam, it's on the side of the road."
 > 
-> Marla Singer
+> Marla Singer, *Fight Club*
 
 ## Prologue
 
@@ -1427,7 +1430,7 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 
 > "Your boo's mean nothing, I've seen what makes you cheer."
 > 
-> 	Rick Sanchez
+> 	Rick Sanchez, *Rick and Morty*
 
 ## Prologue
 
@@ -1585,7 +1588,7 @@ I'm fairly excited to see what people think of this movie. Whether you love it o
 
 > "When you grow up, your heart dies."
 > 
-> 	Allison Reynolds, The Breakfast Club
+> 	Allison Reynolds, *The Breakfast Club*
 
 Surveys are back, and so am I! Did you miss me?
 
@@ -1650,7 +1653,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 
 > "But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something."
 > 
-> 	Andre, My Dinner with Andre
+> 	Andre, *My Dinner with Andre*
 
 ## Results
 
@@ -1738,7 +1741,7 @@ Or maybe not, I don't know. I'm just guessing. What do you think?
 
 > "Good luck trying to save her!"
 > 
-> Marla Singer
+> Marla Singer, *Fight Club*
 
 Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did 11 years ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
 
@@ -1800,7 +1803,7 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 > "Life is pain, Highness. Anyone who says differently is selling something."
 > 
-> 	Dread Pirate Roberts
+> 	Dread Pirate Roberts, *The Princess Bride*
 
 I did a different survey for a few hours, until some group of hooligans came up and defaced it with mean spirited words.
 
@@ -1814,7 +1817,7 @@ Anyway, above is the survey I did last Friday. I don't remember any of the conve
 
 > "You met me at a very strange time in my life."
 > 
-> Tyler Durden
+> Tyler Durden, *Fight Club*
 
 ## Song of the day
 
@@ -2354,7 +2357,7 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 > "I don't like sand."
 > 
-> Anakin Skywalker
+> Anakin Skywalker, *Star Wars*
 
 ## Results
 
@@ -2448,7 +2451,7 @@ Now that I think about it, I should have picked that one.
 
 > "The inner machinations of my mind are an enigma."
 > 
-> 	Patrick Star
+> 	Patrick Star, *Spongebob Squarepants*
 
 ## Results
 
@@ -2515,6 +2518,8 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 > Prince Humperdinck: For the last time, surrender!
 > 
 > Westley: *Death first!*
+>
+> *The Princess Bride*
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
@@ -2708,7 +2713,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 > "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*."
 >
-> Mac, *Always Sunny*
+> Mac, *It's Always Sunny in Philadelphia*
 
 ## Results
 
@@ -2807,6 +2812,8 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 > Prince Humperdinck: Surrender!
 > 
 > Westley: You mean you wish to surrender to me? Very well, I accept.
+>
+> *The Princess Bride*
 
 I started doing these surveys a year ago. Originally, they were not for my book. I did them because I had nothing else to do.
 
@@ -2834,7 +2841,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 > "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
 > 
-> 	Donnie Darko
+> 	Donnie Darko, *Donnie Darko*
 
 ## Results
 
@@ -2974,6 +2981,8 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 > Frodo: "I wish the Ring had never come to me. I wish none of this had happened."
 > 
 > Gandolf: "So do all who live to see such times. But that is not for them to decide. All we have to decide is what to do with the time that is given to us. There are other forces at work in this world, Frodo, besides the will of evil. Bilbo was meant to find the Ring, in which case, you also were meant to have it. And that is an encouraging thought."
+>
+> *Lord of the Rings*
 
 ## Results
 
@@ -2985,7 +2994,7 @@ No		46	%24
 
 *11/16/2026*
 
-> Matan Even: "Alright that's it, this isn't my house, but please leave this place immediately \[...] I guess that's it, I have to film with Long Neck now."
+> Matan Even: "I guess that's it, I have to film with Long Neck now."
 > 
 > Bonnie Blue: "Oh, well, I hope you enjoy your time in the UK."
 > 

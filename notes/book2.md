@@ -345,7 +345,7 @@ I'm not entirely sure about the river that the dragon pours out of his mouth to 
 
 In Revelation 12, John paints a picture of the entire life of Jesus and Mary, from the Annunciation of Gabriel to Mary, to the Assumption of Mary bodily into heaven.
 
-We know that the child she was pregnant with in verse 2 and bears in verse 5 is Jesus. Some people claim that the woman is the Church or that it's Israel. I'm not denying either claim, it may very well be both, I don't have time to think about that right now. But I'm claiming that, whether it is either of these or not, it is *also* literally the Blessed Virgin Mary.
+We know that the child she was pregnant with in verse 2 and bears in verse 5 is Jesus. Some people claim that the woman is the Church or that it's Israel. I'm not denying either claim, it may very well be both, I don't have time to think about that right now. But I'm claiming that, whether it is either of these or not, it is *also* *literally* the Blessed Virgin Mary.
 
 TODO: finish this
 

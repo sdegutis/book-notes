@@ -361,6 +361,46 @@ John 21 was probably written near the end of his life, after Peter was martyred,
 
 The religious debate on the show Always Sunny presents a strong argument that hasn't really been answered by scientists. It claims that science is often proven wrong later. This doesn't provide sufficient evidence for God or any religion, but it helps tear down the cult of science with strong logic against its supposed authority.
 
+We are mandated to be participants in creation 
+Hence the garden of Eden which we tended
+All human creations are simply reordering atoms
+Minecraft is the simplest example of our nature
+
+But the dragon wanted to go beyond this
+He tempted us to redefine truth and reality itself
+Hence we defy even the immutable laws of logic
+
+It took me a long time to master rules of logic
+I once wrote 30 lines of code to do one thing
+Revisited it 6 months later and simplified it to 10
+Revisited it again 6 months later, reduced to 3
+Finally it was 1 or 2 lines of code, same result
+
+When I first tried soduko I failed even level 3
+It wasn't for rushing or lack of time, I had plenty
+It was because I was deeply embedded in sin
+Years later after quitting my sins I mastered it
+Was able to do every single level 5 puzzle
+
+Jesus only promised food and clothing 
+Jesus was homeless slept in mount olivet
+Most likely slept in garden of Gethsemane
+Paul said "we are homeless" of apostles
+Body heat, blood, life, is what keeps us warm
+The Bible says the life is in the blood
+Blood without life is cold, with life is hot
+Clothing simply retains body heat
+All life comes from the spirit of God within us
+Thus God within us is what warms our bodies
+Sufficiently insulated clothing works for winter
+Clothing becomes a sort of tent on this earth
+Our true home is heaven with Jesus in holiness
+
+
+
+
+
+
 ## Quotes
 
 

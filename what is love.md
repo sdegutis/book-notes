@@ -182,7 +182,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *12/14/2025*
 
-> "I thought you were like your father. Someone say no to you and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just do it."
+> "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just do it."
 > 
 > *The Jeweller's Shop*
 
@@ -314,9 +314,9 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 *12/22/2025*
 
-> "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanno Ranaudo."
+> "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
-> Chazz Palminteri
+> Calogero Lorenzo Palminteri
 
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
 
@@ -462,7 +462,7 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 *1/12/2026*
 
-> Cornelius: "When people think you're dying, man, they really, really listen to you, instead of just---"
+> Rupert: "When people think you're dying, man, they really, really listen to you, instead of just---"
 > 
 > Marla Singer: "---instead of just waiting for their turn to speak."
 >
@@ -682,7 +682,7 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 > 
 > Zach: "Sara, will you go on a date with me?"
 > 
-> Sara (blushing): "are you asking right now?"
+> Sara (blushing): "Are you asking right now?"
 > 
 > Zach: "Yeah."
 
@@ -867,7 +867,7 @@ And I'm getting more tired each week.
 
 > "Anything not saved will be lost."
 >
-> Profound Nintendo Wii quite message
+> Profound Nintendo Wii quit message
 
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 
@@ -1139,9 +1139,7 @@ Maybe I'll do this sign today.
 
 > "I want the truth from you. Why do you want to marry me?"
 > 
-> "You made me see a beauty that touched my mind. There are all kinds of other choices, but only one truth. My love for you has been a collision, a collision with the profound realization that we *ought* to belong together, no matter what are moods and sensations might be."
-> 
-> "Yes."
+> "You made me see a beauty that touched my mind. There are all kinds of other choices, but only one truth. My love for you has been a collision, a collision with the profound realization that we *ought* to belong together, no matter what our moods and sensations might be."
 >
 > *The Jeweller's Shop*
 
@@ -1352,7 +1350,7 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 
 > "I guess some people are just born with tragedy in their blood."
 > 
-> 	Richard Kelly
+> 	*Donnie Darko*
 
 ## Saturday
 
@@ -1420,7 +1418,7 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 
 > "Your boo's mean nothing, I've seen what makes you cheer."
 > 
-> 	Rick Sanchez, *Rick and Morty*
+> 	*Rick and Morty*
 
 ## Prologue
 
@@ -1514,8 +1512,6 @@ This survey also had the effect of introducing many people to my signs and the i
 > 
 > 	Adam Chmielowski
 
-## Fun fact about me
-
 This movie is why I started smoking cigars, about 5 or 6 years ago. It's the only vice that will have to be pried from my cold dead hands. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
 
 ## Prelude
@@ -1565,12 +1561,6 @@ Someone knew Polish and understood the sign! Then he said something back to me i
 On the train, I looked it as "Our God's Brother full version" and found it right away. Then I looked it up as "Brat Naszego Boga full versio" and found a Polish dub. Hopefully people figure it out.
 
 Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, since I last watched it. The dialogue is so dense, yet so comprehensive and full of philosophical imagery. I forgot just how very much of it is related directly to art, at least the first two acts must be.
-
-## Fun fact about me
-
-I have for years wanted to act as Adam in this play. But first it has to be brought back to stage. And there's no indication that I'm a good actor. But for this one purpose, I'm willing to become one.
-
-I'm fairly excited to see what people think of this movie. Whether you love it or hate it, agree or disagree with me about it, I don't care. I just want to hear what you think.
 
 # Is romance dead?
 
@@ -2047,9 +2037,7 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 *9/19/2026*
 
-> "Would you let a Jew work out in your gym without paying, if he claimed that the membership was promised to him by God four thousand years ago?"
-> 
-> 	Matan Even to a gym owner
+> TODO: find quote
 
 ## Results
 

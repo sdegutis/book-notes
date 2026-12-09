@@ -425,11 +425,17 @@ In the flesh our soul has our same gender
 > Thomas More, *A Man For All Seasons*
 
 
+
+
+
 > "quakd is the bets game"
 > 
 > 	Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
 > 
-> (I asked how he got his name and he said it's an *Airplane!* quote.)
+> (I asked how he got his name, and he said it's an *Airplane!* quote.)
+
+
+
 
 
 > "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
@@ -438,7 +444,49 @@ In the flesh our soul has our same gender
 
 
 
+
+
 > "How's that working out for you? Bring clever"
 >
 > Tyler Durden
+
+
+
+
+
+> "She's insisting that we get married."
+> 
+> "Do you have to?"
+> 
+> "Oh come on, she's not that kind of girl! (I wish she were.) Ah but you know what girls like Anna are like. You say you love them and straight away they think that means let's get married. But I do love her. Honest."
+>
+> *The Jeweller's Shop*
+
+
+
+
+> "Would you let a Jew work out in your gym without paying, if he claimed that the membership was promised to him by God four thousand years ago?"
+> 
+> 	Matan Even to a gym owner
+
+
+
+
+> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just, fuckin', ... But in chess, too, huh? So you're telling me it's official?"
+>
+> Ari Matti
+
+
+
+
+
+> "You know, we've been going together for like two weeks..."
+> "Yeah? .... You want to kiss me?"
+> "I just want it to be at a time when.. it reminds me just---"
+> "---when it reminds you how beautiful the world can be?"
+> "Yeah... and right now there's some fat guy over there staring at us."
+>
+> *Donnie Darko*
+
+
 

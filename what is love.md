@@ -2,6 +2,8 @@
 
 *Summer of 2022*
 
+> TODO: find quote
+
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
 There were so many people relaxing, chatting, reading taking in the scenery. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
@@ -182,9 +184,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *12/14/2025*
 
-> "Without pain, without sacrifice, we would have nothing."
-> 
-> 	*Fight Club*
+> TODO: find quote
 
 Wow, it's the first survey ever that's not a landslide! In fact, it was kind of close! We have 50 yes's, and 60 no's by my count.
 
@@ -226,7 +226,7 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 *12/18/2025*
 
-> Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness.
+> "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
 > 	Butters, *South Park*
 
@@ -432,6 +432,8 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 *1/7/2026*
 
+> TODO: find quote
+
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
 For one thing, fame tempts to pride and arrogance. I already struggle with not being humble enough. I already have a difficulty placing others above myself, even though I know it's just the truth. Add to that the admiration of crowds and fans, and it's a recipe for absolute self destruction. There's a fine line between confidence and pride. I'm trying to figure that line out.
@@ -448,9 +450,9 @@ So overall, this guilt of not remembering people is very seriously making me rec
 
 *1/8/2026*
 
-> "This is the worst day of my life."
+> Bart: "This is the worst day of my life."
 > 
-> "The worst day of your life *so far*!"
+> Homer: "The worst day of your life *so far*!"
 >
 > *The Simpsons*
 
@@ -484,9 +486,11 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 *1/12/2026*
 
-> Narrator: When people think you're dying, man, they really, really listen to you, instead of just---
+> Cornelius: "When people think you're dying, man, they really, really listen to you, instead of just---"
 > 
-> Marla Singer: ---instead of just waiting for their turn to speak.
+> Marla Singer: "---instead of just waiting for their turn to speak."
+>
+> *Fight Club*
 
 ## The results
 
@@ -562,7 +566,7 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 *2/9/2026*
 
-> Hell's waking up every day and not even knowing why you're here.
+> "Hell's waking up every day and not even knowing why you're here."
 > 
 > 	Marv, *Sin City*
 
@@ -622,7 +626,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 > "Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that."
 > 
-> 	GLaDOS
+> 	GLaDOS, *Portal*
 
 ## The results
 
@@ -678,7 +682,7 @@ Another thing I noticed is that who I surround myself with does affect how worth
 
 *2/15/2026*
 
-> I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things.
+> "I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things."
 > 
 > 	Donnie Darko
 
@@ -2711,8 +2715,8 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 *10/25/2026*
 
-> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*."
->
+> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*!"
+> 
 > Mac, *It's Always Sunny in Philadelphia*
 
 ## Results
@@ -2773,7 +2777,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 *10/26/2026*
 
-> "When life gives you lemons, don't make lemonade... make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?— Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down, with the lemons! I'm gonna get my engineers to invent a combustible lemon that burns your house down!"
+> "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down! *With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
 > 
 > 	Cave Johnson, *Portal 2*
 
@@ -2809,9 +2813,9 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 
 *10/31/2026*
 
-> Prince Humperdinck: Surrender!
+> Prince Humperdinck: "Surrender!"
 > 
-> Westley: You mean you wish to surrender to me? Very well, I accept.
+> Westley: "You mean you wish to surrender to me? Very well, I accept."
 >
 > *The Princess Bride*
 
@@ -3081,11 +3085,11 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 *11/22/2026*
 
-> Gretchen: You're weird.
+> Gretchen: "You're weird."
 > 
-> Donnie: Sorry.
+> Donnie: "Sorry."
 > 
-> Gretchen: No, that was a compliment.
+> Gretchen: "No, that was a compliment."
 >
 > *Donnie Darko*
 
@@ -3113,8 +3117,8 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 
 > "quakd is the bets game"
 > 
-> 	Quake Live veteran "Nice Beaver!"
->
+> 	Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
+> 
 > (I asked how he got his name and he said it's an *Airplane!* quote.)
 
 Over the past year, I've met many people, and some of them I've texted with. I've deleted all their numbers.

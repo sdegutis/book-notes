@@ -2140,9 +2140,7 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 *9/27/2026*
 
-> "Do you think a potential solution to feminism is to give them all lobotomies?"
-> 
-> Matan Even to a young woman
+> TODO: find quote
 
 ## Results
 
@@ -2275,9 +2273,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *10/2/2026*
 
-> "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars*!?"
-> 
-> 	Thomas More, *A Man For All Seasons*
+> TODO: find quote
 
 ## Results
 
@@ -2468,8 +2464,6 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 > "Do you think feminism will end when women realize how retarded they are?"
 > 
 > 	Matan Even to Harland Williams
-
-> 
 
 ## Results
 
@@ -3531,7 +3525,7 @@ The next day I was feeling sad that she would be moving soon. So I texted asking
 
 > "It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to, than I have ever known."
 >
-> Sydney Carton
+> Sydney Carton, *A Tale of Two Cities*
 
 TODO
 

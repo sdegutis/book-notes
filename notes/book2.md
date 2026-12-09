@@ -490,3 +490,29 @@ In the flesh our soul has our same gender
 
 
 
+
+> "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars*!?"
+> 
+> 	Thomas More, *A Man For All Seasons*
+
+
+
+
+
+
+> "Do you think a potential solution to feminism is to give them all lobotomies?"
+> 
+> Matan Even to a young woman
+
+
+
+
+
+
+
+
+> "I don't object to you sleeping with him, Mrs. Krementz. We all have that freedom. (It's a fundamental human right we fight for, in fact.) What I object to is: I think you're in love with Zeffirelli! That's wrong: or, at the very least--it's vulgar. You're an old maid!"
+> 
+> "Kindly leave me my dignity."
+>
+> *The French Dispatch*

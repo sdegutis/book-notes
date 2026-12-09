@@ -347,7 +347,7 @@ In Revelation 12, John paints a picture of the entire life of Jesus and Mary, fr
 
 We know that the child she was pregnant with in verse 2 and bears in verse 5 is Jesus. Some people claim that the woman is the Church or that it's Israel. I'm not denying either claim, it may very well be both, I don't have time to think about that right now. But I'm claiming that, whether it is either of these or not, it is *also* *literally* the Blessed Virgin Mary.
 
-If Mary is meant to be the New Eve, just as Jesus is the New Adam, then she would have the same temptation: being a virgin and sinless, she was visited by an angel. With Eve, the temptation was the forbidden fruit. With Mary, it was Gabriel coming to her, to announce that she would be the mother of the Savior. This was a temptation because she had already taken a vow to never know a man, and thus she was tempted to break her vow and be with a man in order to bring salvation into the world.
+If Mary is meant to be the New Eve, just as Jesus is the New Adam, then she would have the same temptation: being a virgin and sinless, she was visited by an angel. With Eve, the temptation was the forbidden fruit. With Mary, it was Gabriel coming to her, to announce that she would be the mother of the Savior. Thus, Mary had to be sinless at this point.
 
 TODO: finish this
 

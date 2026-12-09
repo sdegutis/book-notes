@@ -398,6 +398,20 @@ Sufficiently insulated clothing works for winter
 Clothing becomes a sort of tent on this earth
 Our true home is heaven with Jesus in holiness
 
+Working minimum wage jobs you constantly have worries. Car breaks down or living paycheck to paycheck or not enough food etc. Why does God allow this? Is the solution to use spare time to make more money or get better job? He does want us to multiply our talents for the good of the world. But this world is corrupted and doomed, though hlthe good anyone does in this world contributes to people being saved and inspired. But Jesus says seek God's righteousness and kingdom, and food and clothing will be given to you.
+
+When I first saw the interrogation scene of Thomas More I laughed for joy. I had forgotten good people exist. I had forgotten about the saints. Or that good is meant to lose in this life and it doesn't mean God had abandoned you but the opposite.
+
+God does not have a gender 
+Your soul does not have a gender 
+In a certain sense God is male
+In a certain sense the church bride is female 
+In a certain sense all are meant as member of Church body
+In a certain sense your soul is female 
+In the flesh God is male
+In the flesh we are male or female
+In the flesh our soul has our same gender 
+
 
 
 
@@ -408,5 +422,23 @@ Our true home is heaven with Jesus in holiness
 
 > "The law is not a light for you or any man to see by! The law is not an instrument of any kind! The law is a causeway, upon which, so long as he keep to it, the citizen may walk safely in matters of the conscience!"
 > 
-> 	Thomas More, *A Man For All Seasons*
+> Thomas More, *A Man For All Seasons*
+
+
+> "quakd is the bets game"
+> 
+> 	Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
+> 
+> (I asked how he got his name and he said it's an *Airplane!* quote.)
+
+
+> "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
+> 
+> Thomas More, *A Man For All Seasons*
+
+
+
+> "How's that working out for you? Bring clever"
+>
+> Tyler Durden
 

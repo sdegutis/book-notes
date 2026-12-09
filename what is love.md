@@ -60,10 +60,8 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 *12/05/2026*
 
-> "Who are you?"
-> 
-> "No one of consequence."
-> 
+> "Is this a kissing book?"
+>
 > *The Princess Bride*
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
@@ -520,7 +518,11 @@ It seems to me that, if you like any music, it says something about your persona
 
 *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 
-## Discussing the loneliness epidemic
+# Discussing the loneliness epidemic
+
+> "We're a generation of men raised by women. I'm wondering if another woman is really the answer we need."
+> 
+> Tyler Durden, *Fight Club*
 
 *1/20/2026*
 
@@ -600,7 +602,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 *2/15/2026*
 
-> "Well done. Here come the test results. You are a horrible person. That's what it says, "a horrible person." We weren't even testing for that."
+> "Well done. Here come the test results. You are a horrible person. That's what it says, 'a horrible person.' We weren't even testing for that."
 > 
 > 	GLaDOS, *Portal*
 
@@ -2471,6 +2473,8 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 > 
 > 	Matan Even to Harland Williams
 
+> 
+
 ## Results
 
 *Answer*	\#	%  
@@ -2873,9 +2877,9 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 *11/7/2026*
 
-> "When statesmen forsake their own private conscience for the sake of their public duties, they lead their country by a short route to chaos."
+> "As you wish"
 > 
-> Thomas More, *A Man For All Seasons*
+> Farm boy, *The Princess Bride*
 
 ## Results
 
@@ -3091,11 +3095,11 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 
 # People I've met
 
-> "quakd is the bets game"
+> "Who are you?"
 > 
-> 	Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
+> "No one of consequence."
 > 
-> (I asked how he got his name and he said it's an *Airplane!* quote.)
+> *The Princess Bride*
 
 Over the past year, I've met many people, and some of them I've texted with. I've deleted all their numbers.
 

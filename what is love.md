@@ -182,7 +182,9 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *12/14/2025*
 
-> TODO: find quote
+> "I thought you were like your father. Someone say no to you and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just do it."
+> 
+> *The Jeweller's Shop*
 
 Wow, it's the first survey ever that's not a landslide! In fact, it was kind of close! We have 50 yes's, and 60 no's by my count.
 
@@ -1135,7 +1137,13 @@ Maybe I'll do this sign today.
 
 *3/21/2026*
 
-> TODO: find quote
+> "I want the truth from you. Why do you want to marry me?"
+> 
+> "You made me see a beauty that touched my mind. There are all kinds of other choices, but only one truth. My love for you has been a collision, a collision with the profound realization that we *ought* to belong together, no matter what are moods and sensations might be."
+> 
+> "Yes."
+>
+> *The Jeweller's Shop*
 
 Today I wanted to see what would happen if I put out an advertisement for my soulmate. I had no idea what to expect, except that I almost definitely would not find her today.
 

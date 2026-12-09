@@ -446,9 +446,21 @@ In the flesh our soul has our same gender
 
 
 
-> "How's that working out for you? Bring clever"
+> "How's that working out for you? Being clever."
 >
 > Tyler Durden
+
+
+
+
+
+
+
+> Prince Humperdinck: For the last time, surrender!
+> 
+> Westley: *Death first!*
+>
+> *The Princess Bride*
 
 
 

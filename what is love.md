@@ -2037,7 +2037,9 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 *9/19/2026*
 
-> TODO: find quote
+> "All the ways you wish you could be, that's me. I look like you wanna look, I fuck like you wanna fuck, I am smart, capable, and most importantly, I am free in all the ways that you are not."
+> 
+> Tyler Durden, *Fight Club*
 
 ## Results
 
@@ -2489,11 +2491,9 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 *10/18/2026*
 
-> Prince Humperdinck: For the last time, surrender!
-> 
-> Westley: *Death first!*
+> "Tyler, you're the worst thing that ever happened to me."
 >
-> *The Princess Bride*
+> Marla Singer, *Fight Club*
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 

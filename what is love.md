@@ -1300,7 +1300,9 @@ My tentative plan next week is to do "Do you feel worthy of love?" I wonder what
 
 *3/27/2026*
 
-> TODO: find quote
+> "Life *is* pain, Highness. Anyone who says differently is selling something."
+> 
+> 	Dread Pirate Roberts, *The Princess Bride*
 
 I am not happy, generally. I am often distracted or thoughtless, and sometimes giddy or excited, and sometimes content or peaceful, or sometimes nostalgic or poignant. But never happy.
 
@@ -1781,9 +1783,9 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 *5/10/2026*
 
-> "Life is pain, Highness. Anyone who says differently is selling something."
+> "All the ways you wish you could be, that's me. I look like you wanna look, I fuck like you wanna fuck, I am smart, capable, and most importantly, I am free in all the ways that you are not."
 > 
-> 	Dread Pirate Roberts, *The Princess Bride*
+> Tyler Durden, *Fight Club*
 
 I did a different survey for a few hours, until some group of hooligans came up and defaced it with mean spirited words.
 
@@ -2037,9 +2039,7 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 *9/19/2026*
 
-> "All the ways you wish you could be, that's me. I look like you wanna look, I fuck like you wanna fuck, I am smart, capable, and most importantly, I am free in all the ways that you are not."
-> 
-> Tyler Durden, *Fight Club*
+> TODO: find quote
 
 ## Results
 

@@ -3204,22 +3204,21 @@ All day I had been feeling defeated by life. I kept remembering countless social
 Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
 
 
-## The weed guy (Chris)
+## The weed guy
 
-TODO
+There's a homeless guy I've known in my hometown for a few years, since he practically lives at the McDonald's. He's friendly to everyone, complimenting people liberally.
 
-- compliments everyone
+Once, last winter, he got a girlfriend, and they were inseparable. Eventually she got a place and they moved in together. Then during winter, he was back by himself. He says she was a psycho and a meth addict. He couldn't convince her to just be cool with him until winter was over.
 
-- first girlfriend was a psycho
-- told her "just let me stay until the winter is over"
+Then, as this winter was starting, he meets another woman, a taxi driver. He seemed absolutely smitten. I asked if he thinks it's true love, and he said absolutely. He said the girl wants nothing from him. That every other person always wants something from you, but she wants nothing from him.
 
-- This girl wants nothing from me.
-- Makes me want to get a job, already put my resume together.
-- Every guy manly, but physical touch from a woman, even on the forehead, melts.
+He said it makes him want to get up and get a job, to get out and do something, and that he's already putting together his resume and applying for jobs. He said every guy acts manly, but as soon as they get physical touch from a woman, even just on the back of the neck, he melts, because men need this kind of physical affection.
+
+I think he might be right.
 
 ## The homeless witches
 
-TODO
+In my hometown I've met or at least seen most of the homeless people that come through here. Three out of the five homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
 
 ## The art students
 

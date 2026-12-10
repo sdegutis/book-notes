@@ -1,3 +1,8 @@
+---
+layout: my-fancy-layout
+---
+
+
 # Prologue
 
 *Summer of 2022*

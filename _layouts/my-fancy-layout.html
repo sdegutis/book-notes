@@ -7,9 +7,21 @@
   <title>{{ title }}</title>
 
   <style>
+    @font-face {
+      font-family: "junicode";
+      src: url("../JunicodeVF-Roman.woff2") format('woff2');
+    }
+
+    @font-face {
+      font-family: "junicode";
+      src: url("../JunicodeVF-Italic.woff2") format('woff2');
+      font-style: italic;
+    }
+
     html {
       background-color: #333;
       color: #aaa;
+      font-family: junicode;
     }
 
     html,

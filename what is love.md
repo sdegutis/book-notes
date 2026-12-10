@@ -408,7 +408,9 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 *1/7/2026*
 
-> TODO: find quote
+> "Not so. Not so, Master Secretary. The maxim is 'qui tacet consentire.' The maxim of the law is 'silence gives consent.' If, therefore, you wish to construe what my silence betokened, you must construe that I consented, not that I denied."
+> 
+> *A Man For All Seasons (1966)*
 
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
@@ -777,7 +779,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 
 > "What the hell is wrong with your face?"
 > 
-> 	Matan Even to Steiny
+> 	Matan Even interviewing Steiny (Leonardo DiCaprio's doppelganger)
 
 ## The question
 
@@ -2039,7 +2041,9 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 *9/19/2026*
 
-> TODO: find quote
+> "Our fathers were our models for God. If our fathers bailed, what does that tell you about God?"
+>
+> Tyler Durden, *Fight Club*
 
 ## Results
 
@@ -2142,7 +2146,9 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 *9/27/2026*
 
-> TODO: find quote
+> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just... But in chess, too, huh? So you're telling me, it's official?"
+> 
+> Ari Matti
 
 ## Results
 
@@ -2275,7 +2281,9 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *10/2/2026*
 
-> TODO: find quote
+> "Do you think a potential solution to feminism is to give them all lobotomies?"
+> 
+> Matan Even interviewing a young woman
 
 ## Results
 
@@ -2465,7 +2473,7 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 
 > "Do you think feminism will end when women realize how retarded they are?"
 > 
-> 	Matan Even to Harland Williams
+> 	Matan Even interviewing Harland Williams
 
 ## Results
 
@@ -2579,7 +2587,7 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 
 > "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
 > 
-> 	Matan Even to a female comedian
+> 	Matan Even interviewing a female comedian
 
 This is the first survey I did today, for a few hours before the other one.
 
@@ -2733,7 +2741,7 @@ For the first time ever (I think), I just crashed out and left my survey early.
 
 It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks.
 
-Anyway, I threw away the survey and waited for my YouTube Premium downloads to finish. Matan Even hosted a debate I wanted to watch.
+Anyway, I threw away the survey and waited for my YouTube Premium downloads to finish. Matan Even hosted a mock debate I wanted to watch.
 
 While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 

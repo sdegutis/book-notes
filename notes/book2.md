@@ -484,9 +484,6 @@ In the flesh our soul has our same gender
 
 
 
-> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just, fuckin', ... But in chess, too, huh? So you're telling me it's official?"
->
-> Ari Matti
 
 
 
@@ -511,10 +508,6 @@ In the flesh our soul has our same gender
 
 
 
-
-> "Do you think a potential solution to feminism is to give them all lobotomies?"
-> 
-> Matan Even to a young woman
 
 
 

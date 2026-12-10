@@ -524,9 +524,7 @@ It seems to me that, if you like any music, it says something about your persona
 
 # Discussing the loneliness epidemic
 
-> "We're a generation of men raised by women. I'm wondering if another woman is really the answer we need."
-> 
-> Tyler Durden, *Fight Club*
+> TODO: find quote
 
 *1/20/2026*
 
@@ -2673,7 +2671,9 @@ Personally I believe in free speech. In another book I published, the newest Doc
 
 *10/18/2026*
 
-> TODO: find quote
+> "We're a generation of men raised by women. I'm wondering if another woman is really the answer we need."
+> 
+> Tyler Durden, *Fight Club*
 
 I have met a surprising number of women who say that Lindsay Clancy is innocent. Many of them give no evidence except that either the husband gives them a bad feeling, or he most likely was abusive towards her, or that in some way was truly the monster.
 

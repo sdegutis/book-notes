@@ -446,9 +446,9 @@ In the flesh our soul has our same gender
 
 
 
-> "How's that working out for you? Being clever."
->
-> Tyler Durden
+> "How's that working out for you, being clever?"
+> 
+> Tyler Durden, *Fight Club*
 
 
 

@@ -3232,15 +3232,9 @@ Some of them told me that my surveys are legitimate performance art. Some told m
 
 ## The principled man
 
-- anti AI
-- first saw him when i was laying down outside
-- he treated me like a normal person
-- we talked about our corporate jobs
-- he said he was anti AI
-- saw him again once before moving
-- saw him again after moving back
-	+ said his boss hasnt fired him
-	+ but told him not to preach anti AI
+While I was doing the homeless experiment, laying down next to my homeless survey, one man came up to me and talked to me like I was a normal human being. He asked me questions about why I was doing the survey, and we talked a bit about our similar careers. I mentioned that my last software client was stolen from me by AI a few years ago. He said he is firmly against AI, but is not forced to use it by his employers.
+
+After I moved out of Chicago, I saw him again, riding his bike. He said his boss still hasn't fired him, but that they told him to no longer preach against AI at work. We agreed it would have been useless anyway, as the people who don't yet agree with him are not likely to change their minds at this point. He said he's looking forward to my book, and I wonder if he'll read this part and recognize that it was him. The one other thing I can remember is that he avoids all social media except reddit. I have a lot of hope for this man.
 
 ## The amateur filmmaker
 
@@ -3262,17 +3256,36 @@ I saw him looking at porn one time under his little tent on his laptop. He was w
 
 I talked to him once, and he brought up God, but had very odd beliefs about God and religion. I found this to be true with nearly every homeless person I met, and nearly every drug addict I met, with some people being both.
 
-## Lucas (car video game generator guy)
 
+## The mindless girl
 
+I first met this young woman years ago on a trip to Chicago. She was homeless and asking for money for sanitary products, and I offered her to come live with me. She declined.
 
-## The wandering homeless girl (Amber)
+The next I saw her was a rainy night while I was living in Chicago. My makeshift roof failed and I was getting rained on, so I stood soaking wet at one in the morning under a construction scaffold, wearing my coat but letting my shoes dry off, waiting for the rain to pass. This same young woman came up to me asking for a dollar for crack.
 
-TODO
+Her eyes were hollow now, she looked completely emaciated, and was missing teeth. I didn't recognize her at first. But shortly after she walked away, it clicked. So I ran after her, crossing the empty street. When I got to her, I asked if such and such was her name, and she began to run away from me. At that moment, a group of young women were passing by, saw her run from me, and began to loudly berate me and tell me to leave her alone, insulting and accusing me, and telling me to go find my shoes.
 
-## Bertha
+I saw her again when I was in Taco Bell. She came up to me and again asked for a dollar. I called her by name and asked if she remembered me. She just repeated her request, eyes as hollow as the sky. I told her I was sorry for failing her years ago, and she just repeated her request robotically. I said something else I don't remember, and it seemed to get through to her, as she didn't repeat her request, but began to tear up, her face turning into a frown as she held back a river of tears somewhere deep within her soul. But she overcame that grace, and returned back to her robotic hollowness, and repeated her request once more before leaving.
 
-TODO
+The few times I saw here again were out in the morning, as she was walking around or laying down. One time I walked by and she was not modest, so I called out to her in a somewhat fatherly way to adjust her clothing, which, to my surprise, she immediately did, but without looking up at anyone.
+
+## The door girl
+
+One homeless woman practically lived in a doorway near where I stood. For my first signs, I used cardboard I found near the trashcan, before I realized Blick sold cheap poster boards. Later I realized she was using these to sit on.
+
+After a few weeks, she told me to find another spot, and I said no, it's a free country. Then she began to pay people to try to scare me off. Once she offered to pay two young black men if they could scare me off, so they told me they were security guards and that I have to leave. It was an obvious lie, and I told them no, and they left saying I wasn't worth their time.
+
+Once, a homeless man came up to me, telling me he's her husband, and tried to persuade me to leave her alone based on sympathy. I told him I can't, and he left. I saw him a few weeks or months later, and he told me she offered to pay him $20 to say that, and apologized, but said $20 is hard to turn down. He said he no longer liked her, and now thinks she's not a good person.
+
+She once angrily asked me why I don't find a new spot, and I said it's because I met many people in this spot that I look forward to talking to. She then declared that it's the college kids I'm after, that I'm trying to get into their heads, and that I'm a pedophile for it. She kept insulting me and telling me to leave. Not knowing what to do, but wanting to be done giving in to bullies, I stood in my same spot, but began to sing Creep by Radiohead to be ironic.
+
+A few days after that, I saw her talking with an aggressive panhandler in a gray hoodie and pointing at me. They were both giving me dirty looks. Another day, I saw that same panhandler talking to one of the sidewalk cleaners that often walks by, who has the same eyes as him, and pointing at me. They were both looking at me and giving me dirty looks as they talked. Both of them had the same eyes as one of the morning workers of Panera.
+
+When I was sleeping on the sidewalk in Chicago, she passed by on several different days, telling me she hopes a car goes over the curb and hits me. She said this each time she saw me, and often said she hopes I die.
+
+At least a couple of the SAIC students told me I should try listening to this homeless woman, that it might help her to have someone to listen to her. I often see them stopping to talk to her for a while, and she's very friendly to them. I've also seen her and the aggressive panhandler mock people out of earshot after they've walked by.
+
+Barnes & Noble opened up, and I haven't seen her since.
 
 ## Dan
 
@@ -3319,6 +3332,10 @@ We then texted for months over the summer about the struggles of being a young m
 One day I texted him while in a bad mood, saying I give up on life. Usually he would encourage me to keep going. This time he just never texted back. That was months ago.
 
 ## The urbex guy
+
+One of the art students talked to me during my surveys many times, fairly early on. He was very soft spoken, difficult to hear much of the time. He had an interest in Dostoevsky, and kept recommending to me a few of his books, namely *Notes from Underground*, and recommended the works of a philosopher whose name I can't remember.
+
+He was also interested in urbex, or the urban exploration of abandoned buildings and areas, and said he's part of the "graf" (graffiti) scene. I asked him if he knows a place to stash my signs between surveys. Later, I saw him during my homeless experiment, and explained that that's why I asked about where to stash my signs. While handing me a beer, he said I could have just told him I was homeless and he would have been cool with it.
 
 ## The hippie
 

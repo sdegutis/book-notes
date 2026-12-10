@@ -3287,14 +3287,6 @@ At least a couple of the SAIC students told me I should try listening to this ho
 
 Barnes & Noble opened up, and I haven't seen her since.
 
-## Dan
-
-TODO
-
-## The Panera girls
-
-TODO
-
 ## The chess player
 
 A homeless man came up to me while I was doing a survey and living in Chicago, and asked if I wanted to play chess. I told him I couldn't now, but later. I didn't know if I'd see him again, but I found it an odd offer.

@@ -2,7 +2,11 @@
 
 *Summer of 2022*
 
-> TODO: find quote
+> "It's a lonely life, isn't it?"
+> 
+> "Sometimes."
+> 
+> *The French Dispatch*
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 

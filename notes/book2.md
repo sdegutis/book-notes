@@ -413,11 +413,22 @@ In the flesh we are male or female
 In the flesh our soul has our same gender 
 
 
+I knew a woman who seemed to think the wisest and most ancient culture on earth was the native Americans. She would always recommend tips and tricks they would supposedly do. The only ones I can remember were utterly retarded. She was an uneducated imbecile.
+
+It seems there are 7 planets besides ours circling out sun. That likes up with the 7 archangels. The ancient pagans gave them names of gods with roles. Mars was the god of war. Michael is the warrior archangel. Gabriel delivers messages which they would have called hermes. Raphael is the archangel of healing, and so on.
+
+I die every day says St Paul. Sleep is like a form of death. Waking up is like a resurrection. Our sins aren't actually paid off by the death of sleep but it can certainly feel like God is no longer angry at us and we have a fresh start. This is not theologically useful, it's even dangerous, except to fight despair.
+
+
+
 
 
 
 
 ## Quotes
+
+
+Monsieur Vincent quote about judges
 
 
 > "The law is not a light for you or any man to see by! The law is not an instrument of any kind! The law is a causeway, upon which, so long as he keep to it, the citizen may walk safely in matters of the conscience!"

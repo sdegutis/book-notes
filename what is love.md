@@ -3181,49 +3181,27 @@ I last saw him just before I moved to Chicago, and didn't see him when I moved b
 
 ## The autistic girl
 
+> "don't put our interaction in your book."
 
-### "Don't include me in your book"
+Sometime in November 2026, I was doing a survey, when a young woman came up, seeming very excited about the survey, and asked if she could ask me questions. She asked me quite a few, and her excitement was charming.
 
-*11/25/2026*
+I asked her quite a few extra questions of my own, but ones geared towards seeing if she was potentially someone I could fall in love with for my book. She kept moving out of the way of pedestrian traffic when there was already plenty of room, which was slightly adorable.
 
-The following texts were sent to me today, regarding a brief interaction I had on Saturday with someone who I had forgotten about.
+I got her number and said we should hang out some time, and we kept talking, for a total of about 45 minutes. She said she goes to a nearby college, that she rejects gender norms, and that she was diagnosed autistic. I don't remember much else we talked about, but I just remembered it seemed like we could be good friends.
 
-### The survey
-
-For context, she was a young autistic woman I met on Saturday. I was doing one of my surveys, and she stopped to talk to me, asking me many questions, seeming fairly excited.
-
-We talked for maybe 45 minutes, and seemed to think a lot alike. So I asked for her number, saying we should talk some more. It was clearly not flirtatious or romantic, to be clear.
-
-But after getting her number, I did bring that up, saying that ultimately I am looking for someone to fall in love with while remaining completely celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
+Eventually I brought up the idea that I'm looking to fall in love with someone, while remaining radically celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
 
 A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and I said I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
 
-She texted back a few times, and each time we talked for a little bit, and then I deleted her number. To be clear, not once was she ever changing her mind. We were simply talking about the nature of socializing itself. Most of the conversations I don't remember at all. I just remember her saying once that she was now uncomfortable with me. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
+She texted back a few times, and each time we talked for a little bit, and then I deleted her number. Most of the conversations I don't remember at all, except that she was surprised I was giving up on trying to make friends, and tried somewhat to convince me not to. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
 
-At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me.
+At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me. It seemed to have the opposite effect.
 
-After the fourth or so time of her texting me, us talking, and me deleting her number, I never heard back.
+A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. A few days later, out of nowhere, she texts me around lunch, demanding that I not include my interactions with her in my book.
 
-The entire thing took place within a few hours.
-
-### The train
-
-A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. That's the last I see or hear of her. Until today.
-
-### The texts
-
-Today, out of nowhere, she texts me around lunch, with the following request:
-
-I already know her reason. I am weird, my texts were weird, and I make her uncomfortable. Ignoring her completely on the train was the wrong call, and likely added to the discomfort I made her feel. If she had just admitted any of that, I would have immediately acquiesced.
-
-But the fact that she came out immediately hostile here, demanding things of me, and treating me like a danger or a villain with ill intent, is so deeply hurtful, so incredibly offensive and unjustified, that this entire story *definitely* belongs in my book.
-
-What's most ironic is that, until she sent these texts, I had literally forgotten entirely about her, and the only part of my book she'd have had was the brief part in the last chapter.
-
-All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
+All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many more I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
 
 Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
-
 
 
 ## The weed guy (Chris)

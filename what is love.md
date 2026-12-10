@@ -3222,7 +3222,13 @@ In my hometown I've met or at least seen most of the homeless people that come t
 
 ## The art students
 
-TODO
+When I first started my social experiments on the corner of State and Randolph, I had no idea there was a residency for SAIC, the School for the Art Institute of Chicago, literally a few feet from me. Needless to say, I met a disproportionate number of art students over the past year.
+
+A few of them never talked to me, never even looked at me. Some of them walked by with their noses in the air, some walked by with their eyes down to the ground. But many of them stopped to do my surveys. Eventually some of them began to give detailed answers on their thoughts, or just have general conversations with me.
+
+I don't remember most of them, or our conversations, though I wrote down their thoughts in previous chapters, when applicable and unique. Some of them hung out with me when I was taking breaks in the alley behind the school. According to the tour guides who often went through there, that alley was called Death Alley because of a theater fire long ago, and some believe it's haunted. Being a Catholic, I don't.
+
+Some of them told me that my surveys are legitimate performance art. Some told me that my survey topics are often discussed in their classes, and that I'm a bit of a celebrity in their school, rather unfortunately. But that was last school year. After the summer experiment of being homeless in Chicago for 99 days, I bet popular opinion of me in that school has probably dropped significantly.
 
 ## The principled man
 
@@ -3238,15 +3244,17 @@ TODO
 
 ## The amateur filmmaker
 
-TODO
+When I was selling Terrible Advice one day, a man came up and asked if I had ever thought about acting. He gave me his number and said he's looking for someone to play a part in a movie he's shooting. I was open to it, as this was shortly after I started my summer experiment.
+
+So I checked out his YouTube channel and found a lot of amateur short film experiments, which I thought were rather interesting. We met up at a coffee shop one morning to discuss the vision he had for the film, and the role he had in mind for me, which was literally just me selling Terrible Advice to the main character. I still said I was open to it, though the movie sounded less interesting than I'd hoped.
+
+Eventually I emailed him and said I don't think I'm the right man for the part, and gave him my reasons why.
 
 ## The two travelers
 
-TODO
+One day, while I was living in Chicago, I saw a couple sitting down, panhandling with an unusual sign. I told them about my book, and asked them a few questions. They said they met in high school (or earlier, I don't remember), and that they had a complicated and sometimes tumultuous relationship. They said that, the very night before, they almost broke up.
 
-- almost breakup?
-- tarp
-- met in high school
+I told them I was homeless and getting rained on sometimes, and they recommended buying a tarp, which is what they used. I offered them one of my poster boards for their sign, which they accepted. I offered to use my thick Sharpie markers, and they said they had markers of their own. I came back later and saw that the girl had drawn a cartoon on it with something witty. I never saw them again.
 
 ## The homeless tent guy
 

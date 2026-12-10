@@ -64,11 +64,11 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-I am nobody of consequence. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for every man, he can take my place with vague familiarity as he navigates this journey.
+Who am I? Besides a Catholic convert, software engineer, and somewhat shy nerd, I'm nobody special, a man of average intelligence and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for every man, he can take my place with vague familiarity as he navigates this journey.
 
-Each chapter was written throughout the past year, and I have left them almost completely as-is. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to paint a clearer picture of this overall story.
+Each chapter was written throughout the past year, and I have left them almost completely as-is at the time of writing them. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to paint a clearer and more authentic picture of this my journey.
 
-The journey begins about a year ago, with the first survey I took notes on.
+It begins about a year ago, with the first survey I took notes on.
 
 # Have you ever been in love?
 
@@ -77,6 +77,10 @@ The journey begins about a year ago, with the first survey I took notes on.
 > "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
 > 	*My Dinner with Andre*
+
+Okay, I lied. Technically, this chapter should have been at the end of the book, given it was the last one I did. But it was also one of the first surveys I ever did, but one that was so early that I hadn't yet begun taking any notes on people's discussions.
+
+## Results
 
 *Answer*		#		%
 Yes			175	85%
@@ -134,7 +138,7 @@ One young woman who put *No* was someone I'd seen a few times with her friend, b
 >
 > *The Princess Bride*
 
-TODO: fill out this section
+TODO: redo this survey and write this section
 
 # Do you deserve love?
 
@@ -3101,7 +3105,7 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 > 
 > *The Princess Bride*
 
-Over the past year, I've met many people, and some of them I've texted with. I've deleted all their numbers.
+Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives are an interesting part of the human experience that feels relevant to this book, and I've learned life lessons just from meeting them.
 
 ## The philosopher girl
 
@@ -3121,39 +3125,47 @@ The same young man who came up and joined our very first discussion about philos
 
 ## The teacher
 
-TODO
+This woman was fairly eccentric, a little younger than me. I first met her when I was selling terrible advice, she walked up to me and some young women as I was giving them terrible advice they paid for and were enjoying. She joined into the conversation very comfortably but somewhat awkwardly.
 
-- eccentric
-- met me while selling bad advice
-- suggested we get coffee
-- both gauging whether the other was homeless
-- asked if i was banned from mall
-- didnt have phone number, only email
-- extremely protestant, has bible with her notes in it
-- i emailed said shes definitely not meant to be with me
+After I was done giving them bad advice, I had a feeling about her that she was odd, but perhaps in a good way. So before she reached the end of the block, I ran after her to ask if she wanted to get coffee and talk for a bit. She was glad to.
 
-## The eccentric girl (Angie)
+As we passed by the mall, she asked if I wanted to go into there and check out this or that place. She seemed fairly spontaneous. I said no, that I just wanted to sit down at a familiar coffee shop, and she asked if I was banned from the mall, which of course I'm not.
 
-TODO
+I asked if she had a place to sleep, and she said yes but with only room for one person. We both seemed to be gauging whether the other was homeless, and both seemed a little suspicious. After I found out she was a Christian, and had fairly normal Protestant views, I felt more comfortable, perhaps excited, and invited her to sit with me at Panera.
 
-- going to college
-- wants to live a quiet farm life
-- smokes weed
-- lived with homeless men in past
-- worked as waitress
-- tried to sell my car to her, no money
-- last he heard she doordashed
+We sat and talked about the Bible and about our views on relationships and our hopes and dreams. It was like a date, but more of a mutual interview. She was doodling in her notebook, or the margins of her Bible, I forget which, as both had doodles in it.
 
-## The meth guy (Brenden)
+I asked for her phone number and she said she doesn't have one, only an email. She said she was a teacher at the local high school, and kept bringing up stories of her students and how she was guiding them to God and witnessing to them.
 
-- kept using word ascend
-- told me a few times to kill myself
-- used the word nigger to gauge what kind of person i am
-- wanted to start a band
-- joined me in chicago when selling snowballs
-- saw evil sophia when talking to him, told her "we don't have to pretend like we know each other"
+After we talked a bit more, I left, and she stuck around to chat with the cashier at Panera about her students. I still couldn't tell whether she was homeless, but that wasn't a big concern of mine, as she seemed sane.
 
-TODO
+I emailed her asking if she had a suggestion for my next survey, and she said I should do one asking people if they have accepted Jesus as their Lord and Savior. I replied that such a survey would not suit my style, nor would it be an effective form of evangelization, but that she's welcome to come hang out with me while I do my next survey. She decided not to go. I emailed her and said I'm confident God does not want us to be together.
+
+## The eccentric girl
+
+I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
+
+The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
+
+We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
+
+I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.
+
+## The meth guy
+
+Another guy I met in my hometown. He was one of the new homeless guys that started coming into the local McDonalds. He was from out of town, and unlike every other homeless person I met there, he was extremely intelligent, keeping up with me at every point.
+
+That caused me to want to be friends with him, except his morals were fairly incompatible with mine. He told me a few times that I should kill myself, or asked why I didn't. He once used the word nigger around me to gauge my response. And he told me I was stupid for believing spirits are real.
+
+He said in the past he did fentanyl and lived, and told me it must be for a reason. I couldn't tell if he was trolling me based on my belief in fate and destiny which I imprudently revealed to him early on.
+
+In his journey to escape his temporary homelessness, which he kept calling "ascending," he said he wanted to join a band. He showed me the kind of music he likes and it was absolutely incompatible with my taste. But he kept insisting I join the band and move with him out of my hometown.
+
+One day, when I was selling Premium Snowballs for $1 each in Chicago, he decided to come with me after I had invited him a few times. He met a few of my friends out there and I vaguely remember he was trolling them.
+
+He went to get on his train to St. Louis, and I accompanied him, but he missed boarding time by a minute or two. Later he told me he just slept outside on the edges of Chicago Loop in alleys, and only for little bits at a time, being relatively cold and concerned for his well being. He said it's much easier to be homeless in the suburbs.
+
+A day or two later, I saw him again in my hometown. He said he was going back to St. Louis again soon, and told me about the girl he lost by his own fault, who he plans to win back over. He left shortly after that, and his phone number stopped working. He told me that everyone gets a second phone to give to people, and suggested I do the same when I was reluctant to give him my number. I've never heard from him since.
 
 ## The blonde guy
 

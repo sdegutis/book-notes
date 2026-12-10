@@ -2,12 +2,6 @@
 
 *Summer of 2022*
 
-> "It's a lonely life, isn't it?"
-> 
-> "Sometimes."
-> 
-> *The French Dispatch*
-
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
 There were so many people relaxing, chatting, reading taking in the scenery. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
@@ -64,8 +58,8 @@ It was the most fun day of my life, and at the same time the most soul crushing 
 
 *12/05/2026*
 
-> "Is this a kissing book?"
->
+> "What is this? Are you trying to trick me? Is this a *kissing book*?"
+> 
 > *The Princess Bride*
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
@@ -528,7 +522,11 @@ It seems to me that, if you like any music, it says something about your persona
 
 # Discussing the loneliness epidemic
 
-> TODO: find quote
+> "It's a lonely life, isn't it?"
+> 
+> "Sometimes."
+> 
+> *The French Dispatch*
 
 *1/20/2026*
 

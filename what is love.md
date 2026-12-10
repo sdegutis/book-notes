@@ -3169,61 +3169,15 @@ A day or two later, I saw him again in my hometown. He said he was going back to
 
 ## The blonde guy
 
-- lived in his car
-- did an interview with him
-- played chess with him
-- he tried to debate religion with old lady
-- has a youtube channel to evangelize
-- at library often, seemed to have ongoing court case
-- told me once to stop eating there and breaking library rules
+Another guy who briefly lived in my town. He was conventionally handsome and charismatic and comfortable talking to anyone. He was coming to the library while I was here working, and went to the same gym I did, just to shower. He told me he was living out of his car.
 
-The notes I took during our interview. I have no idea what half of them mean, as this was half a year ago.
+He kept trying to push his YouTube channel, some typical Protestant evangelization effort, not just onto me but onto every random person he saw at the library. He was very eager to debate religion, and clearly fairly well studied. We talked about several points of Catholicism vs Protestantism, and he was quoting the Bible almost as well as I was. At one point he even tried to sucker an old lady at the library into a religious debate with him, to prove to her that her beliefs were wrong, at which point I intervened to try to convince him how pointless that would be.
 
-Man woman only.
+He seemed to have an emotional instability that is probably why he ended up sleeping in his car. Once when I was eating some chips in the library, he demanded loudly from across the room that I should stop eating and follow the library's rules. When I asked if he was ever in life for my book, he began to tear up and said he's not ready to talk about it. That could well have been him trolling, though, as he seemed generally as intelligent as the meth guy.
 
-Similar interests.
+One day I asked if he was ready to discuss his views on love and life. These are some of his more interesting takes. He believes in abstaining until marriage, though he admits he doesn't follow that strictly. He was okay with taller women. He'd only be with a Christian woman or someone willing to convert. He thinks women are mostly gold diggers. He said, in disagreements, the woman should listen to the man, and also never be leaders or pastors. He believes men are wired to be self sacrificing.
 
-Exceptional.
-Prefer her to advance.
-Taller okay.
-
-Wait til marriage.
-Can't date more than one.
-Because not really waiting.
-
-Personality over looks but looks great.
-Christian or willing to convert. Humility.
-Political? Bonus if same. Wouldn't turn away.
-No if abortion or porn.
-Conservative too high maintenance.
-
-Infidelity.
-Gentle. Kind. Honest. Brave.
-
-If they're soulmates they want all time together.
-
-We have more chance than rich men.
-They're mostly gold diggers.
-
-Disagreements woman should listen.
-Women not leaders.
-Shouldn't be pastors except speak up.
-
-Arbitrate should just be obvious to listeners.
-
-Men have a little of both. Women don't. Genes.
-
-Masculine traits.
-Strength. Leadership. More men martyrs. Wired to be self sacrifice. Bravery. Fortitude.
-
-Feminine traits.
-Nurturing. Softer. More loving. Less blunt more graceful elegant more effective in dynamics.
-
-No real difference in mercy justice.
-Men are more merciful because we can handle it.
-Women are more judgemental and deservedly so.
-Both parents have same but do it differently.
-
+I last saw him just before I moved to Chicago, and didn't see him when I moved back.
 
 ## The autistic girl
 

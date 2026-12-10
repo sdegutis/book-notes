@@ -3263,6 +3263,14 @@ TODO
 - Makes me want to get a job, already put my resume together.
 - Every guy manly, but physical touch from a woman, even on the forehead, melts.
 
+## The homeless witches
+
+TODO
+
+## The art students
+
+TODO
+
 ## The principled man
 
 - anti AI
@@ -3527,7 +3535,24 @@ The next day I was feeling sad that she would be moving soon. So I texted asking
 >
 > Sydney Carton, *A Tale of Two Cities*
 
+
+
+
+
+Mentioned age gaps in relationships, she said "I don't want him knowing more than me."
+
+White Nights, Dostoevsky, young woman wanted to marry man older. Not young and not old.
+
+
+
+
 TODO
+
+- conclusion on each chapter topic
+- overall opinion on relationships
+- the state of the world right now
+
+- transition into my own happiness
 
 - A bit like Dr. Alexandre Manette.
 - Forgot my purpose, wandering.

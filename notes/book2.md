@@ -528,3 +528,16 @@ In the flesh our soul has our same gender
 > "Kindly leave me my dignity."
 >
 > *The French Dispatch*
+
+
+
+
+
+
+> "Well generally speaking, men and women are looking for different things in their partners. Women typically find a man more attractive the more socially and financially established he is along with having leadership shills and life experience. Men value youth, fertility, and femininity. Men typically start to hit their stride in life by early to mid 30’s based on the factors mentioned above and women are their most youthful feminine and fertile in their early to mid 20’s. So all that being said I think your situation is ideal if you’re looking for something long term."
+>
+> \[deleted] on reddit
+
+
+
+

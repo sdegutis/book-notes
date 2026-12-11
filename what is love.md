@@ -2023,6 +2023,8 @@ I told her that the Judith music video was directed by the guy who directed Figh
 
 I forgot to ask what song she was listening to. I've rarely met anyone who's heard of A Perfect Circle. I hope to see her again.
 
+In retrospect, I should have used *I Thought About Death, About Time*, by Benjamin Gustafsson.
+
 ### Conversations
 
 I didn't really ask anyone "why?" if they put either 🙂 or 😍, only if they put other answers.
@@ -3385,6 +3387,16 @@ I also wasn't sure what my intentions were at the time. I still thought she was 
 We texted a lot and scheduled several times to hang out, but each time they fell through, always on her end.
 
 I sent her the same crashout text I sent the other woman, and I never heard back from her again after that.
+
+## The movie girl
+
+On the day the Odyssey came out, I was living in Chicago, and didn't have anyone to go with me. But I was in a very extroverted mood, so I made a little sign saying I have two tickets and no one to go with me, offering for someone to join me. This was about 30 minutes before it was about to start.
+
+This young woman came up to me, I forgot her name by now. She was on the phone, and said, "wait, are you serious?" "Sure," I said. She ended the call and said "let's do this!" We talked for a bit, she said she just moved here for college. She wanted someone to take our photo with the sign so I asked a passerby to do it, and she texted the photo to her friend.
+
+I threw my sign away and we went into the AMC and went up the escalators to see the movie, while she told me she was really into ancient mythology, and told me things about these characters I didn't know. We got some snacks (she said she was allergic to popcorn so she got something else) and I paid for all of it with my Terrible Advice money.
+
+When we got into the theater I could barely make out what she was saying. The movie started, and I wasn't sure whether she was the kind of person who wanted to talk about the movie during the movie or not. So I just sat there awkwardly looking at the movie, and didn't glance her way once throughout the whole thing. It was painfully awkward. At the end, we just shook hands and parted ways. The movie kinda sucked, too.
 
 ## The bridge guy
 

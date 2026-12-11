@@ -4,6 +4,6 @@
   - [ ] TODO, FIXME
   - [ ] comments
   - [ ] gospel by gen z
+- [ ] Check end of chapters for blog-style paragraphs
 - [ ] Make sure dates are under titles
 - [ ] Make sure all quotes have italic attribution
-- [ ] 

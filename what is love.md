@@ -229,7 +229,7 @@ It's hard to find a single quote that epitomizes this theme, but it's thoroughly
 
 At every turn, Adam expresses his thoughts in the native language of his heart, which happens to be soaked in symbolism and imagery, in philosophical poetry. This fact itself does not pose any difficulty for the like-minded individuals he has surrounded himself with, who speak similarly.
 
-But the moment he tries to explain his internal conflict, or even the fact that he has one, *everyone* gets confused. Not a single soul in the movie understands him when he poses the questions that are internally posed to him, or when he even hints at who is posing them to him. To them, it's as if he's had a stroke and is suddenly suffering aphasia. Or rather, it's as if he has suddenly revealed to them a terrifying side of his identity, one which puts their own identity in danger, so that they must end the conversation and flee to psychological safety.
+But the moment he tries to explain his internal conflict, or even the fact that he has one, *everyone* gets confused. Not a single soul in the movie understands him when he poses the questions that are internally posed to him, or when he even hints at who is posing them to him. To them, it's as if he's had a stroke and is suddenly suffering aphasia. Or rather, it's as if he has suddenly revealed to them a terrifying side of his identity, one which puts their own identity in danger, so that they must end the conversation and flee to emotional safety.
 
 ### Internal conflict
 

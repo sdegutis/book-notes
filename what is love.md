@@ -1353,13 +1353,13 @@ Another thing that happens in my head is that I compare myself to others. I tell
 
 Relating both to friendship and romance, *objective* value is secondary to *subjective* value. Certain qualities draw you to a person, but it's *the person* that makes you stay, not any individual quantifiable thing *about* that person.
 
-In other words, *I* may think I'm boring, but *someone else* might think I'm very interesting. And it's *that* person's opinion that matters when it comes to *their* decision of whether to spend time with you.
+In other words, *I* may think I'm boring, but *someone else* might think I'm very interesting. And it's *that* person's opinion that matters, when it comes to *their* decision of whether to spend time with me.
 
 This implies some pretty good news: more people probably want to spend time with you than you realize! You just have to give them the chance and not shut them down preemptively. They may be *open* to the idea of having you as a friend or romantic partner, which right there shows that *they* think you might be worthy! Why prove them wrong?
 
 Moral faults may be the answer to that last question. Whenever I'm being an asshole, I feel less deserving of love, but more needing of it. Sometimes that feeling lingers even after I've rectified my moral failures, sometimes for years.
 
-It doesn't help that bad people tend to encourage such toxic thoughts. But knowing that God forgives me in Confession, and that I've healed of those faults, gives me confidence to ignore the haters, keep doing good, and open myself up to friendship and love from others.
+It doesn't help that bad people tend to encourage such toxic thoughts. But knowing that God forgives me in Confession, and that I've been healed of those faults, gives me confidence to ignore the haters, keep doing good, and open myself up to friendship and love from others.
 
 ## Do you like my surveys?
 
@@ -1370,8 +1370,6 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 > *Rick and Morty*
 
 ### Prologue
-
-I used my same sign from yesterday, but the back of it, because I don't like shopping on Sundays, and because it helps cut costs.
 
 As I was making the sign, someone asked what the survey was going to be and I said I was open to ideas. A guy probably high on weed came up and joined our conversation and suggested it should be whether WW3 is about to start. I don't think politics are interesting so I didn't choose that. After he left, the first guy suggested something about aliens. That's definitely worth considering, but I wasn't feeling it today.
 
@@ -1391,11 +1389,11 @@ Huh?		   18	11%
 
 If we add the first two, it's about a three fourths approval rating! Not bad!
 
-One young woman I've talked to many times assumed the Please Stop was a joke and that people would only put it for the bit. It turned out she was right but I put it being serious. It didn't occur to me that literally none of the people who want me to stop would feel like taking the survey at all. Sometimes I'm just kinda dumb.
+One young woman I've talked to many times assumed the Please Stop was a joke and that people would only put it for the bit. It turned out she was right, but I put it being serious. It didn't occur to me that literally none of the people who want me to stop would feel like taking the survey at all. Sometimes I'm just kinda dumb.
 
 About a third of the Yes votes came from art school students. Another third came from people who I've seen before taking my surveys. The final third were random people who didn't know what my surveys were for, sometimes asking me to explain it.
 
-A disproportionate number of the Yes votes were women. Like 85% probably. It seems to be a naturally feminine quality to give and seek approval. To me it seems that men live by results and women live by compliments.
+A disproportionate number of the Yes votes were women. Like 85% probably. It seems to be a naturally feminine quality to give and seek approval. To me it seems that men live by results and women live by praise.
 
 A few people laughed thinking it was a meta joke, taking a survey about whether you like the survey. It's not, but I actually did want to do that at one point, and I think I wrote it down in my ideas notes, but it didn't even occur to me how similar this one was to that one until I'm writing this on the train.
 
@@ -1403,7 +1401,7 @@ Someone said it's like a nice little Easter egg when they go do stuff on Sundays
 
 Yes \#9 gave me the sticker that I put near the top.
 
-One young man said it's like a side quest. He's the same young man who said people love the idea of him last week. He told me he was recovering from fun last night, and always in recovery. When I said I remember those days, he lamented that he would eventually become like me. I hinted that I have the most interesting life of anyone I've ever met, and almost told him he doesn't know the half of it. Truth is, he doesn't know even 10% of it, none of you do. But I am selective about who I invite into it.
+One effeminate young man said it's like a side quest. He's the same young man who said people love the idea of him last week. He told me he was recovering from fun last night, and always in recovery. When I said I remember those days, he lamented that he would eventually become like me. I hinted that I have the most interesting life of anyone I've ever met, and almost told him he doesn't know the half of it.
 
 One young man put Please Stop because he misread it and then changed his answer right away to Yes. It was the first Please Stop, which I liked because I felt like it would make people more confident to put that.
 
@@ -1413,13 +1411,13 @@ One fun young couple came up and asked me to explain it, and the young woman ask
 
 One young woman jokingly almost put Please Stop but put yes. Her friend said "I encourage young talent." I guess I'm young now?
 
-A policeman tallied yes, and that I got some good surveys. That was unexpected!
+A policeman tallied yes, and told me that I "got some good surveys." That was unexpected!
 
 A good five or ten people who have done my surveys before explicitly said while tallying yes that they love my surveys. That made me really happy.
 
 I think it was one of them who said, "please don't quit the surveys, they're enjoyable." That also made me very happy.
 
-Someone, perhaps the same person who said that last thing, asked if I'm going to keep doing them in the coming months, and was happy when I said yes!
+Someone asked if I'm going to keep doing them in the coming months, and was happy when I said yes!
 
 Several times, people walked by who did a double take and a visible look like "huh?" I didn't add them though.
 
@@ -1427,9 +1425,7 @@ Many times, there were people who work or live locally who I've seen many times 
 
 The one and only time I asked someone "what topics" when they put Some Topics, they quickly said something that I didn't quite catch as they were walking away, as if they didn't really feel comfortable having a conversation, and that's exactly why I haven't been asking anyone follow-up questions. It's hard for me to feel out the vibe of when someone wants to stay and chat, and when they don't. I'll have to practice more. Speedrunning my character arc is fun but hard.
 
-One young woman who did the survey passed me again later and saw the Please Stops and as she walked passed shared her sympathy with me over it. That was so sweet!
-
-Near the end, I gave some art students my business card, telling them I tried my hand at graphic design, and they gave it the art student verbal stamp of approval, saying I should go to art school! I wonder what they'd think of my first book, and all the design decisions I made throughout it. I paid attention to every single ounce of detail possible when making that book in Adobe InDesign. (I don't even own a single copy of my book anymore lol, can you believe it?)
+One young woman who did the survey passed me again later and saw the Please Stops, and as she walked passed, shared her sympathy with me over it. That was so sweet!
 
 ### Politics???
 

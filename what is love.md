@@ -1433,21 +1433,21 @@ Three young men came up and asked what I thought of Palestine, and I said I'm ap
 
 He was about to use his own pen, but I wasn't sure what he was going to try to write. So I said he has to use my marker, and when he asked why, I said it's just part of the rules. I wanted to say, "sorry, I don't make the rules," which is funny because I do, in fact, make the rules lol. But I forgot.
 
-Another guy in their group asked if he could write his own category and I said no. I brought up random subjects, such as complimenting their beards, and soon afterwards, they left all friendly, but called out some mantra about Palestine or something as they walked away. I didn't hear it.
+Another guy in their group asked if he could write his own category and I said no. We talked for a bit, I complimented their beards, and soon afterwards, they left all friendly-like, but called out some mantra about Palestine or something as they walked away. I didn't hear it.
 
 A young black man came up fairly aggressively and asked if I supported black reparations and I said I was apolitical. He still aggressively said don't worry I ain't gonna smack you just be honest, and I said I already was.
 
 I genuinely wasn't afraid of him because I believe in divine plot armor. If we try to fulfill our baptismal mission, then God will protect us from everything that's not in it. Job was protected from death by God. There were several times people tried to kill Jesus but it wasn't his time so they just simply couldn't for one reason or another. So I wasn't afraid of him, I only saw him as another person who I was to love. I have more to do before God will let me die.
 
-Later he came back and asked what I thought about gaza and I said I didn't know anything about it and that I don't watch the news. He asked if I never see it on Facebook or TikTok and I said I don't have those. As he was leaving I gave him my business card. Maybe he's reading this.
+Later he came back and asked what I thought about Gaza, clearly trying to trap me in a lie. I told him the truth, that I didn't know anything about it and that I don't watch the news. He asked if I never see it on Facebook or TikTok and I said I don't have those. As he was leaving I gave him my business card. I could tell he wanted a fight, and it was funny to me that he didn't get one.
 
 ### Epilogue
 
-Overall I think this survey was kind of a success. Because men go by results and women by praise, I felt in retrospect that it was too feminine. I already know that people love my signs because I get hundreds of votes every day just by standing still and silently holding a sign and a marker. The proof is in the eating of the pudding as they say.
+Overall I think this survey was kind of a success. But because men go by results and women by praise, I felt in retrospect that it was too feminine. I already know that people love my signs because I get hundreds of votes every day just by standing still and silently holding a sign and a marker. The proof is in the eating of the pudding, as they say.
 
 That said, it was a bit of a confidence boost. It made me feel appreciated, which is a nice feeling. Incidentally, I talked to a priest earlier today in Confession, who told me that I need to love myself more, and stop beating myself up so much in my head, and trust that God loves me and wants me to be happy, or something to that effect. And several priests have told me this over the past few months. But today this priest said it so much better, and very effectively. So I am beginning to believe in God's love and plan for me. And seeing so much love and support from people who appreciate my surveys really helps me a ton.
 
-This survey also had the effect of introducing many people to my signs and the idea of them, letting them know I have a website for them and the kind of topics I do. It sort of worked out as a form of advertising. Not that I should be working on Sunday, and I definitely wasn't trying to use it as a form of advertising, but it was nice to spend my restful Sunday smoking a cigar, and also feel appreciated by a little community that we accidentally built together I guess.
+This survey also had the effect of introducing many people to my signs and the idea of them and the kind of topics I do. It sort of worked out as a form of advertising. Not that I should be working on Sunday, and I definitely wasn't trying to use it as a form of advertising, but it was nice to spend my restful Sunday smoking a cigar, and also feel appreciated.
 
 ## My favorite film
 
@@ -1457,25 +1457,25 @@ This survey also had the effect of introducing many people to my signs and the i
 > 
 > Adam Chmielowski
 
-This movie is why I started smoking cigars, about 5 or 6 years ago. It's the only vice that will have to be pried from my cold dead hands. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
+This movie, Our God's Brother (1997), is why I started smoking cigars, about 5 or 6 years ago. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
 
 ### Prelude
 
-Blick was closed, so I almost didn't do a survey today. But I found one of my old surveys, by the cardboards! It was the "do you *feel* loved?" survey, so I took it to St. Peter's and got a few answers there. Someone coming out of Mass recognized me from my State St surveys! That was cool.
+Blick was closed, so I almost didn't do a survey today. But I found one of my old surveys, by the cardboards! It was the "do you *feel* loved?" survey, so I took it to St. Peter's and got a few answers there. Someone coming out of Mass recognized me from my State Street surveys! That was cool.
 
-In general, Catholics coming out of Mass don't seem to look up at my surveys. They just tend to walk past and keep looking forward, disproportionately more than random strangers on State St. My theory is that Catholics are generally a cowardly breed, terrified that a dragon lurks around every corner, waiting to steal your phone and wallet, scam you out of your bank account details, or call you evil for being pro-life. And I say this as a fellow Catholic, as constructive criticism, a sort of tough love I suppose. If God is on your side, shouldn't you have at least a *little* courage?
+In general, Catholics coming out of Mass don't seem to look up at my surveys. They just tend to walk past and keep looking forward, disproportionately more than random strangers on State Street. My theory is that Catholics are generally a cowardly breed, terrified that a dragon lurks around every corner, waiting to steal your phone and wallet, scam you out of your bank account details, or call you evil for being pro-life. And I say this as a fellow Catholic, as constructive criticism, a sort of tough love I suppose. If God is truly on your side, shouldn't you have at least a *little* courage when going out into the world, as the priest instructs us to at the closing of Mass?
 
-Then I came over to the State St. spot, put posterboard down blank side up, and began thinking. But before long, a young man I know came over, and we talked about all sorts of things, including a few Catholic saints who have lived very unusual lives. One of them was Adam Chmielowski, the subject of my favorite movie for the last few years.
+Then I came over to the State Street spot, put poster board down blank side up, and began thinking. But before long, a young man I know came over, and we talked about all sorts of things, including a few Catholic saints who have lived very unusual lives. One of them was Adam Chmielowski, the subject of my favorite movie for the last few years.
 
 ### Prologue
 
-After he left, I stared at my poster for a while, imagining ideas. I wasn't in the mood to do any religious topics, even though it was easter. And the movie Our God's Brother (1997) had just been on my mind. So I had the idea to "advertise" it to people I've met out there. It seems like a providential coincidence that there happened to be an art school nearby, and my favorite movie for the past 5 or 6 years has been hugely about the nature and purpose of art.
+After he left, I stared at my poster for a while, imagining ideas. I wasn't in the mood to do any religious topics, even though it was Easter. And the movie Our God's Brother (1997) had just been on my mind. So I had the idea to "advertise" it to people I've met out there. It seems like a providential coincidence that there happened to be an art school nearby, and my favorite movie for the past 5 or 6 years has been hugely about the nature and purpose of art.
 
-The only problem was I didn't want the title to scare people off like it did with me, thinking it was a boring religious movie. First of all, it's far from boring if you're even slightly similar to me. And despite it having a vaguely religious subplot, the movie is actually just the philosophical ruminatings about art, destiny, purpose, life, love, and everything in between, by the Polish philosopher Karol Wojtyła, who later became Pope John Paul II. I will die on the hill that this is truly a movie about art, beauty, purpose, and communication as I explained in that chapter.
+The only problem was I didn't want the title to scare people off, thinking it was a boring religious movie. First of all, it's far from boring if you're even slightly similar to me. And despite it having a religious name and overtone, the movie is largely the deeply human ruminatings about art, destiny, purpose, life, love, and everything in between, written by the Polish philosopher Karol Wojtyła, who later became Pope John Paul II. Naturally, him being a Catholic priest at the time, the movie is Catholic and ultimately about how to serve God. But it's so much deeper and better than the typical garbage Protestant films out there.
 
 I went through like 5 different iterations in my head, trying to get as much information as I can on the sign, with a few words as possible.
 
-Eventually I chose the Polish name for my survey, but I think that *may* have been a mistake, because it will probably make it *much* harder for people to find than needed. But I still think it was not a mistake, because putting Our God's Brother would have *definitely* made every single eye roll, and nobody consider watching it.
+Eventually I chose the Polish name for my survey, but I think that *may* have been a mistake, because it will probably make it *much* harder for people to find than needed. But I still think it was not a mistake, because putting Our God's Brother would have *definitely* made every single eye roll, and nobody would have considered watching it.
 
 ### Results
 
@@ -1489,9 +1489,9 @@ Cat Drawing	2	3%
 
 It was fairly close, with 54% no and 41% no, with a few outliers for No and Cat Drawing.
 
-Early on, two young guys wanted to a do a selfie with me, and I instinctively mogged for the first time, which gave me the idea to randomly mog and looksmaxx throughout the day just for fun, which of course I did.
+Early on, two young guys wanted to a do a selfie with me, and I instinctively mogged for the first time, which gave me the idea to randomly mog and looksmax, which I did throughout the day just for fun.
 
-Overall, no, people have not seen my favorite movie, which was expected. This is a good thing, though! It means I get to be the one who first introduces them to this movie!
+Overall, the answer is no, people have not seen my favorite movie, which was the expected result. This is a good thing, though! It means I get to be the one who first introduces them to this movie!
 
 ### Events
 
@@ -1503,9 +1503,9 @@ Someone knew Polish and understood the sign! Then he said something back to me i
 
 ### Epilogue
 
-On the train, I looked it as "Our God's Brother full version" and found it right away. Then I looked it up as "Brat Naszego Boga full versio" and found a Polish dub. Hopefully people figure it out.
+On the train, I looked it up as "Our God's Brother full version" and found it right away. Then I looked it up as "Brat Naszego Boga full version" and found a Polish dub. Hopefully people figure it out.
 
-Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, since I last watched it. The dialogue is so dense, yet so comprehensive and full of philosophical imagery. I forgot just how very much of it is related directly to art, at least the first two acts must be.
+Rewatching it was enthralling to me. It's been a few months, maybe five or so, since I last watched it. The dialogue is so dense, yet so comprehensive and full of philosophical imagery. I forgot just how very much of it is related directly to art; at least the first two acts must be.
 
 ## Is romance dead?
 

@@ -506,9 +506,9 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 *February 9, 2026*
 
-> "Hell's waking up every day and not even knowing why you're here."
+> "All your other friends couldn't come, either, because you don't have any other friends, because of how unlikable you are. It says so right here in your personnel file: 'Unlikable, liked by no one. A bitter, unlikable loner, whose passing shall not be mourned.' Shall. Not. Be. Mourned. That's exactly what it says. Very formal, very official. It also says you were adopted, so that's funny too."
 > 
-> Marv, *Sin City*
+> GLaDOS, *Portal*
 
 Surveys are back! The weather is finally permitting again! This week's question was about whether we are needed.
 
@@ -1668,7 +1668,7 @@ Or maybe not, I don't know. I'm just guessing.
 > 
 > Marla Singer, *Fight Club*
 
-Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did 11 years ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
+Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did a decade ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
 
 ### Prologue
 

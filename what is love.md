@@ -87,7 +87,7 @@ I didn't take notes on any of these surveys, but I include the photos here becau
 
 > "He punched a hole in the moon for me."
 > 
-> 	*Scott Pilgrim vs. the World*
+> *Scott Pilgrim vs. the World*
 
 The results are in from last Sunday's survey! The verdict, most people believe they do deserve love, a few don't, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought "no" but didn't want to participate for whatever reason.
 
@@ -171,7 +171,7 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 > "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
-> 	Butters, *South Park*
+> Butters, *South Park*
 
 This is an earlier sign I did, about mid November, which is why it's such thin marker and hard to read. Because of that, I don't remember many of the specific answers.
 
@@ -303,7 +303,7 @@ Some people said you have to grow with each other and work towards becoming soul
 
 > "It's gonna be okay! Or it's not, I don't know."
 > 
-> 	*Good Luck, Have Fun, Don't Die*
+> *Good Luck, Have Fun, Don't Die*
 
 ### The results
 
@@ -495,7 +495,7 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 > "Hell's waking up every day and not even knowing why you're here."
 > 
-> 	Marv, *Sin City*
+> Marv, *Sin City*
 
 Surveys are back! The weather is finally permitting again! This week's question was about whether we are needed.
 
@@ -553,7 +553,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 > "Well done. Here come the test results. You are a horrible person. That's what it says, 'a horrible person.' We weren't even testing for that."
 > 
-> 	GLaDOS, *Portal*
+> GLaDOS, *Portal*
 
 ### The results
 
@@ -611,7 +611,7 @@ Another thing I noticed is that who I surround myself with does affect how worth
 
 > "I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things."
 > 
-> 	Donnie Darko
+> Donnie Darko
 
 I started sketching a few weeks ago. I was bored and browsing reddit and came across the "reddit gets drawn badly" sub. So I took a shot at it while at McDonald's using an index card and pencil I had with me. After about two weeks, I had done about 33 or so sketches of people on reddit asking to be drawn.
 
@@ -724,7 +724,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 
 > "What the hell is wrong with your face?"
 > 
-> 	Matan Even interviewing Steiny (Leonardo DiCaprio's doppelganger)
+> Matan Even interviewing Steiny (Leonardo DiCaprio's doppelganger)
 
 ### The question
 
@@ -937,7 +937,7 @@ Next week, I want to do another survey, but I am very concerned that the one sec
 
 > "It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business."
 > 
-> 	David Bowie
+> David Bowie
 
 In early January, I came across a subreddit where people ask you to draw them. I was so bored, so I took out one of my index cards and my pencil, and sketched someone. It was really fun, so I continued this for the next two weeks. Over the next two months, I sketched randomly, adding up to another week.
 
@@ -983,7 +983,7 @@ What do you think? What gives art its value? How do you know how to price your a
 
 > "This might sound crazy, but *AHHHHHHH!!!!!!*"
 > 
-> 	Norm MacDonald
+> Norm MacDonald
 
 These are some ideas I wrote down late last year.
 
@@ -1249,7 +1249,7 @@ My tentative plan next week is to do "Do you feel worthy of love?" I wonder what
 
 > "Life *is* pain, Highness. Anyone who says differently is selling something."
 > 
-> 	Dread Pirate Roberts, *The Princess Bride*
+> Dread Pirate Roberts, *The Princess Bride*
 
 I am not happy, generally. I am often distracted or thoughtless, and sometimes giddy or excited, and sometimes content or peaceful, or sometimes nostalgic or poignant. But never happy.
 
@@ -1299,7 +1299,7 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 
 > "I guess some people are just born with tragedy in their blood."
 > 
-> 	*Donnie Darko*
+> *Donnie Darko*
 
 ### Saturday
 
@@ -1367,7 +1367,7 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 
 > "Your boo's mean nothing, I've seen what makes you cheer."
 > 
-> 	*Rick and Morty*
+> *Rick and Morty*
 
 ### Prologue
 
@@ -1459,7 +1459,7 @@ This survey also had the effect of introducing many people to my signs and the i
 
 > "Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter."
 > 
-> 	Adam Chmielowski
+> Adam Chmielowski
 
 This movie is why I started smoking cigars, about 5 or 6 years ago. It's the only vice that will have to be pried from my cold dead hands. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
 
@@ -1517,7 +1517,7 @@ Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, sinc
 
 > "When you grow up, your heart dies."
 > 
-> 	Allison Reynolds, *The Breakfast Club*
+> Allison Reynolds, *The Breakfast Club*
 
 Surveys are back, and so am I! Did you miss me?
 
@@ -1582,7 +1582,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 
 > "But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something."
 > 
-> 	Andre, *My Dinner with Andre*
+> Andre, *My Dinner with Andre*
 
 ### Results
 
@@ -1840,7 +1840,7 @@ Anyway I'm writing this almost two months later, so that's all I can remember.
 
 > "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
 > 
-> 	Jacob Collier
+> Jacob Collier
 
 This summer, I spent 99 days sleeping on the sidewalks of downtown Chicago.
 
@@ -1922,7 +1922,7 @@ I'm still recovering from the trauma of being bullied and threatened, and losing
 
 > "He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious…"
 > 
-> 	@SailaUnderscore
+> @SailaUnderscore
 
 ### Results
 
@@ -2228,7 +2228,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 > "Do you think feminism will end when women realize how retarded they are?"
 > 
-> 	Matan Even interviewing Harland Williams
+> Matan Even interviewing Harland Williams
 
 ### Results
 
@@ -2380,7 +2380,7 @@ Now that I think about it, I should have picked that one.
 
 > "The inner machinations of my mind are an enigma."
 > 
-> 	Patrick Star, *Spongebob Squarepants*
+> Patrick Star, *Spongebob Squarepants*
 
 ### Results
 
@@ -2532,7 +2532,7 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 
 > "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
 > 
-> 	Matan Even interviewing a female comedian
+> Matan Even interviewing a female comedian
 
 This is the first survey I did today, for a few hours before the other one.
 
@@ -2704,7 +2704,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 > "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down! *With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
 > 
-> 	Cave Johnson, *Portal 2*
+> Cave Johnson, *Portal 2*
 
 Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, threw it away, and left early.
 
@@ -2770,7 +2770,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 > "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
 > 
-> 	Donnie Darko, *Donnie Darko*
+> Donnie Darko, *Donnie Darko*
 
 ### Results
 
@@ -3044,7 +3044,7 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 
 > "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
-> 	*My Dinner with Andre*
+> *My Dinner with Andre*
 
 ### Results
 

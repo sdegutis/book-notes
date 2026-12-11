@@ -685,7 +685,7 @@ I think all old people only put ideal or fine. I don't think any old people put 
 
 Fine/ideal were fairly mixed in age, ethnicity, culture. No/unideal were fairly mixed in ethnicity, culture, and gender.
 
-I took this note after the survey but don't remember what it means: "More men than women seemed to put ideal/preferred."
+I took this note after the survey but don't remember what it means: "More men than women seemed to put ideal/preferred." (*Addendum:* How was this confusing to me at the time? Seems pretty straightforward. Maybe I was having another off day.)
 
 It seems that older people are generally more liberal, and younger people are generally more progressive!
 
@@ -697,7 +697,7 @@ For the people who put "no" I said "more old fashioned, eh?" But most didn't ans
 
 A young woman who identifies as a "guy," yet seems very traditionally feminine, wrote "well frick, someone's got to" on the second survey. Interesting that she implied that men aren't asking women out.
 
-Related to that, one confident young man who seems like a gym bro, said that it's dangerous for men to ask women out, because if they read the situation wrong, all it takes is one accusation of harassment, and he gets MeToo'd and his life is ruined.
+Related to that, one confident young man who seems like a gym bro, said that it's dangerous for men to ask women out, because if they read the situation wrong, all it takes is one accusation of harassment, and he gets #MeToo'd and his life is ruined.
 
 One young man who I think identifies as gay and is usually dressed very effeminately said that he believes men should be traditional in the beginning, by asking her out, and paying for dates, because he's basically a dog on a leash, and needs to be led by her in this and similar such ways.
 
@@ -713,7 +713,7 @@ During that time, I ran into a young man I met and talked to a few times, and we
 
 But besides that, it was such a boring day, and I have no one in my life to talk to, so I made another ad hoc cardboard sign that said "what is masculinity?" and affixed it to the light post with a stick. I almost think resourcefulness is a masculine trait.
 
-I got only two answers from people who I've talked to before. The first was that its entirely a social construct, and that it's pushed on boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are.
+I got only two answers, both from liberal art students I've talked to before. The first was that its entirely a social construct, and that it's pushed on boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are.
 
 ### Future surveys?
 
@@ -723,13 +723,9 @@ First, I feel so very guilty when I don't recognize someone's face. There are ma
 
 Second, sometimes employees at local businesses take my survey, and then avoid me or even making eye contact with me. It seems it's likely because they regret taking it, sharing a personal thought through a vote with a stranger, who then sometimes goes into their place of business. I regret causing people anxiety like this so unnecessarily and I regret creating and sustaining this scenario.
 
-Third, there is an unfortunate bias to my surveys. When I picked the spot to do them in, I had no idea there was an art school residence nearby. Because of that, a not-insigificant number of votes and discussion answers come from some of them. This perhaps tips the scales too much in one direction.
+Third, there is an unfortunate bias to my surveys. When I picked the spot to do them in, I had no idea there was an art school residence nearby. Because of that, a not-insignificant number of votes and discussion answers come from some of them. This perhaps tips the scales too much in one direction.
 
 Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. Overall, my life has been a net negative. I've not been a good person for most of my life, if ever. My surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified a little is that people have told me they appreciate them.
-
-### Bonus content
-
-There is a piano piece I have loved for ten years now, so two years ago I bought a piano and learned it. I recently recorded me playing it, and put it on my YouTube channel.
 
 ## Rate yourself
 
@@ -737,7 +733,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 
 > "What the hell is wrong with your face?"
 > 
-> Matan Even interviewing Steiny (Leonardo DiCaprio's doppelganger)
+> Matan Even interviewing a Leonardo DiCaprio lookalike
 
 ### The question
 

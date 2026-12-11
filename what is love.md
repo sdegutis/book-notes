@@ -181,6 +181,8 @@ For most of the people who put 100%, I would say something along the lines of, "
 
 I think a few of those who said they were at 100% had heart aches from heart breaks, and admitted that they knew they were going to get better.
 
+*Addendum:* It was around this time that I was smoking a cigar, leaning against an abandoned storefront, feeling very film noir, when a young man began to photograph me. I waved him over and asked if he was a photography student. He asked why I was standing there in the cold, and I said I was in despair. We talked for a while, and many times since then. It was also the time I think I first met a young woman, who later drew a doodle of me with my signs and gave it to me. She no longer talks to me when she passes by.
+
 ## Art, beauty, purpose, communication
 
 *December 19, 2025*

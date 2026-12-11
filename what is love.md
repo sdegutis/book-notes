@@ -2091,7 +2091,7 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 *September 27, 2026*
 
-> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just... But in chess, too, huh? So you're telling me, it's official?"
+> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just... But in chess, too, huh? So you're telling me it's *official?*"
 > 
 > Ari Matti
 
@@ -2226,9 +2226,9 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *October 2, 2026*
 
-> "Do you think a potential solution to feminism is to give them all lobotomies?"
+> "Do you think feminism will end when women realize how retarded they are?"
 > 
-> Matan Even interviewing a young woman
+> 	Matan Even interviewing Harland Williams
 
 ### Results
 
@@ -2416,9 +2416,9 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 
 *October 11, 2026*
 
-> "Do you think feminism will end when women realize how retarded they are?"
+> "All shall love me and despair!"
 > 
-> 	Matan Even interviewing Harland Williams
+> Galadriel, *Lord of the Rings*
 
 ### Results
 

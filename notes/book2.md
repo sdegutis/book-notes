@@ -545,3 +545,12 @@ Monsieur Vincent quote about judges
 
 
 
+
+
+> "Do you think a potential solution to feminism is to give them all lobotomies?"
+> 
+> Matan Even interviewing a young woman
+
+
+
+

@@ -2023,7 +2023,7 @@ I told her that the Judith music video was directed by the guy who directed Figh
 
 I forgot to ask what song she was listening to. I've rarely met anyone who's heard of A Perfect Circle. I hope to see her again.
 
-In retrospect, I should have used *I Thought About Death, About Time*, by Benjamin Gustafsson.
+*Addendum:* In retrospect, I should have used *I Thought About Death, About Time*, by Benjamin Gustafsson. Also, I've never seen her again.
 
 ### Conversations
 

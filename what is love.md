@@ -751,9 +751,9 @@ I tried to give red to people who seemed like biological women and blue to biolo
 
 Early on I tried to explain to put a little dot. They were dots until a lady put a circle. Then some people put hearts or smiley faces. Then people started signing their names.
 
-Many confident people put 10/10. Some put 11/10. One effeminate young man who put 11/10 for both, came back later and saw that someone outdid him, so he marked the top right most corner.
+Many confident people put 10/10. Some put 11/10. One effeminate young man who put 11/10 for both, came back later and saw that someone outdid him, so he marked the top-right-most corner.
 
-One man dressed like a lawyer who didn't participate in it, came up to me and said this should be called find the narcissists, or something to that effect, and then left.
+One man dressed like a lawyer, who didn't participate, came up to me and said this should be called find the narcissists, or something to that effect, and then left.
 
 One person said there's a fine line between confidence and arrogance. I fully agree, it's a hard line to find.
 
@@ -761,7 +761,7 @@ One man asked if I was trying to find a correlation between people's perception 
 
 Someone pointed at my black dot without knowing it was me and said I feel bad for whoever put that.
 
-One young woman with her friends said she has a bad personality because she did something petty to spite someone else she knows.
+One young woman with her friends said she has a bad personality because she did something petty to spite someone she knows.
 
 Two older women put extremely high scores and when I said I loved the confidence, one said honey I didn't get this far in life for nothing, or something like that.
 
@@ -771,7 +771,7 @@ It didn't occur to me that there would be ambiguity around what having a bad per
 
 A couple extremely high guys asked me for my cigar or for an extra one and I said no. They then came over and asked to sign my sign. They signed near the 0,0 area in big blue letters.
 
-Some people asked where I put mine, maybe 3 or 4 people, and I showed the black dot around personality 1 and looks 4. Two or three of them said my personality should be higher simply because of the surveys I do. One said it was very unique. I made the connection to the phrase one of a kind and how people seem to believe that a unique personality means a good personality. I'm not sure. I think I have a very boring personality generally.
+Some people asked where I put mine, maybe 3 or 4 people, and I showed the black dot around personality 1 and looks 4. Two or three of them said my personality should be higher simply because of the surveys I do. One said it was very unique. I made the connection to the phrase "one of a kind" and how people seem to believe that a unique personality means a good personality. I'm not sure. I think I have a very boring personality generally.
 
 One young woman briefly put a heart at personality 9 and looks 2. I'm not sure she was paying full attention though because she walked by and did it so quickly that she may have meant to invert those.
 
@@ -783,7 +783,7 @@ A few times, some groups of young women took turns, and each time, their friends
 
 Previously I did my serious surveys on Sundays and random shenanigans on Saturdays.
 
-But I'm too old for the funny business, that's for younger people. I know they could make decent money on TikTok with it. I used to make a few thousand dollars per month on minimal effort TikTok videos. But I don't think it's ethical to keep people addicted to social media.
+But I'm too old for the funny business, that's for younger people. I know they could make decent money on TikTok with it. I used to make decent money on minimal effort TikTok videos. But I don't think it's ethical to keep people addicted to social media.
 
 So I'm mixing it up, and doing serious surveys on Saturdays, and random stuff on Sundays.
 
@@ -799,17 +799,17 @@ And I saw about 5 or 6 more students I knew, and excitedly told them about the e
 
 Later a fairly extroverted man, neither young nor old, in the midst of his friend group, took the third card as he walked by, saying it sounded interesting. He probably threw it away shortly after.
 
-The fourth one was a young black man with a group of his friends who I had seen before. They did one of my surveys and I think saw some of my funny signs. They asked if they could interview me for their own social media the other day, and I said no, but this time I said sure. They handed me a mic and asked two questions: "what would make this city a better place?" and I said "if more people made little sacrifices to help others." They said "very unique answer" and said "final question" (they only asked two questions), "what's your palace, your happy place?" I said I had none. They offered some examples or suggestions, and I said "nope" "really?" "yeah I'm just tired of this life, I'm ready to go." They tried to dap but I did a fist bump, I never learned how to dap up and I was holding their mic. Then I walked away, and they probably threw the index card out too.
+The fourth one was a young black man with a group of his friends who I had seen before. They did one of my surveys and I think saw some of my funny signs. They asked if they could interview me for their own social media the other day, and I said no, but this time I said sure. They handed me a mic and asked two questions: "what would make this city a better place?" and I said "if more people made little sacrifices to help others." They said "very unique answer" and said "final question" (they only asked two questions), "what's your palace, your happy place?" I said I had none. They offered some examples or suggestions, and I said "nope" "really?" "yeah I'm just tired of this life, I'm ready to go." They tried to dap me up, but I did a fist bump, as I never learned how to dap up and I was holding their mic. Then I walked away, and they probably threw the index card out too.
 
-I created a reddit thread for The Travelling Note Card. If nothing comes of it after a week, then I'll consider it a failed experiment, but still, lessons learned. *Update:* Only one person posted in the thread. I have since deleted the sub. It was a failed experiment, but worth a try I suppose.
+I created a reddit thread for The Travelling Note Card. If nothing comes of it after a week, then I'll consider it a failed experiment, but still, lessons learned. *Update:* Only one person posted in the thread. I have since deleted the thread and abandoned the sub. It was a failed experiment.
 
-(I also created a subreddit /r/ExplainTheJoker which is like r/ExplainTheJoke in that people post images of memes/jokes they want explained, but where every thread is just a discussion about the DC Comics character The Joker.)
+(I also created a subreddit /r/ExplainTheJoker which is like r/ExplainTheJoke in that people post images of memes/jokes they want explained, but where every thread is just a discussion about the DC Comics character The Joker. *Update:* Again, abandoned.)
 
 I only had to stand out there for about an hour or less for this, and that was after sitting and resting at Panera for half an hour.
 
 During that time I meant to go to Confession and Mass, which was an hour walk away, since I missed Mass earlier in order to create and do my survey outside the Catholic Church after Mass, but I was too exhausted, so I'll have to go next week, God willing.
 
-While I did the Survey outside the Catholic Church, I saw a young woman I'd seen at Mass once or twice before. She was one of the very few people who approached me to do the survey, and seems like a good Catholic woman. I wonder if anyone would be willing to fall in love with a man who has only a few months left, and therefore not enough time to marry and start a family, yet is also unwilling to sin. After all, Mary and Joseph were deeply in love for thirty years of marriage while both remaining lifelong virgins. Maybe a very good woman might. But how can you even ask that of someone? It's too much to ask.
+While I did the Survey outside the Catholic Church, I saw a young woman I'd seen at Mass once or twice before. She was one of the very few people who approached me to do the survey, and seems like a good Catholic woman. I wonder if anyone would be willing to fall in love with a man such as me, who's not interested in marrying and starting a family, yet is also unwilling to sin. After all, Mary and Joseph were deeply in love for thirty years of marriage while both remained lifelong virgins. Maybe a very good woman might. But how can you even ask that of someone? It's too much to ask.
 
 ### Next Weekend
 

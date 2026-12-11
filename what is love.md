@@ -341,13 +341,13 @@ This morning, as I was sitting at Panera, I suddenly had strong anxiety. It gave
 
 Anxiety is something I have often struggled with, and so it's something I've thought about a lot. I especially feel very anxious after a particularly bad social interaction. When it gets very bad, I utter short prayers, even in public sometimes, which I suppose some people may have noticed. The other answers above have helped me, too.
 
-It seems that anxiety is really just fear. We're afraid of certain things. Some people's answers today helped distinguish the types of anxiety we have. We're anxious about finances, or relationships, or we have social anxiety, or just general anxiety.
+It seems that anxiety is really just fear. We're afraid of certain things. Some people's answers today helped distinguish the types of anxiety we have. We're anxious about finances, or relationships, or how we handle ourselves in unfamiliar or difficult social situations, or just general anxiety about life.
 
 ### Strange thrift find
 
 Perhaps it's relevant to share a rather strange thrift find from a few weeks ago. I found a diary or journal that was mostly empty. But the first maybe 3 pages were filled with diary entries from 2015, about an anonymous person who was struggling with heroin addiction and recovery, possibly as part of rehab. The last entry was just a reminder not to miss a 10:30 am appointment.
 
-I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it.
+I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it. Perhaps it's for the best.
 
 ## Why I avoid becoming famous
 
@@ -375,7 +375,7 @@ So overall, this guilt of not remembering people is very seriously making me rec
 
 > Bart: "This is the worst day of my life."
 > 
-> Homer: "The worst day of your life *so far*!"
+> Homer: "The worst day of your life *so far!*"
 >
 > *The Simpsons*
 
@@ -429,6 +429,17 @@ This is the first survey where I used a pencil to try and space the letters prop
 
 This is actually a repeat of one of my very first surveys, back in mid October. Here's the original:
 
+
+
+
+
+
+
+
+
+
+
+
 The proportions are different this time. I'm guessing it's because I've gotten better at surveys, and got more answers.
 
 ### The interactions
@@ -463,7 +474,7 @@ After the train ride home, after I got off the train, while I was listening to A
 
 I turned around, and it was a woman I know, who I have absolutely nothing in common with. I immediately asked her if she ever heard of Department of Eagles. She said no, so I walked to my car. She followed and offered me some of her pizza. I asked if she wanted to hear the song, and she listened, and said it wasn't her style. I did not have any of her pizza.
 
-It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I've so far never met anyone who shared my taste in music. Then again, maybe I'm just wrong about this, I don't know.
+It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I've so far never met anyone who shared my taste in music.
 
 *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 

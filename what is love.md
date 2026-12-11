@@ -970,7 +970,7 @@ There are certain subjective experiences that I have had, which were so intensel
 
 I would almost *pay them* to experience that art, simply because of how desperately my heart longed to recreate an experience it loved within another heart.
 
-There is so much more to life than money. Being evil is a quick an easy way to make significant money, and money does not improve the quality significantly. Yet we're here in this world, "and the laborer deserves his wages." So there is value in art.
+There is so much more to life than money. Being evil is a quick an easy way to make significant money, and money does not improve the quality of life significantly. Yet we're here in this world, "and the laborer deserves his wages." So there is value in art.
 
 I did this sign for about 2 or 3 hours, which was enough time to think of my answer:
 
@@ -983,8 +983,6 @@ I did this sign for about 2 or 3 hours, which was enough time to think of my ans
 I think it's just enough for one of these to be present to give art value. The more are present, the more the value increases.
 
 I almost added \#4 as "Significance of the Creator" meaning, for example, if your favorite singer drew it, it would inherently have more value to you, but that's really just a specific variation of \#3.
-
-What do you think? What gives art its value? How do you know how to price your art? How do you decide what to pay for art?
 
 ## Future Ideas
 
@@ -1045,38 +1043,25 @@ These are services I sell for anywhere from $1 to $3. This helps me afford signs
 
 This section is based on another section that I found in my notes, a whole note in and of itself.
 
-I've been doing these signs nearly every weekend for the past 6 months or so.
-
-At some point, I met enough people, and made enough fans that recognized me, that I thought maybe I could finally call in a favor.
+I've been doing these signs nearly every weekend for the past 6 months or so. At some point, I met enough people, and made enough fans that recognized me, that I thought maybe I could finally call in a favor.
 
 I've never been in love. (I was in a codependent relationship for some time, where we just used each other.)
 
-Partly because I'm so absolutely unique. I don't mean in an arrogant sense. I mean, everyone is one or two types of person, generally. Athlete, geek, stoner, gym bro, lawyer, skater, artist, etc. I don't fit into *any category*. It's utterly frustrating in countless ways.
+Partly because I'm so absolutely unique. I don't mean in an arrogant sense. I mean, everyone is one or two types of person, generally. Athlete, geek, stoner, gym bro, lawyer, skater, artist, etc. I don't seem to fit into *any category*. It's utterly frustrating in countless ways.
 
 So I took some notes in the middle of winter, which were my guesses of who I would want to be with, or who might possibly resonate with me. And I made them short, because I wanted to write them *on a sign*.
 
 - She's in her 30s
-
 - Has teared up at the beauty of a snowy night
-
 - Considering abandoning her wine addiction
-
 - Not sure if she believes in true love anymore
-
 - Gave up makeup, and barely puts herself together
-
 - Misses an old smell she can't put her finger on
-
 - Swore off all sexuality and relationships
-
 - Has gotten bored of her social media addiction
-
 - Wonders what the point of financial success is
-
 - Failed to ever find one honest person
-
 - Willing to sing in public because who cares
-
 - Won't have children, to avoid ruining them
 
 I don't mind being poor. I've been poor for a while now, for various reasons, some beyond my control. Financial success didn't make me happy. And there are so many benefits to poverty.

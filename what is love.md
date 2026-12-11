@@ -2395,7 +2395,7 @@ Now that I think about it, I should have picked that one.
 
 > "The inner machinations of my mind are an enigma."
 > 
-> Patrick Star, *Spongebob Squarepants*
+> Patrick Star, *SpongeBob SquarePants*
 
 ### Results
 
@@ -2427,7 +2427,7 @@ There were a good number of "normal" looking people, who merely looked at the su
 
 It seems very odd that half of *all answers* were Likely, more than twice as many as put doubtful for themselves. Is it really likely that most people have autism?
 
-## Feminism is good or bad?
+## Is Feminism good or bad?
 
 *October 11, 2026*
 
@@ -2459,7 +2459,7 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 *October 18, 2026*
 
-> "Tyler, you're the worst thing that ever happened to me."
+> "You're the worst thing that ever happened to me."
 >
 > Marla Singer, *Fight Club*
 
@@ -2938,11 +2938,13 @@ No		46	%24
 
 *November 16, 2026*
 
-> Matan Even: "I guess that's it, I have to film with Long Neck now."
+> "I guess that's it, I have to film with Long Neck now."
 > 
-> Bonnie Blue: "Oh, well, I hope you enjoy your time in the UK."
+> "Oh, well, I hope you enjoy your time in the UK."
 > 
-> Matan Even: "I hope horrible things happen to you for the rest of your life."
+> "I hope horrible things happen to you for the rest of your life."
+>
+> Matan Even interviewing a possessed foreigner
 
 ### Results
 
@@ -3025,11 +3027,11 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 *November 22, 2026*
 
-> Gretchen: "You're weird."
+> "You're weird."
 > 
-> Donnie: "Sorry."
+> "Sorry."
 > 
-> Gretchen: "No, that was a compliment."
+> "No, that was a compliment."
 >
 > *Donnie Darko*
 

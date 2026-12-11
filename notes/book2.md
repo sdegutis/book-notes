@@ -554,3 +554,15 @@ Monsieur Vincent quote about judges
 
 
 
+
+
+
+
+> "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you. And I'm sorry. You didn't react at the time, so I was worried it sailed right over your head, which would have made this apology seem insane. That's why I had to call you garbage a second time just now."
+>
+> GLaDOS
+
+
+
+
+

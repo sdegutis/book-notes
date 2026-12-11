@@ -57,8 +57,6 @@ I had to find answers.
 
 # Introduction
 
-*12/05/2026*
-
 > "What is this? Are you trying to trick me? Is this a *kissing book*?"
 > 
 > *The Princess Bride*
@@ -75,7 +73,7 @@ It begins about a year ago, with the first survey I took notes on.
 
 ## Do you deserve love?
 
-*12/12/2025*
+*December 12, 2025*
 
 > "He punched a hole in the moon for me."
 > 
@@ -115,7 +113,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 ## Should love ever be conditional?
 
-*12/14/2025*
+*December 14, 2025*
 
 > "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just do it."
 > 
@@ -159,7 +157,7 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 ## Are you in despair?
 
-*12/18/2025*
+*December 18, 2025*
 
 > "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
@@ -175,7 +173,7 @@ I think a few of those who said they were at 100% had heart aches from heart bre
 
 ## Art, beauty, purpose, communication
 
-*12/19/2025*
+*December 19, 2025*
 
 > "You must take this form for me, this form that I embrace with my soul, and these patches of color on canvas. And you, and so many people, are one... are one. This is how I will preserve you in so many, many people. What is wrong with that? Can this be against you? No... No! This is not you. You are alien. You are distant. You are more and more alien to the one I know. My vision of you is fading. But at the same time, I see you more and more clearly. How can this be? But it is not you. So it is not true that I preserve you in so many people, in so many souls."
 
@@ -247,7 +245,7 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 ## Are soul mates real?
 
-*12/22/2025*
+*December 22, 2025*
 
 > "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
@@ -291,7 +289,7 @@ Some people said you have to grow with each other and work towards becoming soul
 
 ## Are you ever anxious?
 
-*1/4/2026*
+*January 4, 2026*
 
 > "It's gonna be okay! Or it's not, I don't know."
 > 
@@ -341,7 +339,7 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 ## Why I avoid becoming famous
 
-*1/7/2026*
+*January 7, 2026*
 
 > "Not so. Not so, Master Secretary. The maxim is 'qui tacet consentire.' The maxim of the law is 'silence gives consent.' If, therefore, you wish to construe what my silence betokened, you must construe that I consented, not that I denied."
 > 
@@ -397,7 +395,7 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 
 ## How alone do you feel?
 
-*1/12/2026*
+*January 12, 2026*
 
 > Rupert: "When people think you're dying, man, they really, really listen to you, instead of just---"
 > 
@@ -465,7 +463,7 @@ It seems to me that, if you like any music, it says something about your persona
 > 
 > *The French Dispatch*
 
-*1/20/2026*
+*January 20, 2026*
 
 It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds.
 
@@ -483,7 +481,7 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 ## Does the world need you?
 
-*2/9/2026*
+*February 9, 2026*
 
 > "Hell's waking up every day and not even knowing why you're here."
 > 
@@ -541,7 +539,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 ## Do you feel worthy of respect?
 
-*2/15/2026*
+*February 15, 2026*
 
 > "Well done. Here come the test results. You are a horrible person. That's what it says, 'a horrible person.' We weren't even testing for that."
 > 
@@ -599,7 +597,7 @@ Another thing I noticed is that who I surround myself with does affect how worth
 
 ## Drawings
 
-*2/15/2026*
+*February 15, 2026*
 
 > "I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things."
 > 
@@ -613,7 +611,7 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 
 ## Should women ask men out?
 
-*3/2/2026*
+*March 2, 2026*
 
 > Zach Justice: "If I asked you on a real date, would you go?"
 > 
@@ -712,7 +710,7 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 
 ## Rate yourself
 
-*3/7/2026*
+*March 7, 2026*
 
 > "What the hell is wrong with your face?"
 > 
@@ -802,7 +800,7 @@ And I'm getting more tired each week.
 
 ## Collaborative Art
 
-*3/16/2026*
+*March 16, 2026*
 
 > "Anything not saved will be lost."
 >
@@ -925,7 +923,7 @@ Next week, I want to do another survey, but I am very concerned that the one sec
 
 ## Ad Hoc Art Exhibit
 
-*3/19/2026*
+*March 19, 2026*
 
 > "It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business."
 > 
@@ -971,7 +969,7 @@ What do you think? What gives art its value? How do you know how to price your a
 
 ## Future Ideas
 
-*3/20/2026*
+*March 20, 2026*
 
 > "This might sound crazy, but *AHHHHHHH!!!!!!*"
 > 
@@ -1074,7 +1072,7 @@ Maybe I'll do this sign today.
 
 ## Looking for my Soulmate
 
-*3/21/2026*
+*March 21, 2026*
 
 > "I want the truth from you. Why do you want to marry me?"
 > 
@@ -1136,7 +1134,7 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 ## Do you feel loved?
 
-*3/22/2026*
+*March 22, 2026*
 
 > "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special. Then, bam, it's on the side of the road."
 > 
@@ -1237,7 +1235,7 @@ My tentative plan next week is to do "Do you feel worthy of love?" I wonder what
 
 ## When I'm happy
 
-*3/27/2026*
+*March 27, 2026*
 
 > "Life *is* pain, Highness. Anyone who says differently is selling something."
 > 
@@ -1287,7 +1285,7 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 
 ## Do you feel worthy of love?
 
-*3/28/2026*
+*March 28, 2026*
 
 > "I guess some people are just born with tragedy in their blood."
 > 
@@ -1355,7 +1353,7 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 
 ## Do you like my surveys?
 
-*3/29/2026*
+*March 29, 2026*
 
 > "Your boo's mean nothing, I've seen what makes you cheer."
 > 
@@ -1447,7 +1445,7 @@ This survey also had the effect of introducing many people to my signs and the i
 
 ## My favorite film
 
-*4/5/2026*
+*April 5, 2026*
 
 > "Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter."
 > 
@@ -1505,7 +1503,7 @@ Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, sinc
 
 ## Is romance dead?
 
-*5/1/2026*
+*May 1, 2026*
 
 > "When you grow up, your heart dies."
 > 
@@ -1570,7 +1568,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 
 ## Do you feel fulfilled?
 
-*5/2/2026*
+*May 2, 2026*
 
 > "But there's always the danger that things can go dead. Then I really do think you have to kind of become a hobo or something."
 > 
@@ -1658,7 +1656,7 @@ Or maybe not, I don't know. I'm just guessing. What do you think?
 
 ## Do you feel hopeless?
 
-*5/3/2026*
+*May 3, 2026*
 
 > "Good luck trying to save her!"
 > 
@@ -1720,7 +1718,7 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 ## Do you like you?
 
-*5/10/2026*
+*May 10, 2026*
 
 > "All the ways you wish you could be, that's me. I look like you wanna look, I fuck like you wanna fuck, I am smart, capable, and most importantly, I am free in all the ways that you are not."
 > 
@@ -1734,7 +1732,7 @@ Anyway, above is the survey I did last Friday. I don't remember any of the conve
 
 ## Where did you meet your romantic partner?
 
-*5/17/2026*
+*May 17, 2026*
 
 > "You met me at a very strange time in my life."
 > 
@@ -1800,7 +1798,7 @@ What survey do you think I should do next week?
 
 ## Do you support LGBTQ+?
 
-*6/28/2026*
+*June 28, 2026*
 
 > "Some men think the Earth is round, others think it flat; it is a matter capable of question. But if it is flat, will the King's command make it round? And if it is round, will the King's command flatten it? No, I will not sign."
 >
@@ -1828,7 +1826,7 @@ Anyway I'm writing this almost two months later, so that's all I can remember.
 
 ## 99 days homeless in Chicago
 
-*8/22/2026*
+*August 22, 2026*
 
 > "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
 > 
@@ -1910,7 +1908,7 @@ I'm still recovering from the trauma of being bullied and threatened, and losing
 
 ## Is toxic attractive?
 
-*9/6/2026*
+*September 6, 2026*
 
 > "He vampired billionarely across the room, his sweetly-softcore rapey vibes engulfed her small feminine self-inserty hair, she looked exactly like \[you, the girl reading this\], and he was very vampirey and mysterious…"
 > 
@@ -1976,7 +1974,7 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 
 ## How do you feel about God?
 
-*9/19/2026*
+*September 19, 2026*
 
 > "Our fathers were our models for God. If our fathers bailed, what does that tell you about God?"
 >
@@ -2081,7 +2079,7 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 
 ## Who's better? Men or Women?
 
-*9/27/2026*
+*September 27, 2026*
 
 > "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just... But in chess, too, huh? So you're telling me, it's official?"
 > 
@@ -2216,7 +2214,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 ## Lindsay Clancy: Guilty or Innocent?
 
-*10/2/2026*
+*October 2, 2026*
 
 > "Do you think a potential solution to feminism is to give them all lobotomies?"
 > 
@@ -2274,7 +2272,7 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 
 ## Can Romantic Love Be Celibate Forever?
 
-*10/5/2026*
+*October 5, 2026*
 
 > "I don't like sand."
 > 
@@ -2368,7 +2366,7 @@ Now that I think about it, I should have picked that one.
 
 ## Are you autistic?
 
-*10/11/2026*
+*October 11, 2026*
 
 > "The inner machinations of my mind are an enigma."
 > 
@@ -2406,7 +2404,7 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 
 ## Feminism is good or bad?
 
-*10/11/2026*
+*October 11, 2026*
 
 > "Do you think feminism will end when women realize how retarded they are?"
 > 
@@ -2434,7 +2432,7 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 ## Loved and Lost, or Never Loved?
 
-*10/18/2026*
+*October 18, 2026*
 
 > "Tyler, you're the worst thing that ever happened to me."
 >
@@ -2520,7 +2518,7 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 
 ## Shane Gillis monologue
 
-*10/18/2026*
+*October 18, 2026*
 
 > "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
 > 
@@ -2608,7 +2606,7 @@ Personally I believe in free speech. In another book I published, the newest Doc
 
 ## Why I'm still single
 
-*10/18/2026*
+*October 18, 2026*
 
 > "We're a generation of men raised by women. I'm wondering if another woman is really the answer we need."
 > 
@@ -2630,7 +2628,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 
 ## Is the supernatural real?
 
-*10/25/2026*
+*October 25, 2026*
 
 > "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*!"
 > 
@@ -2692,7 +2690,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 ## My crashout
 
-*10/26/2026*
+*October 26, 2026*
 
 > "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down! *With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
 > 
@@ -2728,7 +2726,7 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 
 ## Last Survey
 
-*10/31/2026*
+*October 31, 2026*
 
 > Prince Humperdinck: "Surrender!"
 > 
@@ -2758,7 +2756,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 ## Is the male loneliness epidemic real?
 
-*11/6/2026*
+*November 6, 2026*
 
 > "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
 > 
@@ -2812,7 +2810,7 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 
 ## Are women still disadvantaged?
 
-*11/7/2026*
+*November 7, 2026*
 
 > "As you wish"
 > 
@@ -2897,7 +2895,7 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 ## Do you believe in destiny/fate?
 
-*11/8/2026*
+*November 8, 2026*
 
 > Frodo: "I wish the Ring had never come to me. I wish none of this had happened."
 > 
@@ -2913,7 +2911,7 @@ No		46	%24
 
 ## Is anyone irredeemable?
 
-*11/16/2026*
+*November 16, 2026*
 
 > Matan Even: "I guess that's it, I have to film with Long Neck now."
 > 
@@ -2945,7 +2943,7 @@ There was a discussion about whether redemption means being rehabilitated or pay
 
 ## Have you found your place in the world?
 
-*11/21/2026*
+*November 21, 2026*
 
 > Cromwell: "There are these men, you know, upright, steadfast men, who want themselves to be the constant factor in the situation, which of course, they can't be; the situation rolls forward in any case."
 > 
@@ -3000,7 +2998,7 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 
 ## Have you found your people?
 
-*11/22/2026*
+*November 22, 2026*
 
 > Gretchen: "You're weird."
 > 
@@ -3032,7 +3030,7 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 
 ## Have you ever been in love?
 
-*12/05/2026*
+*December 5, 2026*
 
 > "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
@@ -3092,7 +3090,7 @@ One young woman who put *No* was someone I'd seen a few times with her friend, b
 
 ## Is true love real?
 
-*December 13th, 2026*
+*December 13, 2026*
 
 > "Death cannot stop true love. All it can do is delay it for a while."
 >

@@ -1684,6 +1684,14 @@ So I thought of how I was feeling, and why I felt so low energy compared to the 
 
 Initially, I put all this:
 
+
+
+
+
+
+
+
+
 But after an hour, it had almost no results or interactions. I think it was just too busy, too many words to read. So I flipped it over and started fresh with just Yes and No.
 
 ### Results
@@ -1696,7 +1704,7 @@ Cat face		   1	1%
 Not Today		   1	1%  
 With Jesus Christ No	   1	1%
 
-Overall, about 2/3 feel generally hopeful, and 1/3 of people feel hopeless at least sometimes. As I'm writing this, it occurs to me that that's the same number of angels (one third) that fell from heaven. What a neat coincidence.
+Overall, about 2/3 feel generally hopeful, and 1/3 of people feel hopeless at least sometimes. As I'm writing this, it occurs to me that that's the same number of angels that fell from heaven (one third).
 
 ### Conversations
 
@@ -1704,7 +1712,7 @@ I was feeling so sleepy all day that I had to take several long breaks, so I thi
 
 Several people who say they don't feel hopeless, said that it's because you just have to keep moving forward. Of course, they all worded it differently, but it was the same idea.
 
-One woman asked me if I feel hopeless, and I said Yes, and she showed such sincere interest in a conversation that I wanted to continue talking to her to see what she'd say, but someone came up ehind her and I gave the marker to the next person, and she must have thought I was motioning her to go away, because she then left. I felt really bad for accidentally potentially making her feel disrespected like that.
+One woman asked me if I feel hopeless, and I said Yes, and she showed such sincere interest in a conversation that I wanted to continue talking to her to see what she'd say, but someone came up behind her and I gave the marker to the next person, and she must have thought I was motioning her to go away, because she then left. I felt really bad.
 
 At least one person said they feel hopeless because they just got broken up with.
 
@@ -1714,11 +1722,9 @@ Someone asked my answer, and I said I felt hopeless earlier, but I just needed a
 
 Someone came up to me near the end of my survey, someone who had just done my survey a few minutes prior. She said, "hey stranger, do you like KitKats?" I said "I do!" And she gave me one. And I said "for me?" in disbelief. I don't remember anything after that, except that I ate the KitKat right away, and couldn't stop smiling for the next few minutes straight. That small act of kindness really made my whole day.
 
-If anyone remembers their answer and I didn't write it here, please put it in the comments for everyone else! If I remember any more, I'll add them to the comments, too.
-
 ### Epilogue
 
-As I was writing this article for the survey, it occurred to me that *I just have a cold.* That's why I was so tired all day, and felt so low energy. And like I told someone who asked me for my answer, whenever I'm tired or sick, I get emotional, which I think is somewhat common.
+As I was writing this article for the survey, it occurred to me that *I just have a cold.* That's why I was so tired all day, and felt so low energy. And like I told someone who asked me for my answer, whenever I'm tired or sick, I get emotional, which is probably somewhat common.
 
 It's good to recognize that our emotions are just that: emotions. We don't have to obey them, we don't have to give into any thoughts that come along with them. We can sit with them and examine them and reflect on where they come from and whether they line up with our actual goals.
 

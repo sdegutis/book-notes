@@ -441,7 +441,7 @@ Monsieur Vincent quote about judges
 
 > "quakd is the bets game"
 > 
-> 	Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
+> Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
 > 
 > (I asked how he got his name, and he said it's an *Airplane!* quote.)
 
@@ -490,7 +490,7 @@ Monsieur Vincent quote about judges
 
 > "Would you let a Jew work out in your gym without paying, if he claimed that the membership was promised to him by God four thousand years ago?"
 > 
-> 	Matan Even to a gym owner
+> Matan Even to a gym owner
 
 
 
@@ -513,7 +513,7 @@ Monsieur Vincent quote about judges
 
 > "Is it my place to say yes to the State's sickness? Can I help my King by giving him lies when he asks for truth? Will you help England by populating her with *liars*!?"
 > 
-> 	Thomas More, *A Man For All Seasons*
+> Thomas More, *A Man For All Seasons*
 
 
 

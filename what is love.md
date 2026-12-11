@@ -188,6 +188,8 @@ I think a few of those who said they were at 100% had heart aches from heart bre
 *December 19, 2025*
 
 > "You must take this form for me, this form that I embrace with my soul, and these patches of color on canvas. And you, and so many people, are one... are one. This is how I will preserve you in so many, many people. What is wrong with that? Can this be against you? No... No! This is not you. You are alien. You are distant. You are more and more alien to the one I know. My vision of you is fading. But at the same time, I see you more and more clearly. How can this be? But it is not you. So it is not true that I preserve you in so many people, in so many souls."
+>
+> *Our God's Brother*
 
 It seems to me that, when a person likes a work of art, it says far more about the person than the art. Sure, art may be better or worse according to its intended genres. But when the style and content of the work resonate with a person, it says a lot about what they value in life, what they don't, and what they're trying to understand better.
 

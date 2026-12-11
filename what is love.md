@@ -9,55 +9,51 @@ layout: my-fancy-layout
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
-There were so many people relaxing, chatting, reading taking in the scenery. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
+There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
 
 "Did it hurt?" I prompted.
 
-"Did what hurt?" she replied, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
+"Did what hurt?" she asked, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
 
-"When you fell over there. I saw it. You didn't think anyone saw it, but I saw it, and I was laughing at you. You're a clumsy lil lady, aren't you?" I teased, intentionally butchering the pick-up line.
+"When you fell over there," I teased, intentionally butchering the line. "I saw it. You thought nobody saw it, but I saw it. You're clumsy."
 
 We immediately clicked. I mentioned that I just finished talking with that well dressed guy over there, and she said that he came up and hit on her the other day, still dressed to the nines. We agreed he was boring and a little creepy. After putting a few more cracks in the ice, I got her number, and I told her I was going to go mess with more strangers for fun, because I was on a roll.
 
-But after only about twenty minutes, she was still on my mind, because we clicked so well. So instead of texting her later, I came back, and she was still there.
+But after only about twenty minutes, she was still on my mind, because we clicked so well. So instead of texting her later, I came back right away, and she was still there.
 
-"Want to come troll people with me?" I offered.
-
-"Sure, what do you have in mind?"
-
-"Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Of course, we'll have to hold hands to really sell the story."
+"Want to come troll people with me?" I offered. "Sure, what do you have in mind?" "Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Of course, we'll have to hold hands to really sell the story."
 
 We sat down and joined one couple's conversation. We joined another couple's Uno game. We saw a guy sitting in his kayak, trying to take a selfie, so I had him throw the camera to me, and I took his photo for him, and threw it back. Other such shenanigans ensued, and it was a blast.
 
-Once or twice throughout the night, I bought us a drink at the bar next door. We passed by a group of people from Mexico playing loud music from their boat, and chatted with them for a while, improvising our fake backstory together, as they offered us fancy tequila from Mexico.
+Once or twice throughout the night, I bought us a drink at the bar next door. We passed by a group of people from Mexico playing loud music from their boat, and chatted with them for a while, improvising our fake backstory together, as they offered us some tequila they insisted was high end liquor, direct from Mexico.
 
-As one point, when we were sitting by ourselves, she noticed that my neck had a rashy mark from my necklace, which she said was an allergic reaction.
+As one point, when we were sitting by ourselves, she noticed that my neck had a rashy mark from my necklace, which she said was an allergic reaction. "I'm a nurse, trust me on this, it's from the copper in your necklace," she said, as she touched my neck. She told me she's moving to another city for her career in a week.
 
-"I'm a nurse, trust me on this, it's from the copper in your necklace," she said, as she touched my neck. She told me she's moving to another city for her career in a week.
-
-We went back to the place where we met, and it was almost nine o'clock. We laughed and reminisced about all the crazy fun we had.
+We went back to the place where we met, and it was almost nine o'clock. We laughed and reminisced about all the crazy fun we had. "Can I just say, that was *so* fun," she said a few times in a few different ways.
 
 It felt like the perfect moment. What a perfect day with a perfect stranger who matched my energy so perfectly. Could life get more perfect?
 
 "I wish this moment could last forever," I sighed.
 
-"Look," she said, smiling and pointing out the countdown that was being projected on the skyscraper in front of us.
+"Look," she said, pointing out the countdown that was being projected on the skyscraper in front of us.
 
 "What is it for?"
 
-"Anything you want," she hinted.
+"Anything you want," she hinted with a smile.
 
 I didn't get it. Why was there a countdown? It wasn't new years. Why was she pointing it out to me? More than anything else, I just felt lost.
 
 As it hit zero, her disappointment was palpable.
 
-But it started counting down again! So she pointed it out, hoping I would finally see what she saw, a beautiful and perfect next step for me to take. She knew full well that, if I saw it too, without her telling me, then it would be a clear sign, it would be fate.
+But it started counting down again! So she pointed it out, hoping I would finally see what she saw, a beautiful and perfect next step for me to take. She knew full well that if I saw it too, without her telling me, then it would be a clear sign, it would be fate.
 
 But the kiss never crossed my mind.
 
-"Thanks, I had a good time," she said as she got up and left. It felt so abrupt, and I felt even more lost.
+"Thanks, I had a good time," she said as she got up and left. It felt so abrupt and out of nowhere, and I felt even more lost.
 
-It was the most fun day of my life, and at the same time the most soul crushing day. I thought I met my soulmate, but things didn't line up. Was something wrong with me? Was something missing within me? Or did fate intervene? What is just not meant to be?
+It was one of the most fun days of my life, and at the same time one of the most soul crushing. I thought I met my soulmate, but things didn't line up in the end. Was something wrong with me? Was something missing within me? Or did fate intervene? What is just not meant to be?
+
+I had to find answers.
 
 # Introduction
 
@@ -71,79 +67,9 @@ This book is a story, made up of little stories. The story is my search for mean
 
 Who am I? Besides a Catholic convert, software engineer, and somewhat shy nerd, I'm nobody special, a man of average intelligence and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for every man, he can take my place with vague familiarity as he navigates this journey.
 
-Each chapter was written throughout the past year, and I have left them almost completely as-is at the time of writing them. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to paint a clearer and more authentic picture of this my journey.
+Each chapter was written throughout the past year. Most of them detail the surveys I did in Chicago, some of them are just thoughts I wrote down related to them. I have left these thoughts almost completely as they were at the time of writing. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to hopefully paint a clearer and more authentic picture of this journey.
 
 It begins about a year ago, with the first survey I took notes on.
-
-# Have you ever been in love?
-
-*12/05/2026*
-
-> "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
-> 
-> 	*My Dinner with Andre*
-
-Okay, I lied. Technically, this chapter should have been at the end of the book, given it was the last one I did. But it was also one of the first surveys I ever did, but one that was so early that I hadn't yet begun taking any notes on people's discussions.
-
-## Results
-
-*Answer*		#		%
-Yes			175	85%
-No			30		15%
-
-## Discussions
-
-One person said you're "just in sync" when you're in love.
-
-One person said "it wouldn't hurt if it wasn't love."
-
-One person said love "is just a feeling."
-
-One person said "it's miserable when it's over," and added "it's miserable when it's happening."
-
-One person said "you just know."
-
-One person who put *No* said she wasn't looking for love, as she was in college, but if it happens then it happens.
-
-One person who put *No* said they didn't think it was real.
-
-One person said "I don't think I've ever felt it."
-
-A group of people who put *Yes* encouraged each other to put *Yes* saying "with Jesus."
-
-One man who put *No* said "I've been thinking about her for 7 years," and added "no luck," afterward confirming to me he meant it was not reciprocated. I couldn't remember the word "unrequited" in time.
-
-One person said being in love is "like home."
-
-One married woman said "for the right person, it's awesome."
-
-One person said "it was lust, a sex thing."
-
-One person said "he's the one person in the world I can open myself up to and feel good about it."
-
-One young man said "it's a feeling, a feeling only."
-
-One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
-
-One young woman who put *No* said she's "not the type of person who falls in love easily."
-
-One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
-
-One young woman who put *No* said he's "not someone I'd be with forever."
-
-One man said "we were going to get married, she asked me to marry her, and she still cheated."
-
-I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
-
-One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
-
-# Is true love real?
-
-> "Death cannot stop true love. All it can do is delay it for a while."
->
-> *The Princess Bride*
-
-TODO: redo this survey and write this section
 
 # Do you deserve love?
 
@@ -3101,6 +3027,76 @@ I don't remember the other answers.
 ## The future
 
 I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be done doing them now.
+
+# Have you ever been in love?
+
+*12/05/2026*
+
+> "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
+> 
+> 	*My Dinner with Andre*
+
+## Results
+
+*Answer*		#		%
+Yes			175	85%
+No			30		15%
+
+## Discussions
+
+One person said you're "just in sync" when you're in love.
+
+One person said "it wouldn't hurt if it wasn't love."
+
+One person said love "is just a feeling."
+
+One person said "it's miserable when it's over," and added "it's miserable when it's happening."
+
+One person said "you just know."
+
+One person who put *No* said she wasn't looking for love, as she was in college, but if it happens then it happens.
+
+One person who put *No* said they didn't think it was real.
+
+One person said "I don't think I've ever felt it."
+
+A group of people who put *Yes* encouraged each other to put *Yes* saying "with Jesus."
+
+One man who put *No* said "I've been thinking about her for 7 years," and added "no luck," afterward confirming to me he meant it was not reciprocated. I couldn't remember the word "unrequited" in time.
+
+One person said being in love is "like home."
+
+One married woman said "for the right person, it's awesome."
+
+One person said "it was lust, a sex thing."
+
+One person said "he's the one person in the world I can open myself up to and feel good about it."
+
+One young man said "it's a feeling, a feeling only."
+
+One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
+
+One young woman who put *No* said she's "not the type of person who falls in love easily."
+
+One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
+
+One young woman who put *No* said he's "not someone I'd be with forever."
+
+One man said "we were going to get married, she asked me to marry her, and she still cheated."
+
+I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
+
+One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
+
+# Is true love real?
+
+*December 13th, 2026*
+
+> "Death cannot stop true love. All it can do is delay it for a while."
+>
+> *The Princess Bride*
+
+TODO: redo this survey and write this section
 
 # People I've met
 

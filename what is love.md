@@ -1540,6 +1540,8 @@ I've been wanting to put a Song of the Day for a while, because I think music is
 
 Stinkfist by Tool makes me wonder if Romance is dying or dead.
 
+*Addendum:* Around this time, I had been working out at the gym for a few weeks or couple months, and rediscovered Tool and other rock music I listened to many, many years ago. I found it perfect for working out at the gym because of its intensity and rhythm, so it had been on my mind a lot. I also found that such metal music resonated with the growing intensity I was feeling in my heart at the time, with the deeply intense emotions of despair and sadness.
+
 ### Conversations
 
 One woman said she would put Hell Yeah if it was an answer.
@@ -1552,19 +1554,19 @@ One man put an emphatic Yes, saying he was divorced for treating his wife right.
 
 One business man, who had tears in his eyes, tallied Yes, and said he was recently divorced. He looked so sad. I told him things were going to get better.
 
-One person said that romance is subjective, it means different things to different people. Two people independently said that holding a door open for a woman is an example of romance.
+One person said that romance is subjective, it means different things to different people. Two separate talliers independently said that holding a door open for a woman is an example of romance.
 
 One young man came up to me, did the survey, and then asked me what I think about God. We got to talking, and he was from the Moody Bible school. While he was there, two women came up, did the survey, and he asked them about God. *And they schooled him*, with one of them bringing up Milton's Paradise Lost and C. S. Lewis's Screwtape letters. I was so proud of them.
 
-One youmg man said that romance is dead because of hookup culture.
+One young man said that romance is dead because of hookup culture.
 
-One man said it depends on what's meant by romance, because there are living romance languages like French and Spanish. I mean technically he's not wrong, I guess?
+One man said it depends on what's meant by romance, because there are living romance languages like French and Spanish. I mean, technically he's not wrong, I guess?
 
-A small group of about 3 friends added the Raquel column and 15 votes for it. A few people asked about that column and decided to add their own set of 5 votes. Congratulations, Raquel, you are the \#3 place answer of whether romance is dead.
+A small group of about 3 friends added the Raquel column and 15 votes for it. A few people asked about that column and decided to add their own set of 5 votes. Congratulations, Raquel, you are the third place answer of whether romance is dead.
 
 Someone drew a cat. She drew a cat in a previous survey. It seems she's the official cat lady of my surveys.
 
-One drunk guy put "GAYS NO" and clarified to me that "for the gays, romance isn't dead." That would have been *sooo misledaing and distracting* to my survey, so I had to cross it off. Ugh.
+One drunk guy put "GAYS NO" and clarified to me that "for the gays, romance isn't dead." That would have been *sooo misledaing and distracting* to my survey, so I had to blot it out. Ugh.
 
 ### My thoughts
 
@@ -1590,7 +1592,7 @@ Very		38	29%
 
 No graffiti today, surprising! Nor any cat faces, or anything odd! Except one outlier between Kinda and Very, who kindly asked permission, and I said sure. But it wasn't counted in the table above.
 
-The song of the day is (I can't get no) Satisfaction, by Cat Power. I like this cover version better than the original. (To be fair though, I was never a big fan of the original.) It's not entirely related, I just like the song and wanted to share it. But it's kinda related I guess.
+The song of the day is *(I can't get no) Satisfaction*, by Cat Power. I like this cover version better than the original, though to be fair, I was never a big fan of the original. It's not entirely related, I just like the song and wanted to share it, and it has a superficially similar title.
 
 ### Conversations
 
@@ -1604,7 +1606,7 @@ Two guys who put no said they need more money and have to gamble to try to get s
 
 One young man, I think he put Very, he said, yeah there's problems in the world, but he has a good job, no debt to pay off, he gets to walk around and do what he wants, so he can't complain. But honestly, thinking back, he had a strange hint of unfulfillment or sadness in his eyes.
 
-Oh, also, when he was talking to me, we saw a woman catching a pigeon with a net. When we were done talking and she walked by, he told her it's illegal and that his dad works for something or whatever.
+Oh, also, when he was talking to me, we saw a woman catching a pigeon with a net. When we were done talking and she walked by, he told her it's illegal and that his dad works for some department or whatever.
 
 One man who put No said he doesn't have a job. I said don't worry you'll get one. He said I hope so. I wonder how much hope he really had. He didn't look like he had much. It seemed like a very forced, sad smile.
 
@@ -1612,7 +1614,7 @@ One guy who put kinda said he just lost his job. I told him he'll find another, 
 
 A Christian woman from out of town, visiting her friend who was with her, had a short discussion with me about how you can only find fulfillment in Jesus. I pushed her with hard questions because I really have a pet peeve about evangelists, but she was sincere and sweet and I agreed with most of what she said.
 
-A happy old black man, taller than me, didn't mark the survey, but stood and looked for a minute, and then said "I'm 6 feet above ground, and not 6 feet under ground—literally 6 feet above ground! I wouldn't say 100, I'd say 1,000%! No, 10,000%! And you don't have it!" When I told him "yes I do, it already says 10,000%" we had a laugh, and he said "then 100,000%!" and we had another laugh, and he walked away. Good times, good times.
+A happy old black man, taller than me, didn't mark the survey, but stood and looked for a minute, and then said "I'm 6 feet above ground, and not 6 feet under ground—literally 6 feet above ground! I wouldn't say 100, I'd say 1,000%! No, 10,000%! And you don't have it!" When I told him "yes I do, it already says 10,000%" we had a laugh, and he said "then 100,000%!" and we had another laugh, and he walked away laughing. Good times, good times.
 
 One person who put No said "I'm 20, how can I feel fulfilled?" Touche, young person, touche.
 
@@ -1624,9 +1626,9 @@ One guy saw my cigar and thought it was a blunt! I told him I might be the only 
 
 One very old man, who walked by slowly as they tend to, stopped and read my sign. When I asked him if he feels fulfilled, he said no, because he's unemployed and because he's homeless.
 
-One person said No, they have a lot of shit to get in order.
+One person said No, that they have a lot of shit to get in order.
 
-One person who put Kinda siad they're still searching out their purpose.
+One person who put Kinda said they're still searching out their purpose.
 
 One young man who put Kinda said they have goals. Then he commented that I'm a different kind of person. I replied that I suppose I'm a bit unusual.
 
@@ -1634,9 +1636,7 @@ One person said they feel accomplished. (I forgot what they put, it just says "Y
 
 One person who put No said we never get the stuff we want.
 
-(A few notes that I have absolutely no idea what they mean. "Kinda good stuff I like that"—I think my fingers were starting to stop obeying me at this point. Or maybe it's an inside joke between me at that moment, and only me at that moment but not the future me who's writing this blog?)
-
-Someone said he read my last blog! He said "I don't believe that you don't believe in true love." And I was caught off guard. And as he was continuing to walk by, he said "I read your blog" or something to that effect. Ha! Someone reads this!!! Color me surprised.
+(A few notes that I have absolutely no idea what they mean. "Kinda good stuff I like that"—I think my fingers were beginning to no longer obey me at this point. Or maybe it's an inside joke between me at that moment and only me at that moment, but not the future me who's writing this down?)
 
 One person put Kinda, and clarified "but in a good way," saying because if you reach the top, then what's left to do? Two guys gave that answer in a row, just a few minutes apart. Interestingly, several people started to put that answer and give that reason, independently of each other, throughout the next few hours. I wonder why that happened.
 
@@ -1652,13 +1652,13 @@ One group of Protestants came up and we talked for a bit, and then I turned into
 
 I was looking through my old notes for future survey ideas, and this one was the top contender. So I don't remember what inspired it, except that in general I haven't been feeling fulfilled over the winter.
 
-It's interesting that people all have different interpretations of fulfillment, but they're somewhat similar. Some talked about employment or lack of it. Some talked about goals and dreams they have, and steps they're taking to achieve them. Some talked about the mere potential of what they could do, without even mentioning or implying anything about goals. A few of them talked about money, and I think they didn't have goals, and just wanted money to sponsor self indulgence.
+It's interesting that people all have different interpretations of fulfillment, but they're somewhat similar. Some talked about employment or lack of it. Some talked about goals and dreams they have, and steps they're taking to achieve them. Some talked about the mere potential of what they could do, without even mentioning or implying anything about goals. A few of them talked about money, and I think they didn't have goals, and I wonder if they just wanted money to fund their self indulgence.
 
 It's hard to generalize this into any principle, because I don't know *what* goals people are talking about. Are they relationship goals? Employment goals? Financial security goals? Educational goals? Seeking fame? Fortune?
 
 But as long as the human heart has a goal to work toward, something it desires and looks forward to, and is able to actually work toward it (i.e. has the time and resources to do so), I guess it feels progressively more fulfilled.
 
-Or maybe not, I don't know. I'm just guessing. What do you think?
+Or maybe not, I don't know. I'm just guessing.
 
 ## Do you feel hopeless?
 

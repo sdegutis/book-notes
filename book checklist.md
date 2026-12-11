@@ -3,6 +3,8 @@
 - [ ] Check for words
   - [ ] TODO, FIXME
   - [ ] comments
+  - [ ] blog
+  - [ ] article
   - [ ] gospel by gen z
 - [ ] Check end of chapters for blog-style paragraphs
 - [ ] Make sure dates are under titles

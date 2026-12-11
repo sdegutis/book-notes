@@ -534,13 +534,13 @@ One young man said he calls his mom and she likes to talk to him, and that his j
 
 Several people said no, but that they are okay with it.
 
-Some people said all their roles are replacable, implying not only careers and jobs, but relationships.
+Some people said all their roles are replaceable, implying not only careers and jobs, but relationships.
 
 One young woman said she wanted to be a mom and go and live a quiet, peaceful life in the country, or something. I couldn't quite hear her.
 
-A good number of people who wrote no didn't explain why, and just walked away looking sad. I told most of them that I think they're mistaken, and unfortunately some of them took it as me trying to be encouraging, so they just agreed with me to end the conversation, and walked on, as you should do when you think someone is only talking to you for his own sake.
+One young woman said that a lot of people don't see the value they give others, but those who receive that value see the value and appreciate it.
 
-One young woman said that a lot of people don't see the value they give others, but those who receive that value see the value and apprecaite it.
+A good number of people who wrote no didn't explain why, and just walked away looking sad. I told most of them that I think they're mistaken, and unfortunately some of them took it as me trying to be encouraging, so they just agreed with me to end the conversation, and walked on, as you should do when you think someone is only talking to you for his own sake.
 
 But I really mean it. And not in some empty, cliche way. I think every single person has something unique to offer, that makes the world a better place. Or even if they don't have it right now, they could eventually develop or discover it, and they're the only one who can.
 
@@ -550,13 +550,13 @@ Some of them asked what my answer is, and I told them that I put down a Yes, but
 
 ### The topic
 
-I honestly don't remember how I came up with the topic, except that, in general, I feel like the world doesn't need me, and I wonder why God is keeping me around as long as he is, and I was thinking about this yesterday during Mass and Confession, and it occurred to me that we don't always see the value we contribute, and sometimes we don't contribute any value *yet*, but we have the *potential* to.
+I honestly don't remember how I came up with the topic, except that, in general, I feel like the world doesn't need me, and I wonder why God is keeping me around as long as he is. I was thinking about this yesterday during Mass and Confession, and it occurred to me that we don't always see the value we contribute, and sometimes we don't contribute any value *yet*, but we have the *potential* to.
 
 This is in fact true for *all babies.* They're useless drains on society, except that they sometimes make us smile by their cuteness, and they have the *potential* to grow into someone useful and reciprocatory, who provides at least as much value to society as they consume, value that *only they* can provide.
 
 For most of last month, I felt that I consumed far more value than I contributed, and that anyone else could have contributed it instead, and they'd probably do a better job too, and it made me feel utterly worthless and defeated.
 
-That's also my answer to the theological question that I've never heard a satisfactory answer for yet: how can sins against no one in particular be grave? The typical answer has always been "it's against God," and I never liked that answer. But now it all makes sense to me: it's grave because you're *destroying* the person you could and should *become*, the person that society *needs you* to become.
+That's also my answer to the theological question that I've never heard a satisfactory answer for yet: how can sins against no one in particular be grave? The typical answer has always been "because it's against God," and I never liked that answer. But now it all makes sense to me: it's grave because you're *destroying* the person you could and should *become*, the person that society *needs you* to become.
 
 Because *everyone* is unique. *Every single person* has value that *only they* can give to the world. I'm fully convinced of it.
 
@@ -566,7 +566,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 
 > "Well done. Here come the test results. You are a horrible person. That's what it says, 'a horrible person.' We weren't even testing for that."
 > 
-> GLaDOS, *Portal*
+> GLaDOS, *Portal 2*
 
 ### The results
 

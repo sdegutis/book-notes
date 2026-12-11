@@ -57,19 +57,29 @@ I had to find answers.
 
 # Introduction
 
-> "What is this? Are you trying to trick me? Is this a *kissing book*?"
+> "What is this? Are you trying to trick me? Is this a *kissing book?*"
 > 
 > *The Princess Bride*
 
-This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for meaningful human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
+This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for significant human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-Who am I? Besides a Catholic convert, software engineer, and somewhat shy nerd, I'm nobody special, a man of average intelligence and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires. But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for every man, he can take my place with vague familiarity as he navigates this journey.
+Who am I? Besides a Catholic convert, software engineer, and somewhat shy nerd, I'm nobody special, a man of average intelligence and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires.
 
-Each chapter was written throughout the past year. Most of them detail the surveys I did in Chicago, some of them are just thoughts I wrote down related to them. I have left these thoughts almost completely as they were at the time of writing. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to hopefully paint a clearer and more authentic picture of this journey.
+But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, he can take my place with vague familiarity as he navigates this journey.
+
+Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. Each survey was simple. I would write a question on a poster board with a few answers, and hold out a marker. I didn't need to say anything, people would just come up and begin to tally.
+
+I have left each chapter almost completely as they were at the time of writing. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to hopefully paint a clearer and more authentic picture of this journey, with all its ups and downs and warts and beautiful sunsets.
 
 It begins about a year ago, with the first survey I took notes on.
 
 # Surveys
+
+## First surveys
+
+*October & November, 2025*
+
+I didn't take notes on any of these surveys, but I include the photos here because they might be interesting. Some of the questions I redid later.
 
 ## Do you deserve love?
 
@@ -115,7 +125,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *December 14, 2025*
 
-> "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just do it."
+> "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just *do it.*"
 > 
 > *The Jeweller's Shop*
 
@@ -139,7 +149,7 @@ One guy who seemed to be a Hindu, and another guy who has a lot of leather and t
 
 One guy said "yes" and voluntarily added the word "pedophiles" angrily afterwards, implying that he believes they do not deserve love.
 
-One old guy looked at the sign and looked away. Then I said "I like your hat" because he was wearing an old fashioned hat. He said thanks. Then turned and asked about the sign. I explained it and he cast his vote. Then he said "find a way to make the world a better place" or words to that effect. Then he turned and walked off.
+One old guy looked at the sign and looked away. Then I said "I like your hat" because he was wearing an old fashioned hat. He said thanks, then turned and asked about the sign. I explained it and he cast his vote. Then he said "find a way to make the world a better place" or words to that effect. Then he turned and walked off.
 
 I admit, I had a harder time remembering the conversational answers today, or taking notes of which kind of people said what answer. It was very, very, very cold, and that may be why. I don't know. I do know I had to warm up in Panera several times, and I felt so out of place bringing a whole sign in and out of there. Which I didn't used to feel.
 

@@ -71,7 +71,9 @@ Each chapter was written throughout the past year. Most of them detail the surve
 
 It begins about a year ago, with the first survey I took notes on.
 
-# Do you deserve love?
+# Surveys
+
+## Do you deserve love?
 
 *12/12/2025*
 
@@ -81,7 +83,7 @@ It begins about a year ago, with the first survey I took notes on.
 
 The results are in from last Sunday's survey! The verdict, most people believe they do deserve love, a few don't, but only kinda sorta. At least, most people who took the survey. I wonder how many people saw the sign and thought "no" but didn't want to participate for whatever reason.
 
-## The conversations
+### The conversations
 
 I am surprised at how few "no"s there were! We got about 8 in all.
 
@@ -95,7 +97,7 @@ Another one or two "no"s was due to a heartache, but they said they knew they'd 
 
 There were two separate guys that stopped to have a really good conversation with me and each other at the same time about it. The first one said "no" because he said love is transactional in practice, and so in the real world, love is never deserved for its own sake, but rather traded for something. The second guy said something similar, but I don't remember it very well.
 
-## Answers not given
+### Answers not given
 
 There were a few answers for "no" that I was expecting people to say, but nobody did.
 
@@ -103,7 +105,7 @@ The first is that I don't deserve love because I have done more wrong than right
 
 The second is more pragmatic. I expected at least one person to say they don't deserve love, whether romantic or friendship, simply because they are boring. I so often feel that I would not "perform" well enough, that nobody would enjoy my company, even over a simple cup of coffee, and therefore I am not good enough to spend time with, let alone be loved.
 
-## Is meaningful love conditional?
+### Is meaningful love conditional?
 
 Another survey I want to do is around this question. Most of us believe every person should be loved unconditionally to some degree, simply because they are a human being. And that unconditional love, perhaps a mother's love, is the basis and foundation for their mental health and security.
 
@@ -111,7 +113,7 @@ But it seems that some love *should* be conditional. Otherwise, it would be noth
 
 In this case, it seems that some love must be deserved, or perhaps earned. And maybe even continually. And maybe this is a good thing. Maybe it keeps us on our toes in a good way, sharpening our skills and cultivating our talents. Maybe it keeps us asking ourselves exactly *how* we make the world a better place, how we positively relate to others, and maybe even what our purpose is in this life.
 
-# Should love ever be conditional?
+## Should love ever be conditional?
 
 *12/14/2025*
 
@@ -123,11 +125,11 @@ Wow, it's the first survey ever that's not a landslide! In fact, it was kind of 
 
 I wasn't super happy with my wording, after one guy early on pointed out that it was almost a double negative. After he said that, I couldn't unsee it, and kept wondering how many people put the opposite answer that they meant to. All the "no" answers would imply that they believe love should always be unconditional.
 
-## Not a good start
+### Not a good start
 
 I started it late. I got to the sign spot at 10:30, after going to Mass and having a cigar. And I figured it was too cold. So I made an ad hoc sign on some throwaway cardboard saying that I would be in Panera if anyone wanted to discuss the topic. After three hours, nobody showed up. So I changed my mind and decided to rough the cold anyway, and bought the sign board from Blick and got started.
 
-## The conversations
+### The conversations
 
 One middle aged woman who put a tally for "yes" said "cheaters" and clarified by adding "if they break your trust" or something similar.
 
@@ -145,7 +147,7 @@ I admit, I had a harder time remembering the conversational answers today, or ta
 
 Maybe I'm just having an off day.
 
-## Original intent
+### Original intent
 
 As usual, I like to keep the question short and ambiguous. It makes it much easier to get people to mark down their answers. But it also makes them harder to decipher.
 
@@ -155,7 +157,7 @@ There is something special, almost magical, about being accepted and loved by so
 
 Both of these seem to imply, at least to me, that the acceptance or rejection is based on qualities in the person. I don't know where I'm going with this. I'll probably come back and edit it later.
 
-# Are you in despair?
+## Are you in despair?
 
 *12/18/2025*
 
@@ -171,7 +173,7 @@ For most of the people who put 100%, I would say something along the lines of, "
 
 I think a few of those who said they were at 100% had heart aches from heart breaks, and admitted that they knew they were going to get better.
 
-# Art, beauty, purpose, communication
+## Art, beauty, purpose, communication
 
 *12/19/2025*
 
@@ -187,7 +189,7 @@ I cannot go into detail about what seems so perfect to me about its cinematograp
 
 You can stream it for free on Formed.org, a Catholic video streaming website, by signing up for a free account there. Some of my favorite Catholic movies are there. *Caution*: there is a gory amputation scene very early, around 7 minutes in. Skip it if you have a weak stomach!
 
-## The purpose of Beauty
+### The purpose of Beauty
 
 > "I wasn't aware of the danger. How long did it last? I don't know. The Russians, tired of shooting, finally stopped. I was becoming bored, wondering when someone would come up to fetch me. How much longer will God's patience bear human stupidity? I outpaced death, but I saw beautiful images only. I had no thoughts of eternity or my soul. I only thought about the poetic and heroic side of the thing. Only a simple woman had properly assessed the real value of things. She considered the redemption of my soul. It was with joy that I welcomed the idea of calling for a priest. Immediately, I imagined how beautiful that was going to be: a dying insurgent, and an old capuchin with a long white beard. How beautiful I deemed it. An indecently obese man appeared. His massive figure, not in the least soulful, was so distant from what I had imagined, that I didn't want to confess, or even to speak to him."
 
@@ -197,7 +199,7 @@ It does seem to me that moments can in fact be more or less perfect, and to the 
 
 For a while now, I have been trying to chase those moments without fear, knowing that we only have one life to live. And I lately gauge the seeming perfection of a moment as a sign or indication as to whether it will lead to a more or less beautiful destiny.
 
-## The nature of Art
+### The nature of Art
 
 > "Have you ever considered, Max, that we can transform little, ridiculously little, apart from ourselves; as artists, we merely try to understand and reflect in our work, an unexpected insight into ourself, which, slowly transformed, has suddenly realized its own transformation. Then people come along, take an interest in the work of art, and, through that interest, engage the artist, who can so change his skin like a chameleon. They need this kind of engagement to transcend themselves. It does not cost them much."
 
@@ -209,7 +211,7 @@ For instance, a month or so ago, I was slowly walking down a tired street on a s
 
 Because of that experience, I began learning that piano piece, and need just another month or two before I can play it for others, even though I have no one to play it for, and nowhere to play it. But it has become almost a need now, to recreate that experience, that harmonious beauty, within the soul of anyone else, by whatever means I can learn. This pushes me to find any time I can to practice it on piano. Maybe I should learn cinematography, too...
 
-## Being misunderstood
+### Being misunderstood
 
 > "I cannot find my way. It seems to me that all this is a continuous running away \[...\] in a certain sense from oneself. But no, after all, Max is himself. He lives in the same world as every one of us. Yet Max does not have to run away. He has no sense of being chased. So this does not mean running away from oneself."
 
@@ -219,7 +221,7 @@ At every turn, Adam expresses his thoughts in the native language of his heart, 
 
 But the moment he tries to explain his internal conflict, or even the fact that he has one, *everyone* gets confused. Not a single soul in the movie understands him when he poses the questions that are internally posed to him, or when he even hints at who is posing them to him. To them, it's as if he's had a stroke and is suddenly suffering aphasia. Or rather, it's as if he has suddenly revealed to them a terrifying side of his identity, one which puts their own identity in danger, so that they must end the conversation and flee to psychological safety.
 
-## Internal conflict
+### Internal conflict
 
 > "There are things that have not yet matured. You are still really on the other side. But something is pulling you over. \[...\] But I am afraid that you will go blind. When you are deprived of your music, and this does not mature, it will be very dark. I do not know how long that darkness will last."
 
@@ -231,7 +233,7 @@ The movie visualizes that tension increasing over time, as Adam tries to rush hi
 
 As an aside, a Catholic deacon named Steven D. Greydanus has written an article about this film, where he states that Adam suffers from schizophrenia, as if it were a fact. Other articles have made this same claim, and they all seem to have gotten the idea from him. But there is no good reason for this strange armchair diagnosis. First, Adam's self-dialogue is obviously a theatrical device similar to an apostrophe, allowing Adam to engage his conflict verbally for the audience's sake. In the original play, the other character he spoke to and spoke for was named *Reason*, further shutting down that bizarre diagnosis. And finally, Catholics *should* easily be able to identify this *Reason* character as the devil trying to dissuade Adam from helping the poor. That said, Adam *does* have a mental breakdown due to rushing through his discernment process, but which he quickly recovers from.
 
-## Helping others
+### Helping others
 
 > Did what just happened here not teach you anything? What happened was symbolic. There's a great mass of people that wants to have, it simply wants to take. What will you do if it needs more? Let's count on that force of anger. Let's assume that by that force of anger, they're able to lift themselves up, and take possession of many goods. Man's poverty is deeper than the resources of *all* those goods you are talking about. All those goods man can aspire to by the force of his anger.
 
@@ -239,11 +241,11 @@ The most fundamental question of human social experience is how to relate to oth
 
 Yet the question still remains of what to do to help the poor and needy. Today, art no longer seems to serve the same purpose, of uplifting the soul to noble and higher purposes, as this movie does for me. Having talked with many young artists, I am convinced that art today is merely *selfish*: the artist simply wants to create art, and chases that incessant urge. If he gets paid for it, all the better. But it has little to do with others. This reminds me of Max in this film: an artist who admits his art is divorced from its audience, and not obligated to satisfy them at all, except insofar as they pay to see it.
 
-## Death and Conflagration
+### Death and Conflagration
 
 As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautiful. Neither the movie nor the wikipedia article do his art any justice. I had to hunt around to find the more beautiful things he painted. And one of my favorite art pieces (of all time) is *Death and Conflagration*, the center part of a triptych, which shows what seems to be a cloaked skeleton on a horse, holding a lit torch, blowing fire and trailing smoke, forming a pursuing dragon. Not only is it aesthetically breathtaking to me, but it reminds me of the fleeting nature of this reality, and of our own comfortable lives.
 
-# Are soul mates real?
+## Are soul mates real?
 
 *12/22/2025*
 
@@ -287,7 +289,7 @@ It's interesting that there were more than twice as many yes's than no's, though
 
 Some people said you have to grow with each other and work towards becoming soul mates, but that you can. This is my answer now. I think you have to find someone who you're very compatible with, someone you initially vibe with strongly, and then you have to grow together and work towards making a perfect relationship together.
 
-# Are you ever anxious?
+## Are you ever anxious?
 
 *1/4/2026*
 
@@ -295,13 +297,13 @@ Some people said you have to grow with each other and work towards becoming soul
 > 
 > 	*Good Luck, Have Fun, Don't Die*
 
-## The results
+### The results
 
 I am very surprised by the results. I only gave four answers, Never, Rarely, Usually, and Always. I did not expect this distribution! I thought most people would be spread between Never and Rarely, but Rarely and Always were tied for second, and Usually won!
 
 But I wonder how much people were exaggerating. I wonder if they just wanted to feel heard, to have their anxiety recognized, so they emphasized the *existence* of their anxiety.
 
-## Bonus Question
+### Bonus Question
 
 I added a bonus question of how you solve being anxious, to anyone who wanted to answer it. These are their conversational answers.
 
@@ -323,7 +325,7 @@ An old woman asked if I ever asked anyone why they are anxious. When I asked her
 
 One thing she said that stuck out to me is that most people have a sense that God is watching them but not that God loves them. This gives us a sense of fear of judgment, a constant anxiety. In my experience this is all too true. And it makes sense theologically, since that's the point of this life, is to be tested and see whether we will do good trusting that God loves us while knowing that he judges us. I am glad I met her.
 
-## Where today's idea came from
+### Where today's idea came from
 
 This morning, as I was sitting at Panera, I suddenly had strong anxiety. It gave me the idea for today's survey, as I wanted to know how many other people felt the same way.
 
@@ -331,13 +333,13 @@ Anxiety is something I have often struggled with, and so it's something I've tho
 
 It seems that anxiety is really just fear. We're afraid of certain things. Some people's answers today helped distinguish the types of anxiety we have. We're anxious about finances, or relationships, or we have social anxiety, or just general anxiety.
 
-## Strange thrift find
+### Strange thrift find
 
 Perhaps it's relevant to share a rather strange thrift find from a few weeks ago. I found a diary or journal that was mostly empty. But the first maybe 3 pages were filled with diary entries from 2015, about an anonymous person who was struggling with heroin addiction and recovery, possibly as part of rehab. The last entry was just a reminder not to miss a 10:30 am appointment.
 
 I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it.
 
-# Why I avoid becoming famous
+## Why I avoid becoming famous
 
 *1/7/2026*
 
@@ -357,7 +359,7 @@ Another downside to fame that I only recently realized is that people recognize 
 
 So overall, this guilt of not remembering people is very seriously making me reconsider doing signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
 
-# The role of pain in art and creation
+## The role of pain in art and creation
 
 *1/8/2026*
 
@@ -393,7 +395,7 @@ If this is true, then it can be applied to all forms of art just as well. The pa
 
 Dulling the pain through alcohol or drugs diminishes its effect. This is why Mary didn't say "we have no wine" but "they have no wine." She did not drink any wine herself. Neither did Joseph. Art, or any creation, is most efficacious when it is carved out of pain.
 
-# How alone do you feel?
+## How alone do you feel?
 
 *1/12/2026*
 
@@ -403,7 +405,7 @@ Dulling the pain through alcohol or drugs diminishes its effect. This is why Mar
 >
 > *Fight Club*
 
-## The results
+### The results
 
 I'm writing this the next morning, and I wasn't paying very great attention yesterday. I was not really in the mood to do the survey, honestly.
 
@@ -413,13 +415,13 @@ As usual, I didn't ask many people to do the survey. I would just stand there, a
 
 This is the first survey where I used a pencil to try and space the letters properly. I didn't use a ruler though, I just eyeballed it, so it still turned out a bit weird. But it seemed better proportioned than before! Ruler next week.
 
-## Second time
+### Second time
 
 This is actually a repeat of one of my very first surveys, back in mid October. Here's the original:
 
 The proportions are different this time. I'm guessing it's because I've gotten better at surveys, and got more answers.
 
-## The interactions
+### The interactions
 
 I didn't write any of the interactions down immediately afterwards like I did before. Partly because it was so cold that my fingers were barely working. Also, two weeks ago, a group of three gang members tried to steal my phone. And last week, someone stole my joke sign and ran off.
 
@@ -445,7 +447,7 @@ One young woman, who was very friendly, began to ask me about my answer and why.
 
 That's all I remember off the top of my head.
 
-## Epilogue
+### Epilogue
 
 After the train ride home, after I got off the train, while I was listening to Around the Bay by Department of Eagles, waiting for the train to leave so I could get in my car, someone tapped me on the shoulder.
 
@@ -455,7 +457,7 @@ It seems to me that, if you like any music, it says something about your persona
 
 *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 
-# Discussing the loneliness epidemic
+## Discussing the loneliness epidemic
 
 > "It's a lonely life, isn't it?"
 > 
@@ -479,7 +481,7 @@ So maybe I'll just stick to the surveys from now on. Or host the discussions in 
 
 Oh well. You live and you learn. I'm such a slow learner.
 
-# Does the world need you?
+## Does the world need you?
 
 *2/9/2026*
 
@@ -489,7 +491,7 @@ Oh well. You live and you learn. I'm such a slow learner.
 
 Surveys are back! The weather is finally permitting again! This week's question was about whether we are needed.
 
-## The results
+### The results
 
 Why cardboard this time, you ask? I already lit my cigar and couldn't go into Blick to buy poster board. So I asked some people I recognized if they would and I'd venmo them, and one of them said she had cardboard and offered to bring it to me. It was just big enough, too!
 
@@ -499,7 +501,7 @@ Originally it was more evenly tied, for maybe the first 30 votes on each side.
 
 But then the Yes's really took off and won in a landslide. I'm surprised how many people said yes! I would have thought it would be more evenly split.
 
-## The answers
+### The answers
 
 I could not take notes yesterday because my fingers were too cold to function. And this is being written a day later. So we'll have to make do.
 
@@ -525,7 +527,7 @@ A good half dozen people said that the world needs *me*, because of the signs th
 
 Some of them asked what my answer is, and I told them that I put down a Yes, but only because people like my signs.
 
-## The topic
+### The topic
 
 I honestly don't remember how I came up with the topic, except that, in general, I feel like the world doesn't need me, and I wonder why God is keeping me around as long as he is, and I was thinking about this yesterday during Mass and Confession, and it occurred to me that we don't always see the value we contribute, and sometimes we don't contribute any value *yet*, but we have the *potential* to.
 
@@ -537,7 +539,7 @@ That's also my answer to the theological question that I've never heard a satisf
 
 Because *everyone* is unique. *Every single person* has value that *only they* can give to the world. I'm fully convinced of it.
 
-# Do you feel worthy of respect?
+## Do you feel worthy of respect?
 
 *2/15/2026*
 
@@ -545,7 +547,7 @@ Because *everyone* is unique. *Every single person* has value that *only they* c
 > 
 > 	GLaDOS, *Portal*
 
-## The results
+### The results
 
 Rough counts:
 
@@ -561,7 +563,7 @@ I'm surprised honestly. I thought more people would put sometimes. Many people w
 
 A few people seemed willing to have discussions but I didn't ask why too many times this time. In large part because I had a cold and felt low energy and was having a fair amount of trouble thinking. Even as I write this on the train ride back, I'm feel really tired and having a hard time remembering much. So we'll have to make do.
 
-## The discussions
+### The discussions
 
 Five people put never. I only remember three. The first was a middle aged man who look like he had a hard life and made a lot of mistakes and was still dealing with the consequences of them. One was an unremarkable middle aged woman who was well dressed and seemed fairly ordinary, who I expected to put always or usually. One was a black teenage boy full of vitality who was with his friends.
 
@@ -587,7 +589,7 @@ Another young man I met last week, who I showed the song Sol and Luna by Joep Be
 
 Afterwards, as I was posting the blog at McDonald's, I saw an acquaintance and asked his thoughts. He said "sometimes" and said it's because at work he puts in a good effort, and with relationships too, but he said "sometimes I have my head up my ass."
 
-## My thoughts
+### My thoughts
 
 I agree that everyone is worthy of a basic level of respect just for being human. But I do think that every type of relationship requires an equal exchange of value for it to be mutual, at least over time. I think if a person doesn't see the value they have to offer others, they will not be able to offer it, or at least they won't be able to recognize when they have offered it, and so they will have a difficult time forming and maintaining healthy relationships of all types, whether in business or friendships or romance or family or anything. It seems to be important to recognize what we bring to the table, not in the sense of being overconfidently or arrogant, but simply seeing the situation in truth.
 
@@ -595,7 +597,7 @@ I do agree that moral flaws decrease the overall net value we give to society. I
 
 Another thing I noticed is that who I surround myself with does affect how worthy of respect I feel. (I think one person mentioned this, but I definitely forgot anything they said about it.) When I'm with people who I perceive to have more moral faults than me, or I remember more moral faults of theirs than mine, it definitely creates a confidence boost, perhaps disproportionately and undeservedly.
 
-# Drawings
+## Drawings
 
 *2/15/2026*
 
@@ -609,7 +611,7 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 
 *Update December 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
 
-# Should women ask men out?
+## Should women ask men out?
 
 *3/2/2026*
 
@@ -623,11 +625,11 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 > 
 > Zach: "Yeah."
 
-## Two sides
+### Two sides
 
 The first side got filled up fast, because the first people to take it were very, very high on weed, and had no idea what a tally was, so they added checkmarks, and everyone after them also did, which filled up the board way too quickly. So I took a break shortly after noon, and came back and redid the survey on the other side.
 
-## Flawed question
+### Flawed question
 
 Two problems with this one.
 
@@ -635,7 +637,7 @@ First, the wording was too ambiguous. I wanted an option that meant "men should 
 
 Second, the wording was inconsistent in the redo. There's a big difference between "should" and "can".
 
-## Results
+### Results
 
 *Answer*	*Votes*  
 No!		32  
@@ -652,7 +654,7 @@ That's actually fairly surprising, to have such a low ratio, considering Chicago
 
 Also, near the beginning of the second version, someone added "I'm gay" and a few people put themselves. Some people accidentally added to it when they meant "ideal!"
 
-## Demographics
+### Demographics
 
 Most of the people who put "no" and "not ideal" were young people, which was very surprising. A few were middle aged. You'd think younger people would be more progressive, and older people would be more traditional.
 
@@ -666,7 +668,7 @@ I took this note after the survey but don't remember what it means: "More men th
 
 It seems that older people are generally more liberal, and younger people are generally more progressive!
 
-## Conversations
+### Conversations
 
 There weren't that many conversations.
 
@@ -680,7 +682,7 @@ One young man who I think identifies as gay and is usually dressed very effemina
 
 One person said it's the man's job to lead in a relationship.
 
-## "What is masculinity?"
+### "What is masculinity?"
 
 I actually did this survey on Saturday instead of Sunday like I usually do. After talking to some priests, I agree with them that surveys are too much work for Sunday, and I'm not getting the rest that my soul needs that day.
 
@@ -692,7 +694,7 @@ But besides that, it was such a boring day, and I have no one in my life to talk
 
 I got only two answers from people who I've talked to before. The first was that its entirely a social construct, and that it's pushed on boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are.
 
-## Future surveys?
+### Future surveys?
 
 I am very seriously considering stopping my surveys altogether, and just finishing my book with what I have so far, for a few reasons.
 
@@ -704,11 +706,11 @@ Third, there is an unfortunate bias to my surveys. When I picked the spot to do 
 
 Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. Overall, my life has been a net negative. I've not been a good person for most of my life, if ever. My surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified a little is that people have told me they appreciate them.
 
-## Bonus content
+### Bonus content
 
 There is a piano piece I have loved for ten years now, so two years ago I bought a piano and learned it. I recently recorded me playing it, and put it on my YouTube channel.
 
-# Rate yourself
+## Rate yourself
 
 *3/7/2026*
 
@@ -716,13 +718,13 @@ There is a piano piece I have loved for ten years now, so two years ago I bought
 > 
 > 	Matan Even interviewing Steiny (Leonardo DiCaprio's doppelganger)
 
-## The question
+### The question
 
 Originally, I wanted to do a survey on self-esteem. The goal was to figure out what people think of themselves and how they see themselves.
 
 But then the plot idea came to me, and it just seemed to have so much more potential, even if it might be a bit flawed, so I just ran with it.
 
-## The results
+### The results
 
 The two blue dots near 0,0 are from the first person who participated. He seemed pretty high and was about to draw a line. I had to stop him and explain to him to put a dot which he put at 10,10.
 
@@ -760,7 +762,7 @@ Several people noted that most people who took it were very confident. I think t
 
 A few times, some groups of young women took turns, and each time, their friends said they should put a higher mark. One time, a group of men went up, and they teased each guy that he should put a lower mark.
 
-## Sunday
+### Sunday
 
 Previously I did my serious surveys on Sundays and random shenanigans on Saturdays.
 
@@ -792,13 +794,13 @@ During that time I meant to go to Confession and Mass, which was an hour walk aw
 
 While I did the Survey outside the Catholic Church, I saw a young woman I'd seen at Mass once or twice before. She was one of the very few people who approached me to do the survey, and seems like a good Catholic woman. I wonder if anyone would be willing to fall in love with a man who has only a few months left, and therefore not enough time to marry and start a family, yet is also unwilling to sin. After all, Mary and Joseph were deeply in love for thirty years of marriage while both remaining lifelong virgins. Maybe a very good woman might. But how can you even ask that of someone? It's too much to ask.
 
-## Next Weekend
+### Next Weekend
 
 It'll probably be too cold to do one next week.
 
 And I'm getting more tired each week.
 
-# Collaborative Art
+## Collaborative Art
 
 *3/16/2026*
 
@@ -846,7 +848,7 @@ So I tore the thing down and bought a new canvas. This time I used fewer words h
 
 Then an art student drew the entire portrait himself using only 3 strokes. Clearly my 3 strokes rule was too lenient.
 
-## Lessons learned
+### Lessons learned
 
 First, only certain types of people like to do social experiments, and only when in the mood to be somewhat lighthearted.
 
@@ -864,7 +866,7 @@ I feel like the subject I chose, "an imaginary woman's close-up" was too limitin
 
 Finally, I felt like the canvas was too small. This is just a gut feeling. I can't think of any concrete issues with this one, which was about 3x2 feet.
 
-## Second Try
+### Second Try
 
 I'll probably do this again next Sunday, but I have a few ideas of how to do it better.
 
@@ -889,7 +891,7 @@ This is what I'm thinking so far:
 > \----------------------------------  
 > Social Experiment, until 6pm
 
-## Bonus content: Catholic Survey
+### Bonus content: Catholic Survey
 
 Like last week, I again did a survey in front of St. Peter's, the Catholic Church of the loop, before and after Mass. (I made a mistake in the subtitle, and improvised to try to fix it. My book is *partly* about Catholic men, women, and love.)
 
@@ -921,7 +923,7 @@ Later, he came out again, and I tried to get his attention several times, which 
 
 Next week, I want to do another survey, but I am very concerned that the one security guard would actually call the police, and even though I'm not breaking any laws as far as I'm aware of, I'm definitely not a lawyer, and I'm not willing to die on this particular hill. At least not in this way, and not so soon. I have a book to finish.
 
-# Ad Hoc Art Exhibit
+## Ad Hoc Art Exhibit
 
 *3/19/2026*
 
@@ -967,7 +969,7 @@ I almost added \#4 as "Significance of the Creator" meaning, for example, if you
 
 What do you think? What gives art its value? How do you know how to price your art? How do you decide what to pay for art?
 
-# Future Ideas
+## Future Ideas
 
 *3/20/2026*
 
@@ -977,7 +979,7 @@ What do you think? What gives art its value? How do you know how to price your a
 
 These are some ideas I wrote down late last year.
 
-## Social Experiments
+### Social Experiments
 
 - Upvote/downvote, but physically somehow
 - Aura farming sign; did this already
@@ -989,12 +991,12 @@ These are some ideas I wrote down late last year.
 - Do improv with me; too similar to Terrible Advice
 - Trade weird hats; I have a new weird hat, too!
 
-## Surveys
+### Surveys
 
 - Do you feel fulfilled?
 - Is your job ethical?
 
-## Discussions
+### Discussions
 
 These can't be surveys because they're too open ended.
 
@@ -1008,7 +1010,7 @@ These can't be surveys because they're too open ended.
 - How do you fall in love?
 - Can romantic love be celibate?
 
-## Grind
+### Grind
 
 These are services I sell for anywhere from $1 to $3. This helps me afford signs, markers, and cigars. It's also fun for me, and brings joy and laughter to some people.
 
@@ -1022,7 +1024,7 @@ These are services I sell for anywhere from $1 to $3. This helps me afford signs
 - Snowballs for sale / $1
 - Terrible advice / $3
 
-## Help Sign Guy Find Love
+### Help Sign Guy Find Love
 
 This section is based on another section that I found in my notes, a whole note in and of itself.
 
@@ -1070,7 +1072,7 @@ I met someone on Thursday who does street art like me, and checks off some of th
 
 Maybe I'll do this sign today.
 
-# Looking for my Soulmate
+## Looking for my Soulmate
 
 *3/21/2026*
 
@@ -1082,13 +1084,13 @@ Maybe I'll do this sign today.
 
 Today I wanted to see what would happen if I put out an advertisement for my soulmate. I had no idea what to expect, except that I almost definitely would not find her today.
 
-## Prelude
+### Prelude
 
 Before I did the sign, I was smoking a cigar, thinking up what sign to do today. A woman who was probably on crack and ranting to no one in particular came up and after a minute asked me for a light for her cigarette. She saw my wool brimmed black hat hanging next to me and asked if she could trade hats. I said I wanted to give it to a friend. After a minute I said she could try it on. She did and I told her it's so perfect on her that she has to keep it now. She gave me her hat in return. She left a little while afterwards and thanked me again.
 
 Then I saw a young man I know, a student and painter and aspiring comic and graphic novel illustrator. We talked about the potential for this sign and he suggested that my requirements were not good. He said I shouldn't try to change people, and I shouldn't focus on their past. I thought a lot about that.
 
-## The experiment
+### The experiment
 
 I started late. About 3pm. Ended at 6pm.
 
@@ -1114,7 +1116,7 @@ A good number of people looked at me like I'm an idiot. They might be right.
 
 I kept the sign. Not sure what to do with it. Maybe use it again some day.
 
-## The meaning
+### The meaning
 
 I tried to get across a few points about my dream girl as concisely as I could. Hence the short lines.
 
@@ -1132,7 +1134,7 @@ If I ever do find her, I imagine it will be fate. I will come across her and eve
 
 But one thing I think I learned is that I have to be the one to look for her. I have to meet more people. If she approaches me then it's not fate. She can come across me and pass me by. But I have to be the one to initiate the invitation into my life.
 
-# Do you feel loved?
+## Do you feel loved?
 
 *3/22/2026*
 
@@ -1140,13 +1142,13 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 > 
 > Marla Singer, *Fight Club*
 
-## Prologue
+### Prologue
 
 The sign was originally going to be "do you *feel* like God loves you?" Because I rarely do, and I was going to do it outside St. Peter's again. The only time I *feel* like he does is when I'm first waking up in the morning under warm, soft, cozy blankets and my mind is blank. I did do this survey outside St. Peter's but I made it more generic in case I wanted to do it elsewhere.
 
 One or two priests have said I shouldn't work on Sundays and should find something else to do, like a hobby or helping at a soup kitchen, but I think this counts as one of the seven spiritual works of mercy, which are allowed today.
 
-## Results
+### Results
 
 Rough tally counts:
 
@@ -1183,7 +1185,7 @@ A large Ukrainian or something man came by and did his answer and asked for my a
 
 I saw another young couple that I had met before and they remembered me but I don't remember our conversation, only that I met them before, and only because the girl's eyes were so locked in and so big and so round and so doey. The couple were also probably high as frick though because they said they feel loved by the sun and the moon who look after them from above or something. I'm not doing justice to how little what they said made sense. She stared at me silently with blank, happy eyes for *so long* bro, literally.
 
-## Events
+### Events
 
 One of my close acquaintances stopped by but was running late for something. She said "are you good?" and her question threw me off, because usually people only ask that when something is wrong, and I wasn't aware of giving off any such vibe. I asked her what she meant and she clarified asking if I'm okay, and I said "never, but you're running late." So she left, and I forgot to ask if she watched that movie yesterday that she said she was going to and which I recommend to people. I doubt it, but it doesn't matter.
 
@@ -1199,7 +1201,7 @@ Around 6pm this guy who was 4 inches taller than me came over and asked if my si
 
 Just as I was saying goodbye to a close acquaintance, an alarm went off in the Zara building and a couple firetrucks pulled up, and more emergency vehicles too, and blocked an area off with tape. I didn't find out what's going on, I went into Panera to warm up.
 
-## Professional Ragebaiter
+### Professional Ragebaiter
 
 I rarely get pissed off by anything or anyone while doing my signs, even when gang bangers tried to rob me or drug dealers tried to scare me away because I'm making their beggar customers lose out on drug money.
 
@@ -1221,7 +1223,7 @@ This was different. To this man, I wasn't even worth him paying the *slightest* 
 
 The only way I could excuse him is if he barely speaks English and can't read any English, which is entirely possible, though I didn't discern any obvious accent.
 
-## Epilogue
+### Epilogue
 
 At the end, as I was leaving, I saw one of my close acquaintances, who invited me to hang out with him and his friends, but it was not possible due to circumstances. We shook hands as we said goodbye, and his handshake felt far more meaningful than that one hug.
 
@@ -1233,7 +1235,7 @@ I know a few people who care about me, and seemingly not for any selfish reasons
 
 My tentative plan next week is to do "Do you feel worthy of love?" I wonder what makes a person feel that way or not. This time I'll add "bonus question: why?" like I planned to do this week but didn't.
 
-# When I'm happy
+## When I'm happy
 
 *3/27/2026*
 
@@ -1283,7 +1285,7 @@ It lines up with a verse that just came to mind, "we love because he first loved
 
 Don't get me wrong. None of what I'm saying implies anything creepy. I have thoughts like this all the time, about people on the train, at restaurants, people I see walking down the street, or even my friends, and these thoughts go as quickly as they come, and I forget about people as quickly as anyone else, unless they become a part of my life. I am just comfortable enough in my own innocent intentions to be vulnerable about my deepest thoughts here, especially knowing damn well nobody reads this thing.
 
-# Do you feel worthy of love?
+## Do you feel worthy of love?
 
 *3/28/2026*
 
@@ -1291,7 +1293,7 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 > 
 > 	*Donnie Darko*
 
-## Saturday
+### Saturday
 
 I'm gonna be honest. I barely remember anything of what happened during this survey. I didn't take any notes Saturday night, and all day my mind was extremely foggy.
 
@@ -1321,7 +1323,7 @@ One group of young men or teenage boys answered, and asked my answer, and I said
 
 Besides that, I don't remember *anything* about the demographics or answers or conversations. Sorry guys.
 
-## Sunday morning
+### Sunday morning
 
 This morning (Sunday), I used the same exact survey outside St. Peter's after Mass. I want to start doing my surveys over there too since I'm Catholic and to mix things up a bit. And since I was reusing a mostly finished survey, it hopefully gave those people more confidence to try the survey.
 
@@ -1329,7 +1331,7 @@ The homeless guy I've met a few times answered me with Sometimes, and said peopl
 
 Two Catholics put Never. There were two more answers that I didn't pay enough attention to.
 
-## Thoughts
+### Thoughts
 
 Today was the first time *nobody* could articulate *why* they felt this way. Which means I finally found a universally thought provoking question!
 
@@ -1351,7 +1353,7 @@ Moral faults may be the answer to that last question. Whenever I'm being an assh
 
 It doesn't help that bad people tend to encourage such toxic thoughts. But knowing that God forgives me in Confession, and that I've healed of those faults, gives me confidence to ignore the haters, keep doing good, and open myself up to friendship and love from others.
 
-# Do you like my surveys?
+## Do you like my surveys?
 
 *3/29/2026*
 
@@ -1359,7 +1361,7 @@ It doesn't help that bad people tend to encourage such toxic thoughts. But knowi
 > 
 > 	*Rick and Morty*
 
-## Prologue
+### Prologue
 
 I used my same sign from yesterday, but the back of it, because I don't like shopping on Sundays, and because it helps cut costs.
 
@@ -1369,7 +1371,7 @@ So I went with the idea I had a couple times earlier today, which was to gauge h
 
 I didn't like how I worded it. It felt too wordy. I should have put Yes, Some, No, and What? I got carried away.
 
-## Results
+### Results
 
 The final tallies. Read below for discrepancies.
 
@@ -1421,7 +1423,7 @@ One young woman who did the survey passed me again later and saw the Please Stop
 
 Near the end, I gave some art students my business card, telling them I tried my hand at graphic design, and they gave it the art student verbal stamp of approval, saying I should go to art school! I wonder what they'd think of my first book, and all the design decisions I made throughout it. I paid attention to every single ounce of detail possible when making that book in Adobe InDesign. (I don't even own a single copy of my book anymore lol, can you believe it?)
 
-## Politics???
+### Politics???
 
 Three young men came up and asked what I thought of Palestine, and I said I'm apolitical. They said by paying taxes I'm supporting genocide. Two of them said they were Jewish. I said I pay taxes to avoid going to jail and it's not really up to me what happens to the taxes. At first they were somewhat confrontational, but after they asked about my surveys and I explained what they were like, one of them tallied yes, and they kind of changed tone.
 
@@ -1435,7 +1437,7 @@ I genuinely wasn't afraid of him because I believe in divine plot armor. If we t
 
 Later he came back and asked what I thought about gaza and I said I didn't know anything about it and that I don't watch the news. He asked if I never see it on Facebook or TikTok and I said I don't have those. As he was leaving I gave him my business card. Maybe he's reading this.
 
-## Epilogue
+### Epilogue
 
 Overall I think this survey was kind of a success. Because men go by results and women by praise, I felt in retrospect that it was too feminine. I already know that people love my signs because I get hundreds of votes every day just by standing still and silently holding a sign and a marker. The proof is in the eating of the pudding as they say.
 
@@ -1443,7 +1445,7 @@ That said, it was a bit of a confidence boost. It made me feel appreciated, whic
 
 This survey also had the effect of introducing many people to my signs and the idea of them, letting them know I have a website for them and the kind of topics I do. It sort of worked out as a form of advertising. Not that I should be working on Sunday, and I definitely wasn't trying to use it as a form of advertising, but it was nice to spend my restful Sunday smoking a cigar, and also feel appreciated by a little community that we accidentally built together I guess.
 
-# My favorite film
+## My favorite film
 
 *4/5/2026*
 
@@ -1453,7 +1455,7 @@ This survey also had the effect of introducing many people to my signs and the i
 
 This movie is why I started smoking cigars, about 5 or 6 years ago. It's the only vice that will have to be pried from my cold dead hands. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
 
-## Prelude
+### Prelude
 
 Blick was closed, so I almost didn't do a survey today. But I found one of my old surveys, by the cardboards! It was the "do you *feel* loved?" survey, so I took it to St. Peter's and got a few answers there. Someone coming out of Mass recognized me from my State St surveys! That was cool.
 
@@ -1461,7 +1463,7 @@ In general, Catholics coming out of Mass don't seem to look up at my surveys. Th
 
 Then I came over to the State St. spot, put posterboard down blank side up, and began thinking. But before long, a young man I know came over, and we talked about all sorts of things, including a few Catholic saints who have lived very unusual lives. One of them was Adam Chmielowski, the subject of my favorite movie for the last few years.
 
-## Prologue
+### Prologue
 
 After he left, I stared at my poster for a while, imagining ideas. I wasn't in the mood to do any religious topics, even though it was easter. And the movie Our God's Brother (1997) had just been on my mind. So I had the idea to "advertise" it to people I've met out there. It seems like a providential coincidence that there happened to be an art school nearby, and my favorite movie for the past 5 or 6 years has been hugely about the nature and purpose of art.
 
@@ -1471,7 +1473,7 @@ I went through like 5 different iterations in my head, trying to get as much inf
 
 Eventually I chose the Polish name for my survey, but I think that *may* have been a mistake, because it will probably make it *much* harder for people to find than needed. But I still think it was not a mistake, because putting Our God's Brother would have *definitely* made every single eye roll, and nobody consider watching it.
 
-## Results
+### Results
 
 There were no Yes answers, as expected. But one person added a third No category.
 
@@ -1487,7 +1489,7 @@ Early on, two young guys wanted to a do a selfie with me, and I instinctively mo
 
 Overall, no, people have not seen my favorite movie, which was expected. This is a good thing, though! It means I get to be the one who first introduces them to this movie!
 
-## Events
+### Events
 
 It was all relatively uneventful, since I started around 2pm and ended at 6pm, so I only did 4 hours today. And also because it was an extremely niche survey.
 
@@ -1495,13 +1497,13 @@ One homeless woman came up and asked why I do these surveys. While I was answeri
 
 Someone knew Polish and understood the sign! Then he said something back to me in Polish as he walked away, and I couldn't respond. I'm such a fraud lol.
 
-## Epilogue
+### Epilogue
 
 On the train, I looked it as "Our God's Brother full version" and found it right away. Then I looked it up as "Brat Naszego Boga full versio" and found a Polish dub. Hopefully people figure it out.
 
 Rewatching it was enthralling to me. It's been a few months, maybe 5 or so, since I last watched it. The dialogue is so dense, yet so comprehensive and full of philosophical imagery. I forgot just how very much of it is related directly to art, at least the first two acts must be.
 
-# Is romance dead?
+## Is romance dead?
 
 *5/1/2026*
 
@@ -1513,7 +1515,7 @@ Surveys are back, and so am I! Did you miss me?
 
 I'm writing this the next morning, and it was too cold to take notes (when is spring gonna get here???), so I might be forgetting some things.
 
-## Results
+### Results
 
 *Answer*		   *Votes*  
 Yes			   26  
@@ -1526,7 +1528,7 @@ I actually counted them this time!
 
 I started late so I ended late also, which I think affected the results. Early on, it was actually *very* imbalanced, with a mountain of Yes's, and only 3 No's. But as the night went on, a more people put Yes than No.
 
-## Song of the Day
+### Song of the Day
 
 I've been wanting to put a Song of the Day for a while, because I think music is the main way a culture speaks its heart.
 
@@ -1534,7 +1536,7 @@ I've been wanting to put a Song of the Day for a while, because I think music is
 
 Stinkfist by Tool makes me wonder if Romance is dying or dead.
 
-## Conversations
+### Conversations
 
 One woman said she would put Hell Yeah if it was an answer.
 
@@ -1560,13 +1562,13 @@ Someone drew a cat. She drew a cat in a previous survey. It seems she's the offi
 
 One drunk guy put "GAYS NO" and clarified to me that "for the gays, romance isn't dead." That would have been *sooo misledaing and distracting* to my survey, so I had to cross it off. Ugh.
 
-## My thoughts
+### My thoughts
 
 Some people asked me whether I think romance is dead or not. I hadn't thought about it much. The survey idea came to me, and I just ran with it.
 
 I guess I agree that the meaning of romance is subjective, and if there are people trying to keep romance alive, then I suppose technically it's not dead.
 
-# Do you feel fulfilled?
+## Do you feel fulfilled?
 
 *5/2/2026*
 
@@ -1574,7 +1576,7 @@ I guess I agree that the meaning of romance is subjective, and if there are peop
 > 
 > 	Andre, *My Dinner with Andre*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 No		23	18%  
@@ -1586,7 +1588,7 @@ No graffiti today, surprising! Nor any cat faces, or anything odd! Except one ou
 
 The song of the day is (I can't get no) Satisfaction, by Cat Power. I like this cover version better than the original. (To be fair though, I was never a big fan of the original.) It's not entirely related, I just like the song and wanted to share it. But it's kinda related I guess.
 
-## Conversations
+### Conversations
 
 I was mostly able to take notes this time, since it wasn't too cold! On the flip side, they were fairly useless notes, since I trusted too much in my memory. So we'll have to make do.
 
@@ -1642,7 +1644,7 @@ Someone noted that the tallies got cleaner and more organized, the further towar
 
 One group of Protestants came up and we talked for a bit, and then I turned into an asshole toward them for reasons I can no longer justify. Joshua and the others, if you're reading this, I'm sorry.
 
-## Conclusions
+### Conclusions
 
 I was looking through my old notes for future survey ideas, and this one was the top contender. So I don't remember what inspired it, except that in general I haven't been feeling fulfilled over the winter.
 
@@ -1654,7 +1656,7 @@ But as long as the human heart has a goal to work toward, something it desires a
 
 Or maybe not, I don't know. I'm just guessing. What do you think?
 
-# Do you feel hopeless?
+## Do you feel hopeless?
 
 *5/3/2026*
 
@@ -1664,7 +1666,7 @@ Or maybe not, I don't know. I'm just guessing. What do you think?
 
 Ignore the song of the day on the sign. It was a mistake putting it there. I was just trying to be silly so I put a silly song on there. But then I realized this meme song won't hit the same today as it did 11 years ago. So it will just confuse people. And then I felt bad, like I had deceived people. So just ignore the song.
 
-## Prologue
+### Prologue
 
 After I woke up, I went to Planet Fitness, but wasn't able to work out as hard for some reason. Then I went to Mass, and I kept finding my eyes closing all by themselves, and hard to reopen.
 
@@ -1672,13 +1674,13 @@ Around noon, I went to do my survey, but couldn't think of a topic. So I bought 
 
 So I thought of how I was feeling, and why I felt so low energy compared to the day before. And it hit me: I was feeling *hopeless* for some reason. And I realized it was because I feel so irreparably incompetent. And that this *incompetencia sin parangón* continually stands in the way of my happiness. And that feeling was growing stronger throughout the day. So I chose this topic on feeling hopeless.
 
-## First try
+### First try
 
 Initially, I put all this:
 
 But after an hour, it had almost no results or interactions. I think it was just too busy, too many words to read. So I flipped it over and started fresh with just Yes and No.
 
-## Results
+### Results
 
 *Answer*		   \#	%  
 No			   75	65%  
@@ -1690,7 +1692,7 @@ With Jesus Christ No	   1	1%
 
 Overall, about 2/3 feel generally hopeful, and 1/3 of people feel hopeless at least sometimes. As I'm writing this, it occurs to me that that's the same number of angels (one third) that fell from heaven. What a neat coincidence.
 
-## Conversations
+### Conversations
 
 I was feeling so sleepy all day that I had to take several long breaks, so I think it goes without saying that I don't remember much of the day either. I'll do my best to recall it right now.
 
@@ -1708,7 +1710,7 @@ Someone came up to me near the end of my survey, someone who had just done my su
 
 If anyone remembers their answer and I didn't write it here, please put it in the comments for everyone else! If I remember any more, I'll add them to the comments, too.
 
-## Epilogue
+### Epilogue
 
 As I was writing this article for the survey, it occurred to me that *I just have a cold.* That's why I was so tired all day, and felt so low energy. And like I told someone who asked me for my answer, whenever I'm tired or sick, I get emotional, which I think is somewhat common.
 
@@ -1716,7 +1718,7 @@ It's good to recognize that our emotions are just that: emotions. We don't have 
 
 And so I think I'll hit the gym bright and early tomorrow morning after a good night's sleep.
 
-# Do you like you?
+## Do you like you?
 
 *5/10/2026*
 
@@ -1730,7 +1732,7 @@ So I just dropped the survey on the ground, walked about 30 feet away slowly, an
 
 Anyway, above is the survey I did last Friday. I don't remember any of the conversations.
 
-# Where did you meet your romantic partner?
+## Where did you meet your romantic partner?
 
 *5/17/2026*
 
@@ -1738,11 +1740,11 @@ Anyway, above is the survey I did last Friday. I don't remember any of the conve
 > 
 > Tyler Durden, *Fight Club*
 
-## Song of the day
+### Song of the day
 
 The Book of Love by Peter Gabriel
 
-## The results
+### The results
 
 In order from most popular to least:
 
@@ -1778,7 +1780,7 @@ Among Public/Other, some specific answers given were:
 
 Someone who put app said "embarrassing, I know."
 
-## Takwaways
+### Takwaways
 
 You can meet a romantic partner anywhere.
 
@@ -1792,11 +1794,11 @@ Mutuals are a great way to meet someone. Try hanging out with tangent friend gro
 
 Dating apps seem to have a stigma, but should they?
 
-## Next week
+### Next week
 
 What survey do you think I should do next week?
 
-# Do you support LGBTQ+?
+## Do you support LGBTQ+?
 
 *6/28/2026*
 
@@ -1824,7 +1826,7 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 Anyway I'm writing this almost two months later, so that's all I can remember.
 
-# 99 days homeless in Chicago
+## 99 days homeless in Chicago
 
 *8/22/2026*
 
@@ -1834,7 +1836,7 @@ Anyway I'm writing this almost two months later, so that's all I can remember.
 
 This summer, I spent 99 days sleeping on the sidewalks of downtown Chicago.
 
-## Why would anyone voluntarily do this?
+### Why would anyone voluntarily do this?
 
 A few reasons.
 
@@ -1848,7 +1850,7 @@ Pope Benedict XVI made the point somewhere that it's not material help that can 
 
 There is a fundamental Catholic belief that any suffering you endure patiently for God, you can use as currency to purchase sinners, in other words, to pay the debt they owe God, and obtain for them the grace to quit sin and love truth. St. Monica prayed and sacrificied for years for the grace of conversion for the great St. Augustine, which paid off in spades. Saints used to fast and pray all night for the conversion of this or that individual. St. Louis de Montfort recommends giving all your sufferings to the Blessed Virgin Mary and simply letting her choose how to spend it. This is what I did. Being homeless for 99 days is just another form of suffering.
 
-## How did I survive?
+### How did I survive?
 
 First, I was able to easily make money every weekend, by holding a sign that said "Terrible Advice Only $3", partly to innovate a way that homeless people could earn money, and partly because I did not think begging would be dignified.
 
@@ -1864,7 +1866,7 @@ For the first month, I slept in a little crevice, between two unrelated construc
 
 As for food, Jewel has hotdogs, chicken sandwiches, and 10-piece chicken nuggets, for $1 each for lunch and dinner. Extremely good deal, and very filling.
 
-## What good things happened to me?
+### What good things happened to me?
 
 Several times, I would wake up to find food, water, or money next to me.
 
@@ -1878,7 +1880,7 @@ Woke up one morning near the construction site I was sleeping near, to overhear 
 
 More good things happened, but I'll save that for my book.
 
-## What bad things happened to me?
+### What bad things happened to me?
 
 Obviously it was humiliating to sleep outside on the sidewalk. This was very emotionally painful for me.
 
@@ -1900,13 +1902,13 @@ Eventually I had to buy Off! bug spray, because waking up to mosquito bites was 
 
 More bad things happened, but I'll save that for my book.
 
-## The end
+### The end
 
 Anyway, I moved back to my hometown.
 
 I'm still recovering from the trauma of being bullied and threatened, and losing a few friends and acquaintances and the respect of the general public. So you won't see me as much, as I'm taking a little time off.
 
-# Is toxic attractive?
+## Is toxic attractive?
 
 *9/6/2026*
 
@@ -1914,7 +1916,7 @@ I'm still recovering from the trauma of being bullied and threatened, and losing
 > 
 > 	@SailaUnderscore
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		56	29%  
@@ -1952,7 +1954,7 @@ A few people asked "what do you mean by toxic?" Some remarked that there's diffe
 
 A few people said some toxic traits are good, and some bad. Half of these people put Yes, half put No.
 
-## My thoughts
+### My thoughts
 
 This survey was inspired by the song of the day, Serial Killer, by Moncrieff & JUDGE, which I found a few years ago and came up again today.
 
@@ -1972,7 +1974,7 @@ In this analogy, I'm equating "following rules" with "avoiding toxic relationshi
 
 So if one rule is "avoid toxic relationships", it could be why young people ignore it. Maybe these rule makers are just gatekeeping all the fun. Or maybe they're idiots who have no idea how cool toxic people really are. Or maybe they were just too weak to handle toxic people, but we aren't. These are just my guesses as to why someone would choose toxic relationships.
 
-# How do you feel about God?
+## How do you feel about God?
 
 *9/19/2026*
 
@@ -1980,7 +1982,7 @@ So if one rule is "avoid toxic relationships", it could be why young people igno
 >
 > Tyler Durden, *Fight Club*
 
-## Results
+### Results
 
 *Answers*	\#	%  
 😍		57	61%  
@@ -1995,13 +1997,13 @@ First, it's wordier, more verbose. A good sign is short and sweet. Too busy, and
 
 Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and a deeply flawed misunderstanding, as true evangelization is simply *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich life like salt does to food. That's my goal, hopefully one day I can become good.
 
-## Demographics
+### Demographics
 
 The majority of people who put 😍 where black and mexican. The remainder were white women. My theory is that it's because their cultures highly emphasize being devoted to your mother, and their mothers' primary advice is to love God above everything.
 
 Most of the young counter-cultural people voted 🙂, which surprised me very much. I expected them to put 👿, ☹️, or 😐. A few of them did put 😐, but a minority. I don't remember any of them putting 😍.
 
-## Song of the Day
+### Song of the Day
 
 Someone pointed out that I forgot to add a "song of the day" and said he's coming back later and better see one, lol.
 
@@ -2013,7 +2015,7 @@ I told her that the Judith music video was directed by the guy who directed Figh
 
 I forgot to ask what song she was listening to. I've rarely met anyone who's heard of A Perfect Circle. I hope to see her again.
 
-## Conversations
+### Conversations
 
 I didn't really ask anyone "why?" if they put either 🙂 or 😍, only if they put other answers.
 
@@ -2025,7 +2027,7 @@ One young woman I met a year ago rehashed some points she made back then, basica
 
 One woman who put 🙂 said she believes in many gods, and she is fine with people believing in whatever they want.
 
-## The old man
+### The old man
 
 A security guard who works nearby, who I've talked to many times, an older man of about 60 or so, and clearly of not much proper education, came by me three times to talk to me.
 
@@ -2043,7 +2045,7 @@ I asked how confident he is that he's right, and he said he would die for his be
 
 I asked if anything could ever change his mind, and he said absolutely not, he's learned too much. I deeply pity such a closed-minded perspective.
 
-## The young man
+### The young man
 
 A young man approached, wearing a blue germ mask. He joined my conversation with the young woman that I had met a year ago. She soon after left.
 
@@ -2063,7 +2065,7 @@ He asked more questions about love. Eventually we got to the topic of homosexual
 
 He said he was having a hard day, because he woke up from a terrifying zombie dream, and couldn't remember the password to his laptop. At some point he mentioned he smokes weed.
 
-## My thoughts
+### My thoughts
 
 I'm split half and half. Half the time I'm 👿 and the other half 😍, almost nothing between.
 
@@ -2077,7 +2079,7 @@ When I'm restless, this frustrates me, in the original sense of the word *frustr
 
 That said, I don't think it's entirely off the table. When I thought I needed it for my happiness, God prevented it. But now that it would be an optional nice thing, and considering it could help me understand love better, which would definitely be a huge help in writing my book, I think God is more likely to allow me to find such love.
 
-# Who's better? Men or Women?
+## Who's better? Men or Women?
 
 *9/27/2026*
 
@@ -2085,7 +2087,7 @@ That said, I don't think it's entirely off the table. When I thought I needed it
 > 
 > Ari Matti
 
-## Results
+### Results
 
 *Answers*	\#	%  
 Men		26	11%  
@@ -2100,7 +2102,7 @@ About half a dozen times, give or take, I got no response when asking "can I ask
 
 My memory is failing me a lot more often lately, so I took a lot of notes, but it was difficult, because I was getting so many answers in a row.
 
-## Discussions
+### Discussions
 
 Several women who put Women said it's because women can reproduce. Most of them were young women.
 
@@ -2202,7 +2204,7 @@ An old man said "none of the above." When I asked if he meant Same, he said no, 
 
 At one point I saw a very old priest that I recognized from St. Peter's—I think he's retired now—walking about in normal clothes. I called out to him by name, and he probably didn't hear me. And he definitely didn't look at my sign, or at me, or towards me. At all. And he looked quite financially sound, not at all like a Franciscan, but at least middle class.
 
-## Song of the Day
+### Song of the Day
 
 Creep by Radiohead is hardly obscure, but some people I knew didn't know of it, and I think it's the perfect song for this question.
 
@@ -2212,7 +2214,7 @@ There's a really good alternative version of this song by a woman who sings it i
 
 The best live rendition of this song was from the very first episode of Late Night with Conan O'Brien. You can literally see his pain.
 
-# Lindsay Clancy: Guilty or Innocent?
+## Lindsay Clancy: Guilty or Innocent?
 
 *10/2/2026*
 
@@ -2220,7 +2222,7 @@ The best live rendition of this song was from the very first episode of Late Nig
 > 
 > Matan Even interviewing a young woman
 
-## Results
+### Results
 
 *Answers*	\#	%  
 Innocent	26	24%  
@@ -2228,13 +2230,13 @@ Guilty		83	76%
 
 About 3/4 of people think she's Guilty, and about 1/4 of people say she's Innocent.
 
-## Demographics
+### Demographics
 
 Guilty was split 50/50 by gender, and was perfectly diverse. I didn't ask of them why.
 
 Innocent was *entirely* women, except for one black man, who was also the only one to refuse to answer why.
 
-## Discussions
+### Discussions
 
 The first tally was for Innocent. She said there was something about "him", presumably the husband, that just seemed "off".
 
@@ -2258,7 +2260,7 @@ A few older women said Guilty, which surprised me greatly. One of them explained
 
 A young woman videoed me, slowly, from all angles, including getting behind me. When I asked her why, she said she just likes to make men uncomfortable. When I told her I wasn't, she said I was lying. I feel so sad for her. Anyone who acts like that can't possibly be happy.
 
-## Songs of the Day
+### Songs of the Day
 
 There were *two* songs of the day. One for Innocent and one for Guilty.
 
@@ -2270,7 +2272,7 @@ Guilty was *My Name is Mud* by Primus. I've never heard any other Primus song, b
 
 The relation to *My Name is Mud* here is because in it, he murders his friend entirely over an unmentioned trifle, with no remorse or even conscience. It's admittedly a bit of a stretch, not commenting on Lindsay that much, but mostly I just like that song.
 
-# Can Romantic Love Be Celibate Forever?
+## Can Romantic Love Be Celibate Forever?
 
 *10/5/2026*
 
@@ -2278,7 +2280,7 @@ The relation to *My Name is Mud* here is because in it, he murders his friend en
 > 
 > Anakin Skywalker, *Star Wars*
 
-## Results
+### Results
 
 *Answers*	\#	%  
 Yes		92	61%  
@@ -2290,11 +2292,11 @@ There are two sides, worded slightly differently, because the first side, where 
 
 Any time people asked to clarify, I said "*nothing* sexual, forever." That changed a few minds: some who almost put Yes put No.
 
-## Demographics
+### Demographics
 
 I didn't notice any patterns; it seemed entirely diverse. That said, I wasn't paying very close attention.
 
-## Discussions
+### Discussions
 
 I didn't ask anyone who put No, or anyone clearly in a hurry, for their in-depth answers. Some people volunteered theirs.
 
@@ -2324,7 +2326,7 @@ One young woman who takes my survey often, who seems to work somewhere nearby my
 
 One young woman at the McDonald's in my hometown looked like she would have a thoughtful answer, because her aesthetic seems rather intentional, so I explained my book and asked for her answer. She said "I think it would be deeper."
 
-## Inspiration
+### Inspiration
 
 A few people asked what inspired the survey. Depending on the person, I gave different answers, all of them being true of course.
 
@@ -2344,7 +2346,7 @@ I didn't anticipate all the other reasons people had for maintaining a relations
 
 And, of course, I didn't find my soulmate.
 
-## Song of the Day
+### Song of the Day
 
 It was a bit of a cop-out song. I couldn't find any song fitting for the topic of voluntary celibacy, although The Celibate Life by The Shins has the word in the title, but that's it.
 
@@ -2364,7 +2366,7 @@ I almost picked Desires are Almost Memories by A Winged Victory For The Sullen, 
 
 Now that I think about it, I should have picked that one.
 
-# Are you autistic?
+## Are you autistic?
 
 *10/11/2026*
 
@@ -2372,7 +2374,7 @@ Now that I think about it, I should have picked that one.
 > 
 > 	Patrick Star, *Spongebob Squarepants*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		19	18%  
@@ -2380,11 +2382,11 @@ No		14	13%
 Likely		54	50%  
 Doubtful	21	19%
 
-## Song of the Day
+### Song of the Day
 
 Passive, by A Perfect Circle
 
-## Conversations
+### Conversations
 
 I was quite surprised how few people were tested. Some people brought up that it's too expensive. One person said California law can hold it against you with certain restrictions if you're tested positive.
 
@@ -2396,13 +2398,13 @@ One very flamboyant homosexual man said Likely explaining that he tries to sleep
 
 Several people said it's a spectrum, so therefore we must all be on it.
 
-## My thoughts
+### My thoughts
 
 There were a good number of "normal" looking people, who merely looked at the survey and didn't participate. But considering how many people put Likely for themselves, yet looked and talked absolutely normal in every way, I'm not sure that all the non-participants would put Doubtful. So I think it's safe to say these results are representative.
 
 It seems very odd that half of *all answers* were Likely, more than twice as many as put doubtful for themselves. Is it really likely that most people have autism?
 
-# Feminism is good or bad?
+## Feminism is good or bad?
 
 *10/11/2026*
 
@@ -2410,17 +2412,17 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 > 
 > 	Matan Even interviewing Harland Williams
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Good		72	89%  
 Bad		9	11%
 
-## Song of the Day
+### Song of the Day
 
 Passive, by A Perfect Circle
 
-## Conversations
+### Conversations
 
 An older woman and a younger woman who was likely her daughter, both dressed fairly liberally, the mother clearly a hippie, both surprised me, by being the first two to put Bad.
 
@@ -2430,7 +2432,7 @@ The younger woman cited actual inequality in the workplace, saying that women no
 
 Several people who put Bad refused to elaborate, and some were clearly in too much of a hurry to.
 
-# Loved and Lost, or Never Loved?
+## Loved and Lost, or Never Loved?
 
 *10/18/2026*
 
@@ -2444,7 +2446,7 @@ It came about because I thought of this phrase: "It's better to have loved and l
 
 We've almost all heard that phrase, but I wondered if it was true.
 
-## Results
+### Results
 
 *Answer*		\#	%  
 Loved & Lost	123	77%  
@@ -2452,7 +2454,7 @@ Never Loved	37	23%
 
 I had to clarify to several people that this question is *only* about romantic love.
 
-## Discussions
+### Discussions
 
 Most people who said it's better to have loved and lost, said that the positive experience outweighs the pain.
 
@@ -2466,7 +2468,7 @@ Several people did not understand the question, and thought that "loved & lost" 
 
 Many people said that love is the greatest thing you can experience in this life, and that missing out on it would be a tragedy.
 
-## The assistant
+### The assistant
 
 A young man came up to me early on, when the results were about tied.
 
@@ -2486,7 +2488,7 @@ I told him he was very odd, and he thanked me. This reminded me of a scene from 
 
 He was very philosophical in the best kind of way. I very much appreciated our entire conversation.
 
-## The protestant
+### The protestant
 
 Near the very end, three people came up to me, a couple, and a very "joyful" young man. They asked a few more questions than people typically do about my survey, why I'm doing it, and what I think.
 
@@ -2508,7 +2510,7 @@ He did ask what I believe to be the gospel, which I'm convinced is a trap questi
 
 I did tell him what I think it means to be a Christian though, that it meant sacrificing everything for the greater good.
 
-## Song of the Day
+### Song of the Day
 
 Last Kiss by Pearl Jam.
 
@@ -2516,7 +2518,7 @@ It's a song of a man who lost his sweetheart in a car accident.
 
 The narrator is quite a bit naive, but that gives it even more charm, and makes the tears flow even harder.
 
-# Shane Gillis monologue
+## Shane Gillis monologue
 
 *10/18/2026*
 
@@ -2528,7 +2530,7 @@ This is the first survey I did today, for a few hours before the other one.
 
 It was in response to Shane Gillis saying on Saturday Night Live, "women dress like whores at the gym now."
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Offensive	32	67%  
@@ -2538,7 +2540,7 @@ Many people said scoffed and said it's obvious. Most of them were women or visib
 
 Among young people, the opinion was split evenly.
 
-## Discussions
+### Discussions
 
 One person who said Allowed said that everyone should be allowed to speak their mind freely, because it helps us know who to avoid or cancel.
 
@@ -2554,13 +2556,13 @@ The only obviously conservative person who put Allowed was a country man, clearl
 
 One young man, a student of an art school, passed me by later during the second survey, and asked why I changed the survey question. While I was giving him an honest answer, he cut me off, clearly not listening to me, and said, "it's because you realized it was a stupid question, right?" Surprised by his rudeness, I replied, "no, it's a good question." He said there was only one right answer, "offensive," improvising a rant that I don't remember in the slightest.
 
-## Song of the Day
+### Song of the Day
 
 You Know You're Right by Nirvana.
 
 This is a song of despair, of a man who is hated by his beloved, and who desperately tried to appease her, but who ultimately lost his appeals to her. Even in his defeat, as he yields to her, worshipping a woman wholly unworthy, he still tries to please her, offering even his defeat to her.
 
-## Philosophy Professor
+### Philosophy Professor
 
 During this survey, a man came up to me, and stood talking with me for quite a while. He said he was a former professor of Philosophy, and is now transitioning into being an author.
 
@@ -2572,7 +2574,7 @@ I mentioned one of my favorite movies, A Man For All Seasons (1966), about St. T
 
 The professor lamented that he couldn't do certain thought experiments, because some of the students would be too sensitive, and it would risk his career. But he said that philosophy requires *absolute* open-mindedness.
 
-## Why this question?
+### Why this question?
 
 I started watching Kill Tony about a year ago, and have been a fan of drunk Shane ever since.
 
@@ -2584,7 +2586,7 @@ While looking into that situation, I came across a passionate essay written by J
 
 That essay was buried in the description of a YouTube video that he uploaded, so I'm reprinting it here for your convenience:
 
-## Ari Shaffir's Essay on Comedy
+### Ari Shaffir's Essay on Comedy
 
 > Here's the entire sets of two comics in a row. Standup comedian Peng Dang and standup comedian Tony Hinchcliffe. I am only showing this because one of the comics had his set viciously edited and released without his consent. This here is what live standup is. It's raw. Comics riff off what previous comics say sometimes. That's just some of the context you would need to understand a joke when you're not in the actual room. Other contexts are that these two comics knew each other, so a bit of ball-busting is among performers on the same shows is never far from the norm. And another piece of context is that Tony is doing a guest set on this show. So nobody in the audience was expecting him to be performing there. In other words, these were not specifically his fans. They were actually fans of Peng who was on the lineup. So that's who's in the crowd and that's who is laughing at the jokes.
 > 
@@ -2604,7 +2606,7 @@ Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted 
 
 Personally I believe in free speech. In another book I published, the newest Doctor of the Church, St. John Henry Newman, emphasized that freedom of thought and freedom of speech is good, because a sort of Darwinism happens with bad ideas, where they simply die out because they just aren't practical.
 
-# Why I'm still single
+## Why I'm still single
 
 *10/18/2026*
 
@@ -2626,7 +2628,7 @@ I don't want to be with someone who is afraid of me, who thinks I'm a danger, wh
 
 But so far, that's every women who's flirted with me. Maybe that's the whole problem in the first place. Maybe I need to flirt first with women I might like. But that's just as dangerous for me and my reputation. What if she's one of the above? Then my flirting will be taken as sexual harassment, no matter how harmless, innocent, and lawful it is. Then I will be blasted on social media.
 
-# Is the supernatural real?
+## Is the supernatural real?
 
 *10/25/2026*
 
@@ -2634,7 +2636,7 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 > 
 > Mac, *It's Always Sunny in Philadelphia*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Real		185	88%  
@@ -2642,13 +2644,13 @@ Fake		25	12%
 
 Wow, the *vast majority* believes in the supernatural! I honestly went into this thinking it would be the opposite.
 
-## Demographics
+### Demographics
 
 Those who said *Real* were fairly mixed in every way.
 
 Those who said *Fake* were almost entirely white people, but fairly diverse in gender and age. The only non-white person was a young filipino-ish woman.
 
-## Discussions
+### Discussions
 
 A half dozen people asked what I meant by supernatural. I said "anything from God to ghosts."
 
@@ -2666,13 +2668,13 @@ Some people said they don't believe in ghosts or spirits, but that there's got t
 
 One young man who said *Fake* said that everything is scientific, and if we discover something like ghosts, they too will by definition be scientifically explainable. And that nothing can exist outside of the realm of science.
 
-## Song of the Day
+### Song of the Day
 
 Third Eye by Tool
 
 Honestly the song is more about drugs than the supernatural. But the drummer has a fascination with the occult. And the song was probably written after a Peyote experience. And it seems likely they believe in *something* supernatural.
 
-## The crashout
+### The crashout
 
 For the first time ever (I think), I just crashed out and left my survey early.
 
@@ -2688,7 +2690,7 @@ Anyway, I ranted to him about life and we talked about religion and he bought me
 
 But it was quite cathartic and helpful. I think God brought him to me at that moment for my sake more than his, though he kept saying how surreal it was that he was in that situation, himself being an introvert.
 
-# My crashout
+## My crashout
 
 *10/26/2026*
 
@@ -2724,7 +2726,7 @@ This is my only purpose and goal in life now. I am no longer hoping to make frie
 
 I am Frankenstein's monster. And I will have my revenge. And it will be beautiful.
 
-# Last Survey
+## Last Survey
 
 *10/31/2026*
 
@@ -2754,7 +2756,7 @@ But I also realized I've been trying to *deserve* love. Yet when I see couples, 
 
 While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I learned half of it on piano. But I have no one to play it for. So why learn the rest?
 
-# Is the male loneliness epidemic real?
+## Is the male loneliness epidemic real?
 
 *11/6/2026*
 
@@ -2762,7 +2764,7 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 > 
 > 	Donnie Darko, *Donnie Darko*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Real		45	64%  
@@ -2772,7 +2774,7 @@ About 2/3 think it's real, 1/3 thinks it's fake.
 
 However, of the 2/3 that thinks it's real, a good number clearly think it's men's own fault.
 
-## Demographics
+### Demographics
 
 They're color coded by chromosomes. XX = red, XY = blue.
 
@@ -2780,11 +2782,11 @@ I thought more men would say real and women say fake, but it turned out to be th
 
 Most men who said it was fake seemed fairly effeminate.
 
-## Song of the Day
+### Song of the Day
 
 Vermilion, Pt. 2 by Slipknot
 
-## Discussions
+### Discussions
 
 One woman said there's a stereotype where men can't feel or show emotion as strongly as women, and that this holds men back from doing so.
 
@@ -2808,7 +2810,7 @@ Two men together said fake, and said men are lonely because they're losers.
 
 One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on it it and ask me to make sure more people see it.
 
-# Are women still disadvantaged?
+## Are women still disadvantaged?
 
 *11/7/2026*
 
@@ -2816,20 +2818,20 @@ One woman wrote "it's their fault." A few people seconded this on the board. A f
 > 
 > Farm boy, *The Princess Bride*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 No		16	16%  
 A little		7	7%  
 Significantly	77	78%
 
-## Demographics
+### Demographics
 
 Most people who said *No* were women.
 
 All other answers were split fairly evenly.
 
-## Discussions
+### Discussions
 
 The first woman to put *No* marked it somewhat aggressively and then left. She seemed to be busy, but also rather passionate about the answer. I didn't get a chance to ask her why.
 
@@ -2893,7 +2895,7 @@ One woman who put *No* said, "they're not; we can do whatever we want!"
 
 One man who said *A little* said he hasn't experienced it because he lives in the suburbs and his mom has a PhD in psychology.
 
-# Do you believe in destiny/fate?
+## Do you believe in destiny/fate?
 
 *11/8/2026*
 
@@ -2903,13 +2905,13 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 >
 > *Lord of the Rings*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		142	%76  
 No		46	%24
 
-# Is anyone irredeemable?
+## Is anyone irredeemable?
 
 *11/16/2026*
 
@@ -2919,7 +2921,7 @@ No		46	%24
 > 
 > Matan Even: "I hope horrible things happen to you for the rest of your life."
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		27	71%  
@@ -2931,7 +2933,7 @@ But I had a cigar, and time to kill, so I bought a sign, figuring why not. I had
 
 About 3/4 think some people are beyond hope.
 
-## Discussions
+### Discussions
 
 A few people who put *No* said "Trump" or "politicians."
 
@@ -2941,7 +2943,7 @@ A few people who put *No* simply said "Jesus," or "I'm a Christian." For a few o
 
 There was a discussion about whether redemption means being rehabilitated or paying off a debt owed to society.
 
-# Have you found your place in the world?
+## Have you found your place in the world?
 
 *11/21/2026*
 
@@ -2957,18 +2959,18 @@ There was a discussion about whether redemption means being rehabilitated or pay
 >
 > *A Man For All Seasons (1988)*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		55	52%  
 No		39	37%  
 Never will	11	11%
 
-## Inspiration
+### Inspiration
 
 I'm convinced I'll never find my place in this world. That's why I chose this topic today.
 
-## Discussions
+### Discussions
 
 I admit, I don't remember most of the conversations.
 
@@ -2988,7 +2990,7 @@ One young autistic woman (she said she was diagnosed) stopped and talked with me
 
 Anyway, I got her number, and then told her my intentions, which was to see what it's like to fall in love, but with radical celibacy, that is, no sexuality at all. I told her this after telling her the same thing backfired with a young redheaded woman that I met last week. The redhead never texted me back. This woman at least said no in a text message. I expected both, I'm not disappointed.
 
-## My answer
+### My answer
 
 I don't think there's any place for me in this world. I've tried for so long to make friends here, to meet people here. It always fails or backfires or ends abruptly.
 
@@ -2996,7 +2998,7 @@ I can't find my people. And I'm too old and tired to keep looking.
 
 Maybe that's tomorrow's survey question: "Have you found your people?"
 
-# Have you found your people?
+## Have you found your people?
 
 *11/22/2026*
 
@@ -3008,13 +3010,13 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 >
 > *Donnie Darko*
 
-## Results
+### Results
 
 *Answer*	\#	%  
 Yes		52	83%  
 No		11	17%
 
-## Discussions
+### Discussions
 
 Most people said it's their friends or family or partner.
 
@@ -3024,11 +3026,11 @@ Some people said they appreciate my surveys.
 
 I don't remember the other answers.
 
-## The future
+### The future
 
 I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be done doing them now.
 
-# Have you ever been in love?
+## Have you ever been in love?
 
 *12/05/2026*
 
@@ -3036,13 +3038,13 @@ I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be d
 > 
 > 	*My Dinner with Andre*
 
-## Results
+### Results
 
 *Answer*		#		%
 Yes			175	85%
 No			30		15%
 
-## Discussions
+### Discussions
 
 One person said you're "just in sync" when you're in love.
 
@@ -3088,7 +3090,7 @@ I had a conversation with a young man I'd talked to for over a year, who wondere
 
 One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
 
-# Is true love real?
+## Is true love real?
 
 *December 13th, 2026*
 

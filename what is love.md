@@ -596,13 +596,13 @@ One young woman who I've seen nearly ever survey since the day I started doing m
 
 Some very high young people put Always and asked if they could sign it, and I told them to go for it, and about three of them signed it while two of their friends told them to hurry up because they got places to be. That was funny.
 
-One young woman concluded there are levels to respect, and that she gives a basic level of respect to everyone and more as it's earned, and that she has lost respect for someone who was acting very disrespectful toward her and her friends over time, not taking the opportunities to earn or maintain it. Her and her friend put Always. She said that it someone loses her respect, she doesn't wish they were dead or anything, but that it's not her responsibility to help anyone through the problems they are going through that are preventing them from being reciprocatory in exchanging value properly in a friendship, especially when they are actively being disrespectful.
+One young woman concluded there are levels to respect, and that she gives a basic level of respect to everyone and more as it's earned, and that she has lost respect for someone who was acting very disrespectful toward her and her friends over time, not taking the opportunities to earn or maintain it. Her and her friend put Always. She said that if someone loses her respect, she doesn't wish they were dead or anything, but that it's not her responsibility to help anyone through the problems they are going through that are preventing them from being reciprocatory in exchanging value properly in a friendship, especially when they are actively being disrespectful.
 
 Two homeless men approached me and took my survey and put Always. This also made my day. I told a friend of mine that I valued their respect toward me more than anyone else's respect and that I didn't know why this was the case. But it's true. One of them (or both? I don't remember) said that you have to earn respect.
 
 One person who I think put never (not one of the three mentioned above) said that it's because he has made a lot of mistakes.
 
-One person said that moral faults or moral flaws make you not deserve respect. Another young man said he does not respect pedaphiles.
+One person said that moral faults or moral flaws make you not deserve respect. Another young man said he does not respect pedophiles.
 
 One person said it depends on the day. I fully agree with that, I varies a lot for me too based on moods and recent events. When I have a great day where I feel like I accomplished a lot of good, or a very productive day, I definitely feel like a boss.
 
@@ -612,9 +612,9 @@ Afterwards, as I was posting the blog at McDonald's, I saw an acquaintance and a
 
 ### My thoughts
 
-I agree that everyone is worthy of a basic level of respect just for being human. But I do think that every type of relationship requires an equal exchange of value for it to be mutual, at least over time. I think if a person doesn't see the value they have to offer others, they will not be able to offer it, or at least they won't be able to recognize when they have offered it, and so they will have a difficult time forming and maintaining healthy relationships of all types, whether in business or friendships or romance or family or anything. It seems to be important to recognize what we bring to the table, not in the sense of being overconfidently or arrogant, but simply seeing the situation in truth.
+I agree that everyone is worthy of a basic level of respect just for being human. But I do think that every type of relationship requires an equal exchange of value for it to be mutual, at least over time. I think if a person doesn't see the value they have to offer others, they will not be able to offer it, or at least they won't be able to recognize when they have offered it, and so they will have a difficult time forming and maintaining healthy relationships of all types, whether in business or friendships or romance or family or anything. It seems to be important to recognize what we bring to the table, not in the sense of being overconfident or arrogant, but simply seeing the situation in truth.
 
-I do agree that moral flaws decrease the overall net value we give to society. It's difficult to separate that from the positive value we give, both in ourselves and in others. If we see a beautiful painting and fall in love with it but find out that the author was an alcoholic who verbally berated people, it can be difficult to stop loving the art. Society has double standards sometimes for people for this reason and excuses celebrities sometimes for possibly serious faults.
+I do agree that moral flaws decrease the overall net value we give to society. It's difficult to separate that from the positive value we give, both in ourselves and in others. If we see a beautiful painting and fall in love with it but find out that the author was an alcoholic who cheated on his wife a lot, it can be difficult to stop loving the art. Society has double standards sometimes for people for this reason and excuses celebrities sometimes for possibly serious faults.
 
 Another thing I noticed is that who I surround myself with does affect how worthy of respect I feel. (I think one person mentioned this, but I definitely forgot anything they said about it.) When I'm with people who I perceive to have more moral faults than me, or I remember more moral faults of theirs than mine, it definitely creates a confidence boost, perhaps disproportionately and undeservedly.
 
@@ -630,7 +630,7 @@ I started sketching a few weeks ago. I was bored and browsing reddit and came ac
 
 People have told me I have a natural gift for it. Still not sure what good it's for, or how I can make any use of this talent.
 
-*Update December 2026:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
+*Addendum:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to very small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
 
 ## Should women ask men out?
 

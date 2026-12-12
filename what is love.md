@@ -1991,27 +1991,21 @@ There were much fewer results than there typically are. I think it's for two rea
 
 First, it's wordier, more verbose. A good sign is short and sweet. Too busy, and people ignore it.
 
-Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and a deeply flawed misunderstanding, as true evangelization is simply *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich life like salt does to food. That's my goal, hopefully one day I can become good.
+Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and based on a deeply flawed misunderstanding of the gospel, since true evangelization consists simply in *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich people's lives like salt does to food. That's my goal, hopefully one day I can become good.
 
 ### Demographics
 
-The majority of people who put 😍 where black and mexican. The remainder were white women. My theory is that it's because their cultures highly emphasize being devoted to your mother, and their mothers' primary advice is to love God above everything.
+The majority of people who put 😍 where black and Mexican. The remainder were white women. My theory is that it's because their cultures highly emphasize being devoted to your mother, and their mothers give the primary advice of loving God.
 
 Most of the young counter-cultural people voted 🙂, which surprised me very much. I expected them to put 👿, ☹️, or 😐. A few of them did put 😐, but a minority. I don't remember any of them putting 😍.
 
 ### Song of the Day
 
-Someone pointed out that I forgot to add a "song of the day" and said he's coming back later and better see one, lol.
+Someone pointed out that I forgot to add a "song of the day" and said he's coming back later and better see one, lol. So I added Judith, by A Perfect Circle.
 
-So I added Judith, by A Perfect Circle.
+One young woman who took the survey said she loves A Perfect Circle and is listening to it right now. I told her that the Judith music video was directed by the guy who directed Fight Club, and that it's my favorite music video of all time. I forgot to ask what song she was listening to. I've rarely met anyone who's heard of A Perfect Circle. I hope to see her again.
 
-One young woman who took the survey said she loves A Perfect Circle and is listening to it right now.
-
-I told her that the Judith music video was directed by the guy who directed Fight Club, and that it's my favorite music video of all time.
-
-I forgot to ask what song she was listening to. I've rarely met anyone who's heard of A Perfect Circle. I hope to see her again.
-
-*Addendum:* In retrospect, I should have used *I Thought About Death, About Time*, by Benjamin Gustafsson. Also, I've never seen her again.
+*Addendum:* In retrospect, I maybe should have put *I Thought About Death, About Time*, by Benjamin Gustafsson. Also, I don't know if I've ever seen her again, because I've since forgotten what she looked like.
 
 ### Conversations
 
@@ -2029,11 +2023,9 @@ One woman who put 🙂 said she believes in many gods, and she is fine with peop
 
 A security guard who works nearby, who I've talked to many times, an older man of about 60 or so, and clearly of not much proper education, came by me three times to talk to me.
 
-The first time, he came to tell me that nobody wants to know the truth, and that the truth is a well hidden secret, but that the truth is that there is no god, and that we are all god, or rather that god is within each of us. He said that the more you research history, the more you will come to agree with him.
+The first time, he came to tell me that nobody wants to know the truth, and that the truth is a well hidden secret, but that the truth is that there is no god, and that we are all god, or rather that god is within each of us. He said that the more you research history, the more you will come to agree with him. He said that religions are all just businesses. I said I agree that many are, but not Catholicism.
 
-He said that religions are all just businesses. I said I agree that many are, but not Catholicism.
-
-He hinted at some history about the Vatican, and said that NIV and the King James Bible were the two main translations of the Bible. When I brought up the original Greek manuscripts, he said "well the Greeks didn't know anything, either." I had to explain that it was Jews who wrote in Greek. (Though there's some evidence that St. Peter was Greek.)
+He hinted at some history about the Vatican, and mentioned the NIV and King James Bible, which he believed were the two main translations of the Bible. When I brought up the original Greek manuscripts, he said "well the Greeks didn't know anything, either." I had to explain that it was written by Jews who wrote it in Greek. (Though there's some evidence that St. Peter was Greek.)
 
 The second time, he came by and repeated these points, but more briefly, and left.
 
@@ -2041,7 +2033,7 @@ The third time, he came by and changed his tone. He said he's decided not to try
 
 I asked how confident he is that he's right, and he said he would die for his beliefs.
 
-I asked if anything could ever change his mind, and he said absolutely not, he's learned too much. I deeply pity such a closed-minded perspective.
+I asked if anything could ever change his mind, and he said absolutely not, he's learned too much. I deeply pity such a closed-minded perspective. Perhaps the worst combination of faults is to be wrong and overconfident, as then there's no escape.
 
 ### The young man
 

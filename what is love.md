@@ -2049,7 +2049,7 @@ He asked what my answer is, and I pointed to 👿, and he asked why. I think he 
 
 I told him it's because I'm Catholic but I get angry at God, because he created me with desires that can't be fulfilled right now. I added that I can't find a woman who wants to be a celibate girlfriend. He asked if unmarried kissing was a sin, and I said only if it was passionate and led to sex. He asked if unmarried cuddling was a sin, and I said of course not, it would be so great.
 
-He asked what sect of Christian I was in, and I said I was Catholic. He said he was raised to be somewhat religious, but never really was.
+He asked "what sect of Christianity" I was in, and I said I was Catholic. He said he was raised to be somewhat religious, but never really was.
 
 He asked more questions about love. Eventually we got to the topic of homosexuality, and he was familiar with every Biblical verse I mentioned. I asked if he knew the Bible well, and he said only verses on homosexuality.
 

@@ -1812,17 +1812,15 @@ But still, some people instinctively reached for the marker to tally it. And whe
 
 There's clearly an imbalance here. But I think a few things skew the results.
 
-First, "No" is such an unpopular opinion, especially in a liberal city, that many people probably felt ashamed to declare it publicly. Especially if they were around friends/family/coworkers who disagreed, or if they thought I might be recording them for social media.
+First, "No" is such an unpopular opinion, especially in a liberal city, that many people probably felt ashamed to declare it publicly. Especially if they were around friends/family/coworkers who disagreed, or if they thought I might be recording them for social media, which of course I wasn't.
 
-Second, in a city like Chicago, people might not feel *safe* saying "No". Although I've never really seen violence in my time in Chicago, I do know people who refuse to even *eat* in the loop because of it, so apparently there's a stigma or stereotype about the city, that if you make the wrong move, you put yourself in danger. And perhaps some people think saying "no" could be such a wrong move.
+Second, in a city like Chicago, people might not feel *safe* saying "No". Although I've never really seen violence in my time in Chicago, I do know people who refuse to even *eat* in the loop because of it, so apparently there's a stigma or stereotype about the city, that if you make the wrong move, you put yourself in danger. And perhaps some people think saying "no" could be one such wrong move.
 
 Third, it may feel like a losing battle, just looking at the results. So they may think to themselves "what's the point in voting? we've already lost." Just a guess, based on some of the sad faces I saw looking at the results.
 
-A lot of people from cars and buses signalled or called out their answers, which was very fun and different than I'm used to. I kind of want to do another survey in that same spot for that reason. It just feels so nice connecting with strangers in a fun new way like that.
+A lot of people from cars and buses signaled or called out their answers, which was very fun and different than I'm used to. I kind of want to do another survey in that same spot for that reason. It just feels so nice connecting with strangers in a fun new way like that.
 
-A few people who said no, I think they were trolling, just to add to the "No" category to ragebait others. Because some of them seemed to be doing it very tongue in cheek, holding back a laugh.
-
-Anyway I'm writing this almost two months later, so that's all I can remember.
+A few people who said no, I think they were trolling, just to add to the "No" category to ragebait others, because some of them seemed to be doing it very tongue in cheek, holding back a laugh.
 
 ## 99 days homeless in Chicago
 
@@ -1922,7 +1920,7 @@ No		140	71%
 
 Finally, another survey! I'm mostly recovered from the summer.
 
-One person saw me buying a sign, and asked what the survey was today, and said "I hope everyone who says yes gets therapy!"
+One person saw me buying a sign, asked what the survey was today, and when they read it, they said "I hope everyone who says yes gets therapy!"
 
 For most of the first 12 yes's and 12 no's, it was tied! That surprised me a lot, and I thought it would end tied.
 
@@ -1934,7 +1932,7 @@ The few older people who chimed in all said No.
 
 One or two young men who put Yes said those who put No are liars.
 
-At least 5 people who put No said they learned the hard way.
+At least 5 people who put No replied in the affirmative when I asked if they learned the hard way.
 
 A few people who put No said it was due to their parents' divorce.
 
@@ -1960,17 +1958,17 @@ Based on the song's cover art, I'm thinking it was made around the time Jared Le
 
 It seems to me that people associate toxic with a willingness to break rules, which itself is associated with fun.
 
-As a Catholic, it goes back to Adam, Eve, and the *hot dragon man*, the first love triangle. Eve was given a choice between the ordinary guy who followed all the rules and was boring, and the hot dragon man who very obviously gaslit her into breaking them, promising her that perfect happiness was only found in freedom from following rules.
+As a Catholic, it goes back to Adam, Eve, and the *hot dragon man*, the first love triangle. Eve was given a choice between the ordinary guy who followed all the rules and was boring, and the hot dragon man who very obviously gaslit her into breaking them, while promising her that "perfect happiness" was only to be found in freedom from following rules.
 
 This is the very nature of *all* temptations. But in the context of relationships, it's the nature of who to choose as a partner.
 
 The younger and more inexperienced people, as Adam and Eve were, are likely to choose someone who is more "fun" in the moment, not realizing that the very same traits which enable that "fun" are the same traits that will bite them right in the ass later on.
 
-But Joseph and Mary, who had the same test, were able to pass it, because they believed that peace and sanity are more useful and precious than the delusional and momentary fun purchased at their expense. This seems to be the same conclusion many people learn the hard way, either from their own lives or those who came before them.
+But Joseph and Mary, who had the same test, were able to pass it, because they believed that peace and sanity are more useful and precious than the delusional and momentary fun purchased at the expense of these. This seems to be the same conclusion many people learn the hard way, either from their own lives or those who came before them.
 
-In this analogy, I'm equating "following rules" with "avoiding toxic relationships" not because they're identical, but because following rules is simply to avoid pain. Rules are usually carved out from the suffering of those who learned the hard way. Their rejection seems to come from distrust of those who created them. Often this distrust is quite merited, so it's not entirely obvious which rules to follow.
+In this analogy, I'm equating "following rules" with "avoiding toxic relationships" not because they're identical, but because following rules is simply to avoid pain. Rules are usually carved out from the suffering of those who learned the hard way. The rejection of rules seems to come from a distrust of those who created them. Often this distrust is quite merited, so it's not entirely obvious which rules to follow.
 
-So if one rule is "avoid toxic relationships", it could be why young people ignore it. Maybe these rule makers are just gatekeeping all the fun. Or maybe they're idiots who have no idea how cool toxic people really are. Or maybe they were just too weak to handle toxic people, but we aren't. These are just my guesses as to why someone would choose toxic relationships.
+So if one rule is "avoid toxic relationships", it could be why young people ignore it. Maybe they suspect that the makers of these rules are just gatekeeping all the fun. Or maybe they believe those people are just idiots who have no idea how cool toxic people really are. Or maybe they think they were just too weak to handle toxic people.
 
 ## How do you feel about God?
 

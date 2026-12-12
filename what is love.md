@@ -1618,7 +1618,7 @@ A Christian woman from out of town, visiting her friend who was with her, had a 
 
 A happy old black man, taller than me, didn't mark the survey, but stood and looked for a minute, and then said "I'm 6 feet above ground, and not 6 feet under ground—literally 6 feet above ground! I wouldn't say 100, I'd say 1,000%! No, 10,000%! And you don't have it!" When I told him "yes I do, it already says 10,000%" we had a laugh, and he said "then 100,000%!" and we had another laugh, and he walked away laughing. Good times, good times.
 
-One person who put No said "I'm 20, how can I feel fulfilled?" Touche, young person, touche.
+One person who put No said "I'm 20, how can I feel fulfilled?" Touché, young person, touché.
 
 One young man who put Kinda said he's on track to go to Very and 100, but has work to do to get there.
 

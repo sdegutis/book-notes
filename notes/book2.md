@@ -424,6 +424,17 @@ I die every day says St Paul. Sleep is like a form of death. Waking up is like a
 
 
 
+The nature of aesthetics like the nature of morality I s that there is an objective standard and baseline. Certain colors inherently look good together, while others create dissonance and ugliness, and the same is true with sound and musical notes. Yet by familiarity and being raised in specific environments we can be trained to see it differently.
+
+A woman's head looks odd and alien with short hair or bald. And a man looks wrong and off with long hair. The flowing gentle design doesn't suit his naturally rugged and sturdy frame. So too a woman bald looks striking in the stark contrast of her skull in its bold shapes to her flowing frame and face.
+
+Women's hair covers her ears naturally so she can avoid misleading words. She brushes it away from her ear when someone comes along whose voice she wants to hear. Here the symbolic is made quite literal by God.
+
+
+
+
+
+
 
 ## Quotes
 

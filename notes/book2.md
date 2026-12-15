@@ -435,6 +435,17 @@ Women's hair covers her ears naturally so she can avoid misleading words. She br
 
 
 
+There are a few things I'm convinced of. That Catholicism is objectively true. That my ex would not have minded if I died except that I then couldn't earn money for her.
+
+The nature of being convinced isn't having proof that you can offer. But of having seen enough evidence that is now embedded into your decision, even though you eventually forget that evidence.
+
+It is dangerous to assume you are right simply because you believe you are. You have to regularly reexamine your conclusions with any relevant new evidence that may have come up since making it. If the conclusion is true, you have no problem, you will just be convinced of it again, and it will help strengthen your conclusions or positions.
+
+It's equally dangerous to reexamine your conclusions at a time when your mind is easily swayed by some factors, such as being tired, being emotional, being foggy minded, having a temptation or immoral incentive presented to you that you know might genuinely sway your decision to lie to yourself. Conclusions should only be reexamined at a time when you know these are not present. If any such cautions are, you should put off the discussion within yourself entirely.
+
+
+
+
 
 ## Quotes
 

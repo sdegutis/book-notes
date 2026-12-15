@@ -447,6 +447,28 @@ It's equally dangerous to reexamine your conclusions at a time when your mind is
 
 
 
+I hope my theology is correct,
+which says that God will let you die
+when you have fulfilled your purpose in this life.
+And I really hope that my purpose are these 7 books.
+Because when they're all finished,
+then hopefully God will let me die in my sleep,
+and I can finally go to Heaven,
+where I know the saints are waiting for me,
+and I'll finally have friends.
+I know they're waiting for me
+because I felt a deep connection
+when I read about each of them.
+I am eager to meet St. Thomas More,
+and St. Francis of Assisi, and St. Augustine,
+and St. Benedict, and St. Francis de Sales,
+and St. Stephen, and St. Paul, and...
+Anyway, 4 books already published, 3 to go,
+and all three are mostly done.
+
+
+
+
 ## Quotes
 
 

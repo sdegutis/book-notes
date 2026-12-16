@@ -3006,13 +3006,13 @@ One person said "it's miserable when it's over," and added "it's miserable when 
 
 One person said "you just know."
 
-One person who put *No* said she wasn't looking for love, as she was in college, but if it happens then it happens.
+One person who put *No* said she wasn't looking for love, as she was in college, but if it happens, it happens.
 
 One person who put *No* said they didn't think it was real.
 
 One person said "I don't think I've ever felt it."
 
-A group of people who put *Yes* encouraged each other to put *Yes* saying "with Jesus."
+A group of young people who put *Yes* encouraged each other to put *Yes* saying "with Jesus."
 
 One man who put *No* said "I've been thinking about her for 7 years," and added "no luck," afterward confirming to me he meant it was not reciprocated. I couldn't remember the word "unrequited" in time.
 
@@ -3026,19 +3026,19 @@ One person said "he's the one person in the world I can open myself up to and fe
 
 One young man said "it's a feeling, a feeling only."
 
-One man said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3."
+One man, who was with his wife or girlfriend, said "it's the highest high," and "it's half the burden," adding "it's where 1+1=3." I forgot her answer.
 
 One young woman who put *No* said she's "not the type of person who falls in love easily."
 
 One woman said you can tell because "it's the energies" and love makes you "want to keep pushing."
 
-One young woman who put *No* said he's "not someone I'd be with forever."
+One young woman who put *No* said "he's not someone I'd be with forever."
 
-One man said "we were going to get married, she asked me to marry her, and she still cheated."
+One broken-hearted man said "we were going to get married, she asked me to marry her, and she still cheated."
 
-I had a conversation with a young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
+I had a conversation with an effeminate young man I'd talked to for over a year, who wondered if romance is dead, who said many people are just looking for instant gratification, and said he thinks dating has moved to apps. He also said media makes romance so unrealistic, and we talked about Scott Pilgrim a bit, where he claims Scott was just generally a bad person.
 
-One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth, did you say that to everyone?" she said. "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But she iterated how smooth that was before she and her friend left.
+One young woman who put *No* was someone I'd seen a few times with her friend, both of them on break from work. I asked if she wanted to fall in love, and she said one day. I explained that I'm trying to fall in love for my Epilogue, and asked if she wanted to. "That was so smooth," she said, "did you say that to every girl?" "No, I just thought you were cute," I replied. "Unfortunately I'm a lesbian." she said. But, seeming flattered, she iterated how smooth that was, before she and her friend left.
 
 
 ## Do you feel like a loser?

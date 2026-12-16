@@ -2594,7 +2594,7 @@ Several times, I have met women who have vibed with me and I with them. And afte
 
 I don't want to be with someone who is afraid of me, who thinks I'm a danger, who inherently distrusts me, who seriously doubts I can be civil, who believes she needs to tame me, and who thinks she's morally superior to me.
 
-But so far, that's every women who's flirted with me. Maybe that's the whole problem in the first place. Maybe I need to flirt first with women I might like. But that's just as dangerous for me and my reputation. What if she's one of the above? Then my flirting will be taken as sexual harassment, no matter how harmless, innocent, and lawful it is. Then I will be blasted on social media.
+But so far, that's every women who's flirted with me. Maybe that's the whole problem in the first place. Maybe I need to flirt first with women I might like. But that's just as dangerous for me and my reputation. What if she's one of the above? Then my flirting will be taken as sexual harassment, no matter how harmless, innocent, and lawful it is. Then I will be blasted on social media and canceled. Is that a reasonable risk?
 
 ## Is the supernatural real?
 

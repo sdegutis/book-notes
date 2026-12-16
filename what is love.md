@@ -2358,10 +2358,6 @@ No		14	13%
 Likely		54	50%  
 Doubtful	21	19%
 
-### Song of the Day
-
-Passive, by A Perfect Circle
-
 ### Conversations
 
 I was quite surprised how few people were tested. Some people brought up that it's too expensive. One person said California law can hold it against you with certain restrictions if you're tested positive.
@@ -2380,6 +2376,8 @@ There were a good number of "normal" looking people, who merely looked at the su
 
 It seems very odd that half of *all answers* were Likely, more than twice as many as put doubtful for themselves. Is it really likely that most people have autism?
 
+For a few months in 2024, I was on a kick watching episodes of the 1950s show *You Bet Your Life* hosted by Groucho Marx, where he has guests up for a game show, asks them about their lives and talents, and cracks jokes the whole time. It stood out to me that a good number of these people, even the more normal ones, would be considered "on the spectrum" today. I think people are just *unique*, and I wonder if our own individuality and personality is now often being categorized as a flaw or disorder.
+
 ## Is Feminism good or bad?
 
 *October 11, 2026*
@@ -2393,10 +2391,6 @@ It seems very odd that half of *all answers* were Likely, more than twice as man
 *Answer*	\#	%  
 Good		72	89%  
 Bad		9	11%
-
-### Song of the Day
-
-Passive, by A Perfect Circle
 
 ### Conversations
 
@@ -2418,9 +2412,7 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 This was the second survey I did today, after a few hours of the first one, which was shorter and more topical.
 
-It came about because I thought of this phrase: "It's better to have loved and lost, than to have never loved at all."
-
-We've almost all heard that phrase, but I wondered if it was true.
+It came about because I thought of this phrase: "It's better to have loved and lost, than to have never loved at all." We've almost all heard that phrase, but I wondered if it was true.
 
 ### Results
 
@@ -2438,7 +2430,7 @@ An old woman said she lost her husband to old age, and they were married for man
 
 Most people who said Never Loved simply said the pain isn't worth it.
 
-One person said that the experience of having loved and lost that love builds character.
+One person said that the experience of having loved and lost builds character.
 
 Several people did not understand the question, and thought that "loved & lost" meant losing yourself.
 
@@ -2452,7 +2444,7 @@ He didn't take the survey itself, but asked many questions about how and why I w
 
 After a little while he left, and after an hour or two he came back. This time, he stayed for much longer.
 
-He told me he was a university student from California, studying computer science. He said that he owns a robotics company.
+He told me he was a university student from California, studying computer science. He said that he owns a robotics company. He said his favorite programming language was English, elaborating that he prefers to tell AI what to write and use that.
 
 At one point, I needed to relight my cigar, so he offered to hold the sign for me. Having talked with him for long enough, I trusted him to do it for a minute or two. When people came up to him to do the survey, he even asked why they marked what they did.
 
@@ -2462,7 +2454,7 @@ He was texting with his sister, and told me he was supposed to get coffee with h
 
 I told him he was very odd, and he thanked me. This reminded me of a scene from Donnie Darko, another excellent film that few people seem to know. But Jake Gyllenhaal said that, to this day, Donnie Darko is still his favorite film he's ever done.
 
-He was very philosophical in the best kind of way. I very much appreciated our entire conversation.
+He was very philosophical in the best kind of way. I very much appreciated our entire conversation. It was a pity that he used AI.
 
 ### The protestant
 
@@ -2470,13 +2462,13 @@ Near the very end, three people came up to me, a couple, and a very "joyful" you
 
 When I asked him what he thought of love, he first said he thinks love is dying for someone else. Then he said it's about being patient, which I said was like microdosing dying for someone else, but he was talking more than listening, so he didn't hear it. Then he said it's about being kind, at which point I realized he was just quoting 1 Corinthians 13.
 
-I called him out, saying, "oh, so you're a Christian." He said, "so then you know the Lord?" I said, "obviously you're a protestant." He laughed a little and said, "how can you tell?"
+I called him out on it, saying, "oh, so you're a Christian." He said, "so then you know the Lord?" I said, "obviously you're a protestant." He laughed a little and said, "how can you tell?"
 
-We didn't get to talking too much, but in retrospect, one of the most obvious clues, was his feigned and counterfeit "joy".
+We didn't get to talking too much, but in retrospect, one of the most obvious clues, was his feigned and counterfeit "joy."
 
-I've seen this countless times among "devout" "Christians", this effected joy, which in reality is actually giddiness, imitated from predecessors (in my opinion, going back to Eve), in an attempt to mask their underlying fear of death.
+I've seen this countless times among "devout" "Christians", this effected joy, which in reality is actually giddiness, imitated from predecessors, in an attempt to mask their underlying fears and doubts.
 
-Protestants inherently fear death, because they know they still love sin, and because they know they're wrong that Jesus will forgive them for it.
+Protestants inherently fear death, because they know they still love sin, and because they know they're wrong that Jesus will simply forgive them for it.
 
 Anyway, I didn't tell him any of that at the time, as our conversation was too short, and he was more interested in talking than listening, as all such protestant always are.
 
@@ -2488,9 +2480,7 @@ I did tell him what I think it means to be a Christian though, that it meant sac
 
 ### Song of the Day
 
-Last Kiss by Pearl Jam.
-
-It's a song of a man who lost his sweetheart in a car accident.
+Last Kiss by Pearl Jam. It's a song of a man who lost his sweetheart in a car accident.
 
 The narrator is quite a bit naive, but that gives it even more charm, and makes the tears flow even harder.
 
@@ -2528,19 +2518,19 @@ Some people who put Allowed said, "it's just a joke."
 
 One young man said it should be allowed even though he personally didn't find it funny or in good taste.
 
-The only obviously conservative person who put Allowed was a country man, clearly a father with his family. Everyone else did not have an obvious political bias. He didn't mark it himself, but as he walked by, he said "Allowed!" as he tapped the poster emphatically.
+The only obviously conservative person who put Allowed was a country man, clearly a father with his family. He didn't mark his answer himself, but as he walked by, he said "Allowed!" as he tapped the poster emphatically.
 
-One young man, a student of an art school, passed me by later during the second survey, and asked why I changed the survey question. While I was giving him an honest answer, he cut me off, clearly not listening to me, and said, "it's because you realized it was a stupid question, right?" Surprised by his rudeness, I replied, "no, it's a good question." He said there was only one right answer, "offensive," improvising a rant that I don't remember in the slightest.
+One highly autistic young man, a student of SAIC, passed me by later during the second survey, and asked why I changed the survey question. While I was giving him an honest answer, he cut me off, clearly not listening to me, and said, "it's because you realized it was a stupid question, right?" Surprised by his rudeness, I replied, "no, it's a good question." He said there was only one right answer, "offensive," improvising a passionate rant that I don't remember in the slightest. Earlier in the year, he emailed me asking me to do an interview with him for his school. I declined.
 
 ### Song of the Day
 
 You Know You're Right by Nirvana.
 
-This is a song of despair, of a man who is hated by his beloved, and who desperately tried to appease her, but who ultimately lost his appeals to her. Even in his defeat, as he yields to her, worshipping a woman wholly unworthy, he still tries to please her, offering even his defeat to her.
+This is a song of despair, of a man who is hated by his beloved, and who desperately tried to appease her, but who ultimately lost his appeals to her. Even in his defeat, as he yields to her, worshiping a woman wholly unworthy, he still tries to please her, offering even his defeat to her. Hence the title with its double meaning, feigning to admit fault, while at the same time accusing her of being manipulative.
 
 ### Philosophy Professor
 
-During this survey, a man came up to me, and stood talking with me for quite a while. He said he was a former professor of Philosophy, and is now transitioning into being an author.
+During this survey, a man came up to me, and stood talking with me for quite a while while he had a cigarette. He said he was a former professor of Philosophy, and is now transitioning into being an author.
 
 He told me that, at his university, there was extreme pressure both to avoid saying certain things, and to say certain things.
 
@@ -2548,15 +2538,15 @@ He said that, as a Muslim man, some things he could not oblige in good conscienc
 
 I mentioned one of my favorite movies, A Man For All Seasons (1966), about St. Thomas More's downfall, all because the king tried to force him to declare something against his own conscience.
 
-The professor lamented that he couldn't do certain thought experiments, because some of the students would be too sensitive, and it would risk his career. But he said that philosophy requires *absolute* open-mindedness.
+The professor lamented that he couldn't do certain thought experiments, such as ones involving different perspectives of Hitler, because some of the students would be too sensitive, and it would risk his career. But he said that philosophy requires *absolute* open-mindedness.
 
 ### Why this question?
 
-I started watching Kill Tony about a year ago, and have been a fan of drunk Shane ever since.
+I started watching Kill Tony about a year ago, and although I now consider that show a bunch of degenerates barely worth watching, I have been a fan of drunk Shane ever since.
 
 So I wanted to take the general public's pulse on whether freedom of speech belongs in comedy.
 
-A few days after the SNL skit, while it was gaining controversy, I learned that Tony Hinchcliffe was "cancelled" five years ago for using an Asian slur in a set.
+A few days after the SNL skit, while it was gaining controversy, I learned that Tony Hinchcliffe was "canceled" five years ago for using an Asian slur in a set.
 
 While looking into that situation, I came across a passionate essay written by Jewish comedian Ari Shaffir, on the necessity of free speech in comedy.
 
@@ -2576,11 +2566,13 @@ That essay was buried in the description of a YouTube video that he uploaded, so
 > 
 > I show this only because of the previous betrayal. Viva live standup comedy!
 
-I'm reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was "I am." The next word was "Hi I am, I am dad." Thus, the first dad joke.
+### My thoughts
 
-Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted to like a bad joke. He says it's not bad to appreciate the good that's in it, as long as we consciously separate it out from the bad, and consciously detest the bad within it. But we also shouldn't seek it out, and we should avoid it if we can, since evil morals very easily sneak into our hearts through humor, first gaining acceptance as harmless, and later gaining support as acceptable, an inevitable evil.
+I'm also reminded of the time Pope Francis gave a speech to comedians, saying they should use comedy for good. A few years ago I came up with a wholesome dad joke and my daughters loved it. It goes like this. In the beginning was the word. And the word was "I am." The next word was "Hi I am, I am dad." Thus, the first dad joke.
 
-Personally I believe in free speech. In another book I published, the newest Doctor of the Church, St. John Henry Newman, emphasized that freedom of thought and freedom of speech is good, because a sort of Darwinism happens with bad ideas, where they simply die out because they just aren't practical.
+Dark humor is tricky. St. Francis de Sales mentions once that we can be tempted to like a bad joke. He says it's not bad to appreciate the good that's in it, as long as we consciously separate it out from the bad, and consciously detest the bad within it. But we also shouldn't seek it out, and we should avoid it if we can, since evil morals very easily sneak into our hearts through humor, eventually gaining acceptance as harmless.
+
+Personally I believe in free speech. In another book I published, the newest Doctor of the Church, St. John Henry Newman, emphasized that freedom of thought and freedom of speech are good, because a sort of Darwinism happens with bad ideas, where they simply die out because they just aren't practical enough to survive long-term.
 
 ## Why I'm still single
 

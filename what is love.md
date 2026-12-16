@@ -2718,7 +2718,7 @@ Fake		25	36%
 
 About 2/3 think it's real, 1/3 thinks it's fake.
 
-However, of the 2/3 that thinks it's real, a good number clearly think it's men's own fault.
+However, of the 2/3 that thinks it's real, a good number said that they think it's men's own fault.
 
 ### Demographics
 
@@ -2754,7 +2754,7 @@ Two women came up, and one said it's fake. The other said it's real, saying, "th
 
 Two men together said fake, and said men are lonely because they're losers.
 
-One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on it it and ask me to make sure more people see it.
+One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on these words and to ask me to make sure more people see them.
 
 ## Are women still disadvantaged?
 
@@ -2789,7 +2789,7 @@ One man said there's not enough research into women's healthcare.
 
 One woman just said "I have seven brothers."
 
-One older woman simply said "look at our ages, we've seen a lot." Her friend, also an older woman, said Roe v Wade was overturned.
+One older woman simply said "look at our ages, we've seen a lot." Her friend, also an older woman, added that Roe v Wade was overturned.
 
 One woman said there's a push towards more traditional roles, such as the trad-wife movement. She said if you're child-free, your friends would ask when you're going to have babies, and they almost question why you exist if you're not going to reproduce.
 
@@ -2805,7 +2805,7 @@ One woman who put *Significantly* said "not until abortion is legalized."
 
 One woman who put *Significantly* said women are objectified and sexualized, that even from age 3 they are judged based on whether they are pretty.
 
-One woman who put *Significantly* said, "Cornell seven."
+One woman who put *Significantly* said "Cornell seven."
 
 One woman who put *A little* said "not disadvantaged, more like inconvenienced."
 

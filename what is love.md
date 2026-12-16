@@ -2928,13 +2928,15 @@ Some people named specific places. One person said her home country is her place
 
 One young black man said music is his place in the world.
 
-A couple people said when they find love or have a family that will be their place in the world.
+A couple people said when they find love or have a family, that will be their place in the world.
 
 Some people said there is no place for any of us, we just have to make do with each moment.
 
-One young man from Moody Bible Institute stopped and talked with me for a while. I don't remember our conversation, except that he said he liked my book topics.
+One young man from Moody Bible Institute stopped and talked with me for a while. I don't remember our conversation, except that he said he liked my book topics. (I was talking about my upcoming books, not this one.)
 
-One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But I tried to pull her out of people's way and she said that made her uncomfortable. I don't understand how to socialize, at all.
+## The young woman
+
+One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But it didn't occur to me that lately it's common for liberals to avoid shaving their legs, but only because they are experimenting with not conforming to feminine gender roles.
 
 Anyway, I got her number, and then told her my intentions, which was to see what it's like to fall in love, but with radical celibacy, that is, no sexuality at all. I told her this after telling her the same thing backfired with a young redheaded woman that I met last week. The redhead never texted me back. This woman at least said no in a text message. I expected both, I'm not disappointed.
 
@@ -2976,7 +2978,7 @@ I don't remember the other answers.
 
 ### The future
 
-I'm so tired of doing this. I hate it so much, it's so lonely. I think I'll be done doing them now.
+I'm so tired of doing these surveys. I hate it so much, it's so lonely. I think I'll be done doing them now.
 
 ## Have you ever been in love?
 

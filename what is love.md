@@ -3467,6 +3467,16 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 
 A young Mexican Catholic man and gym bro. He still has my number but hasn't texted me in a long time. He doesn't really belong on this list. He's a genuine guy, a good guy. But he's the only person who still has my number and still might text me one day.
 
+## The seniors table
+
+At the McDonald's in my hometown, there are two groups of seniors who come in every morning, one at 5am for an hour, and one at 7am for an hour or two. Some of these guys have known each other about half a century, and it's just a routine to get together every morning.
+
+About halfway through my homeless experiment in Chicago, I got so bored that I opened an old online video game I hadn't played in a long time, Quake Live. I found two Chicago servers that each had about 20-30 people. So I played in these servers for a lot of the weekdays.
+
+It turns out, they're the exact same thing. These guys have known each other for decades, since multiplayer online Quake essentially came out in the 90s. Many of them have played with little intermission during that whole time. Some of them popped in and were greeted with people saying "I haven't seen you in years!"
+
+It occurred to me, this is the same thing a bunch of guys who regularly have a poker night are doing. It's just an excuse to hang out and do something to kill the boredom, and enjoy each other's company. The activity, whatever it is, provides the context so that they all have a common baseline expectation, whether coffee or cards or a video game where you see who can kill each other the most. Surprisingly, many of the Quake Live players are retired, and at least one woman is 70 years old. Shoutouts to Sheriff, guac, Nice Beaver!, Drunken_brewmaster, 
+
 ## Quake Live players
 
 Halfway through my homeless experiment in Chicago, I got so bored that I looked up what old games I had on my computer, and found Quake Live. I had forgotten entirely about this, having last played it over a decade ago.

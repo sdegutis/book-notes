@@ -469,6 +469,28 @@ and all three are mostly done.
 
 
 
+Lately I've wondered if Thomas More made the right decision to be silent and not voice his beliefs. Isn't it more glory to God to stand on the truth? But I see why. He didn't want to presume God would be happy with him. There's also natural human fear of death which, without a supernatural inspiration from God, is something we should avoid and not rush into. It was also a difficult moral question, or at least may have seemed so in the moment, and so he may have not wanted to be outspoken when uncertain. It's also easy to be outspoken in such matters out of a secret pride event unknown to ourselves. Perhaps he was aware of this and wanted to avoid it, not being sure his heart was sound. Perhaps he knew he might be throwing himself right into temptation. In the biography, Will Roper said that, on the boat ride to the jail, Thomas More mentioned in passing that he had "won the field," meaning, conquered his desires. Perhaps before that point, he had not yet conquered them, and thought he might be putting himself in way of temptation by allowing himself to be bribed more easily with pleasures in order to lie and be set free.
+
+I forgot where I was going with this... Oh right. I often wonder lately whether he was making the right choice. What is there in this life that's good, that's not present in the next life to a far better degree? It's difficult to even say that the pleasure of union between man and woman is absent, because, although it might be present in a different form, the day after Judgment Day is called, by Scripture, the Wedding between the Son of God and his Bride, the Church. That's obviously not to say it will be a physical, carnal union as we know it now, but that the union we have now is a physical analogy of the spiritual bliss and unity that we will all have with one another beginning at that moment, a unity that is only hinted at, and foretold, and desired, but not fully fulfilled, by hugs and kisses and more.
+
+Anyway, I wondered if Thomas More was still hanging onto something in this life. In the movie, he talked about retiring and enjoying playing with his future grandkids. What's the point of retiring and waiting around to die?
+
+
+
+Boobs. Very delicate topic to speak of carefully and rarely.
+For babies a sign of love and food. For men, of generosity and generativity, of love and life.
+Female doesn't exist apart from male. Made to be helper of man. Wife and mother.
+Male does not exist apart from female. Man is born of woman. Mother and son. Prophecy of Genesis.
+Many women hate this part of themselves, seemingly because it exists purely for the sake of others.
+It becomes a sort of reminder that they are not the main character of the story.
+But that's not true. Every individual soul is the main character of his or her own story in life.
+The relation we have to other people is mere context, not really mattering in the big scheme of things.
+And besides, one one is ever *truly* independent. Independent men exist to server *others*.
+Hence, I think, St. Paul says "she who is self-indulgent is dead, even while she lives."
+His next sentence applies to men, pointing out their guaranteed common moral responsibility to others.
+
+
+
 ## Quotes
 
 

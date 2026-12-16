@@ -2866,8 +2866,8 @@ No		46	%24
 > "Oh, well, I hope you enjoy your time in the UK."
 > 
 > "I hope horrible things happen to you for the rest of your life."
->
-> Matan Even interviewing a possessed foreigner
+> 
+> Matan Even interviewing a possessed sexual predator
 
 ### Results
 
@@ -2883,11 +2883,11 @@ About 3/4 think some people are beyond hope.
 
 ### Discussions
 
-A few people who put *No* said "Trump" or "politicians."
+A few people who put *Yes* said "Trump" or "politicians."
 
-One person who put *No* said "rapists."
+One person who put *Yes* said "rapists."
 
-A few people who put *No* simply said "Jesus," or "I'm a Christian." For a few of them, I tried to clarify that I meant in *this* life, and not simply that a person can go to heaven. But it was hardly worth saying for every person.
+A few people who put *No* simply said "Jesus," or "I'm a Christian." For a few of them, I tried to clarify that I meant in *this* life, and not simply that a person can go to heaven. But it was hardly worth clarifying for every person.
 
 There was a discussion about whether redemption means being rehabilitated or paying off a debt owed to society.
 

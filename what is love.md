@@ -3051,12 +3051,11 @@ One young woman who put *No* was someone I'd seen a few times with her friend, b
 
 ### Results
 
-| Answer    | #   | %   |
-| --------- | --- | --- |
-| Never     | 26  | 19% |
-| Sometimes | 64  | 45% |
-| Often     | 38  | 27% |
-| Always    | 13  | 9%  |
+*Answer*		#			%  
+Never				26		19%
+Sometimes		64		45%
+Often				38		27%
+Always			13		9% 
 
 ### Demographics
 

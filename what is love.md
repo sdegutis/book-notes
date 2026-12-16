@@ -3309,7 +3309,7 @@ He works with a non-profit organization that deals with conserving nature, so he
 
 Anyway he told me he and his coworker, a young woman, are the only ones still working in Chicago, since all the others left to California, so he had to just sit back while they get rich.
 
-I asked what he would want to do if he could do anything at all, and he told me he wanted to play piano, that he plays a lot of improv and experimental music with things like "prepared piano" and other similar synth music. He doesn't have a YouTube channel but he has a BandCamp [here](https://bmummy.bandcamp.com).
+I asked what he would want to do if he could do anything at all, and he told me he wanted to play piano, that he plays a lot of improv and experimental music with things like "prepared piano" and other similar synth music. He doesn't have a YouTube channel but he has a BandCamp (bmummy).
 
 It came up that he is a Communist and I told him that's so sad, since of course I'm Catholic. He said, respectfully, he also doesn't understand why I'm Catholic.
 
@@ -3486,6 +3486,8 @@ For example, to entertain myself, I would leave the match and spectate just befo
 > Westley: *Death first!*
 >
 > *The Princess Bride*
+
+Despite my constant failures, I have still tried throughout the past year to make friends and fall in love. But, being a complete idiot, I have done it all the wrong way, every single time.
 
 ## The philosopher girl
 

@@ -1243,7 +1243,7 @@ My tentative plan next week is to do "Do you feel worthy of love?" I wonder what
 
 > "Life *is* pain, Highness. Anyone who says differently is selling something."
 > 
-> Dread Pirate Roberts, *The Princess Bride*
+> The Dread Pirate Roberts, *The Princess Bride*
 
 I am not happy, generally. I am often distracted or thoughtless, and sometimes giddy or excited, and sometimes content or peaceful, or sometimes nostalgic or poignant. But never happy.
 
@@ -2934,7 +2934,7 @@ Some people said there is no place for any of us, we just have to make do with e
 
 One young man from Moody Bible Institute stopped and talked with me for a while. I don't remember our conversation, except that he said he liked my book topics. (I was talking about my upcoming books, not this one.)
 
-## The young woman
+### The young woman
 
 One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But it didn't occur to me that lately it's common for liberals to avoid shaving their legs, but only because they are experimenting with not conforming to feminine gender roles.
 

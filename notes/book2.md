@@ -475,6 +475,11 @@ and all three are mostly done.
 Monsieur Vincent quote about judges
 
 
+> "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
+> 
+> Donnie Darko, *Donnie Darko*
+
+
 > "The law is not a light for you or any man to see by! The law is not an instrument of any kind! The law is a causeway, upon which, so long as he keep to it, the citizen may walk safely in matters of the conscience!"
 > 
 > Thomas More, *A Man For All Seasons*

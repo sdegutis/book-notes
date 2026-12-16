@@ -2578,9 +2578,9 @@ Personally I believe in free speech. In another book I published, the newest Doc
 
 *October 25, 2026*
 
-> "This is Aristotle, thought to be the smartest man on the planet. He believed that the earth was the center of the universe and everybody believed him because he was so smart. Until another smartest guy came around, Gallileo, and he disproved that theory, making Aristotle, and everybody else on earth, look like a *bitch*!"
+> "If there’s no immortality of the soul, then there’s no virtue, and everything is lawful."
 > 
-> Mac, *It's Always Sunny in Philadelphia*
+> *The Brothers Karamazov*, Dostoyevsky
 
 ### Results
 
@@ -2594,7 +2594,7 @@ Wow, the *vast majority* believes in the supernatural! I honestly went into this
 
 Those who said *Real* were fairly mixed in every way.
 
-Those who said *Fake* were almost entirely white people, but fairly diverse in gender and age. The only non-white person was a young filipino-ish woman.
+Those who said *Fake* were almost entirely white people, but fairly diverse in gender and age. The only non-white person was a young Filipino-ish woman.
 
 ### Discussions
 
@@ -2616,17 +2616,17 @@ One young man who said *Fake* said that everything is scientific, and if we disc
 
 ### Song of the Day
 
-Third Eye by Tool
+Third Eye by Tool.
 
-Honestly the song is more about drugs than the supernatural. But the drummer has a fascination with the occult. And the song was probably written after a Peyote experience. And it seems likely they believe in *something* supernatural.
+Honestly the song is more about drugs than the supernatural, and it was probably written after a Peyote experience. But the drummer has a fascination with the occult, and it seems likely they believe in *something* supernatural.
 
 ### The crashout
 
 For the first time ever (I think), I just crashed out and left my survey early.
 
-It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks.
+It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks, and, shortly after, threw it away and left.
 
-Anyway, I threw away the survey and waited for my YouTube Premium downloads to finish. Matan Even hosted a mock debate I wanted to watch.
+Anyway, I threw away the survey and waited for my YouTube downloads to finish. Matan Even hosted a mock debate I wanted to watch.
 
 While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 
@@ -2634,7 +2634,7 @@ He said he had been thinking of me all week, and that he drove to Chicago to see
 
 Anyway, I ranted to him about life and we talked about religion and he bought me food and beer and then I left and caught my train.
 
-But it was quite cathartic and helpful. I think God brought him to me at that moment for my sake more than his, though he kept saying how surreal it was that he was in that situation, himself being an introvert.
+But it was quite cathartic and helpful. I think God brought him to me at that moment for my sake more than his, though he kept saying how exciting and surreal it was that he was in that situation, himself being an introvert.
 
 ## My crashout
 
@@ -2658,15 +2658,15 @@ The drawing at the top of this page was created a year ago, by a young woman who
 
 This holds true with everyone I meet. The more I interact with them, the more they become afraid of me. Nothing I've ever tried has fixed this. My every attempted solution inevitably fails.
 
-I am Frankenstein's monster. Every day, I curse God for making me this way, for allowing the ruin of my life before it began. I pray for death daily, a prayer not yet granted.
+I am Frankenstein's monster. I have often cursed God for making me this way, for allowing the ruin of my life before it began. I have prayed for death so many times, though God has not yet granted it.
 
 The fact that God still denies this request, either as a reward or a punishment, indicates that I have yet more work to do. It's clear as day that he's waiting on *me*.
 
-But what is it that I must first do? What Frankenstein's monster does, of course: destroy the ideologies that robbed me of a chance to be happy, obliterate the lies that stole my life from the very cradle.
+But what is it that I must first do? What Frankenstein's monster does, of course: destroy the ideologies that robbed me of a chance to be happy, obliterate the lies that stole my life from the very cradle I was born into.
 
 Like Samson destroying his captors with his dying breath, I will pick up the pen, write until my fingers bleed, and remove every shadow of a doubt, from every mind on earth, that these ideologies can produce anything but rotten fruit.
 
-But you can't fight fire with more fire. You catch more bees with honey than vinegar. So my book will not be a villainous rant. Rather, I will describe the beauty I see in life, the poetic, mystical way I view reality.
+But you can't fight fire with more fire. You catch more bees with honey than vinegar, says St. Francis de Sales. So my next book will not be a villainous rant. Rather, I will describe the beauty I see in life, the poetic, mystical way I view reality.
 
 This is my only purpose and goal in life now. I am no longer hoping to make friends. I am no longer hoping to fall in love. I am no longer hoping to become normal.
 
@@ -2684,7 +2684,7 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 
 I started doing these surveys a year ago. Originally, they were not for my book. I did them because I had nothing else to do.
 
-I had just lost my family and home to divorce. I had lost my last software client to AI. It was Sunday, and I felt utterly alone.
+I had lost my family and home to divorce. I had lost my last software client to AI. It was Sunday, and I felt utterly alone.
 
 The first survey I remember doing was "how alone do you feel?" I just wanted to interact with someone, *anyone*. These surveys were the only reason I wasn't alone on my last birthday.
 
@@ -2698,17 +2698,17 @@ So I'll do one more survey, just to say goodbye. I'm torn between two potential 
 
 I'm glad someone suggested the destiny question. I've been thinking about it constantly for years. Part of me wonders if I'm cursed to isolation.
 
-But I also realized I've been trying to *deserve* love. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they *want* to be.
+But I also realized I've been trying to *deserve* love and friendship. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they simply *want* to be there, and for no other reason.
 
-While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I learned half of it on piano. But I have no one to play it for. So why learn the rest?
+While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I learned half of it on piano. But I have no one to play it for. So why learn the rest? Maybe the saints and angels in Heaven will appreciate it.
 
 ## Is the male loneliness epidemic real?
 
 *November 6, 2026*
 
-> "That's what's so illogical, you know, about being a smurf… what's the point of living, if you don't have a dick?"
+> "How's that working out for you, being clever?"
 > 
-> Donnie Darko, *Donnie Darko*
+> Tyler Durden, *Fight Club*
 
 ### Results
 

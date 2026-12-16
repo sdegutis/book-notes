@@ -3151,9 +3151,9 @@ Once, last winter, he got a girlfriend, and they were inseparable. Eventually sh
 
 Then, as this winter was starting, he meets another woman, a taxi driver. He seemed absolutely smitten. I asked if he thinks it's true love, and he said absolutely. He said the girl wants nothing from him. That every other person always wants something from you, but she wants nothing from him.
 
-He said it makes him want to get up and get a job, to get out and do something, and that he's already putting together his resume and applying for jobs. He said every guy acts manly, but as soon as they get physical touch from a woman, even just on the back of the neck, he melts, because men need this kind of physical affection.
+He said it makes him want to get up and get a job, to get out and do something, and that he's already putting together his resume and applying for jobs. He said every guy acts manly, but as soon as they get physical touch from a woman, even just on the back of the neck, he melts, because men need this kind of physical affection. I think he might be right.
 
-I think he might be right.
+Then one day, he's back at McDonald's. He says they're still together, but he just needs space. But then he proceeds to tell me about how the cops were called because he was being loud like he always is, and how he taunted them because he doesn't have a criminal record and wasn't breaking any laws.
 
 ## The homeless witches
 

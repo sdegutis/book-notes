@@ -3054,7 +3054,7 @@ One young woman who put *No* was someone I'd seen a few times with her friend, b
 
 ### Demographics
 
-Most if not all people who put *Never* were either young-ish black people (mostly men) or rich white women.
+Most if not all people who put *Never* were either young-ish black men, or rich white women.
 
 Besides that, I didn't see any patterns.
 
@@ -3066,13 +3066,13 @@ The first *Always* besides me was an artsy young woman who was in too much of a 
 
 A young black man I've talked to often put *Sometimes* and said it used to be *Often* but said he's been working on himself. He said it comes from how he used to be an asshole.
 
-One SAIC student put *Often* and wrote "not always a bad thing" and explained that it's because she met some of her best friends while falling over, both figuratively and literally, and they helped her back up, so falling over gives people a chance to help and support you.
+One SAIC student put *Often* and wrote "not always a bad thing" and explained that it's because she met some of her best friends while falling over, both figuratively and literally, and that they helped her back up, so falling over gives people a chance to help and support you.
 
-One young mexican man, an Uber eats biker, stopped and looked intently at the sign, and thought about it while other people answered, and then marked *Always*. When I asked why, he simply pointed to his bike.
+One young Mexican man, an Uber Eats biker, stopped and looked intently at the sign, and thought about it while other people answered, and then marked *Always*. When I asked why, he simply pointed to himself being on that bike.
 
 One person, I think a young black man, put *Sometimes*, adding that "sometimes I lose, sometimes I win, that's just how life works."
 
-One black guy put *Never* and said "I'm always winning," and added, "I'm working right now, I'm alive."
+One black guy put *Never* and as he walked away, he said "I'm always winning," and added, "I'm working right now, I'm alive."
 
 One black woman put *Never* and when I asked why, said, "just trying to remain positive."
 
@@ -3088,23 +3088,7 @@ One young black woman put *Never* and said "to be brief, it's a mindset."
 
 One young Latina woman put *Never* and when I asked why, she said "I'm winning."
 
-A few young women who marked *Always* said it's a good thing, or it's the best thing. I asked one of them if she meant being a loser in the sense of being counter-cultural, and she said yeah. I asked because she was dressed that way.
-
-### The nature conservationist
-
-A man about my age came and talked to me again today. I first met him in the summer when I lived in Chicago, and we've talked several times since then.
-
-He works with a non-profit organization that deals with conserving nature, so he works out on the street for commission. A few times while I was talking to people, he tried to do his thing and sell them stuff.
-
-Anyway he told me he and his coworker, a young woman, are the only ones still working in Chicago, since all the others left to California, so he had to just sit back while they get rich.
-
-I asked what he would want to do if he could do anything at all, and he told me he wanted to play piano, that he plays a lot of improv and experimental music with things like "prepared piano" and other similar synth music. He doesn't have a YouTube channel but he has a BandCamp [here](https://bmummy.bandcamp.com).
-
-It came up that he is a Communist and I told him that's so sad, since of course I'm Catholic. He said, respectfully, he also doesn't understand why I'm Catholic.
-
-He said most Catholics he met aren't *really* Catholics, elaborating that they don't actually practice it. I told him that a young woman tried to hook up with me over the summer, and it was difficult to turn her down, but that I had to stick with my morals and act with integrity.
-
-He also said that Catholicism is responsible for basically *all* the genocides in the history of the world. I added that atheism and other religions have contributed too, and that I think it's just a *human* thing to genocide, that humans in general tend to like to kill other humans.
+A few young women who marked *Always* said "it's a good thing," or "it's the best thing." I asked one of them if she meant being a loser in the sense of being counter-cultural, and she said yeah. I asked that because she was dressed in that style.
 
 ## Is true love real?
 
@@ -3317,6 +3301,22 @@ He came to me a few more times, and we played chess a few more times, sometimes 
 The next time I saw his chessboard was in the Taco Bell. Someone who loitered there often, he offered to play chess with me, after seeing me there a few times. But it was the homeless man's chess board. I only played with him once. I think I asked where he got the board, and I think he lied.
 
 The next time I saw the homeless man, he didn't have a chess board. I think he told some story about losing it or forgetting it, but I think it was stolen from him. I offered to buy him a new one. I only saw him once or twice after that, but I had forgotten to buy him the new chess set. I never saw him again.
+
+## The nature conservationist
+
+A man about my age came and talked to me again today. I first met him in the summer when I lived in Chicago, and we've talked several times since then.
+
+He works with a non-profit organization that deals with conserving nature, so he works out on the street for commission. A few times while I was talking to people, he tried to do his thing and sell them stuff.
+
+Anyway he told me he and his coworker, a young woman, are the only ones still working in Chicago, since all the others left to California, so he had to just sit back while they get rich.
+
+I asked what he would want to do if he could do anything at all, and he told me he wanted to play piano, that he plays a lot of improv and experimental music with things like "prepared piano" and other similar synth music. He doesn't have a YouTube channel but he has a BandCamp [here](https://bmummy.bandcamp.com).
+
+It came up that he is a Communist and I told him that's so sad, since of course I'm Catholic. He said, respectfully, he also doesn't understand why I'm Catholic.
+
+He said most Catholics he met aren't *really* Catholics, elaborating that they don't actually practice it. I told him that a young woman tried to hook up with me over the summer, and it was difficult to turn her down, but that I had to stick with my morals and act with integrity.
+
+He also said that Catholicism is responsible for basically *all* the genocides in the history of the world. I added that atheism and other religions have contributed too, and that I think it's just a *human* thing to genocide, that humans in general tend to like to kill other humans.
 
 ## The prostitute
 

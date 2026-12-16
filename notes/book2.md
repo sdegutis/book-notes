@@ -506,10 +506,6 @@ Monsieur Vincent quote about judges
 
 
 
-> "How's that working out for you, being clever?"
-> 
-> Tyler Durden, *Fight Club*
-
 
 
 
@@ -550,8 +546,7 @@ Monsieur Vincent quote about judges
 
 
 > "You know, we've been going together for like two weeks..."
-> "Yeah? .... You want to kiss me?"
-> "I just want it to be at a time when.. it reminds me just---"
+> "Yeah? .... You want to kiss me? [...] I just want it to be at a time when.. it reminds me just---"
 > "---when it reminds you how beautiful the world can be?"
 > "Yeah... and right now there's some fat guy over there staring at us."
 >
@@ -606,10 +601,6 @@ Monsieur Vincent quote about judges
 
 
 
-
-> "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you. And I'm sorry. You didn't react at the time, so I was worried it sailed right over your head, which would have made this apology seem insane. That's why I had to call you garbage a second time just now."
->
-> GLaDOS
 
 
 

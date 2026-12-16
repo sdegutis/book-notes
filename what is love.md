@@ -3230,6 +3230,16 @@ Later, probably another night, she came up to me again and asked for money. I to
 
 ## The duster guy
 
+A homeless man I met in my hometown years ago, because he's often at the McDonald's. Last winter, I sat down and talked with him for a while. We were about the same age, and so we both grew up playing the same video games and watching the same movies. It was a fun little trip down nostalgia lane, and helped me to see him as a person just like me.
+
+When I asked what he wanted out of life, if he could have anything he wanted, he said he wanted to get married and have a family. He has a smart phone, like almost all homeless people do, and he was always looking up cheap ways to buy land or small cottages out in the woods.
+
+Apparently he gets about $1,100 from social security checks every month. He told me he was diagnosed with schizophrenia. The weed guy told me that this guy used to use those checks to buy all the homeless people things or just give them $100 each. Now he just spends it all on computer duster cans, which he huffs, and then goes out panhandling for the rest of the month to afford more dusters.
+
+A few weeks before I moved to Chicago, he told me he was going to get a job doing DoorDash. I offered to sell my car to him. He was enthusiastic about it at first, but eventually changed his mind last minute.
+
+A few days before I moved to Chicago, he walked past my table at McDonald's as I was sketching, and said to me, "why do you keep trying to draw? You're not good at it. You should just give up." He wasn't angry at me, he didn't have the slightest hint of hatred or malice in his eyes, he was simply speaking from the heart.
+
 # Other people I've met
 
 > "Who are you?"

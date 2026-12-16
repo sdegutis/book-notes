@@ -2286,7 +2286,7 @@ Someone made the point that you may be an asexual person, that is, having no sex
 
 Someone made the point that if your partner is disabled, or becomes disabled while together, you can still be in love with them.
 
-One black man of about 60 who put No, said in a very vulgar way that he essentially can't control himself, and that if he ends up sexually aroused, he can't resist making love to his woman.
+One black man of about 60 who put No, said in a very vulgar way that he essentially can't control himself, and that if he ends up sexually aroused, he can't resist having sex with his woman.
 
 One person who put No asked, then what's the point of a relationship?
 
@@ -2368,7 +2368,7 @@ I was quite surprised how few people were tested. Some people brought up that it
 
 Many people who put Likely said they either have or may have ADHD. One said there are too many misdiagnoses.
 
-One relatively normal looking young man put Likely and said "I just ran 26 miles, something must be wrong with me." For context, he just finished the Chicago Marathon.
+One relatively normal looking young man put Likely and said "I just ran 26 miles, something must be wrong with me." He had just finished the Chicago Marathon.
 
 One very flamboyant homosexual man said Likely explaining that he tries to sleep with everyone he meets.
 

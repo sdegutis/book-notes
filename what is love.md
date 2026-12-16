@@ -7,6 +7,10 @@ layout: my-fancy-layout
 
 *Summer of 2022*
 
+> "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
+> 
+> Jacob Collier
+
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
 There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
@@ -1826,9 +1830,9 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 *August 22, 2026*
 
-> "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
+> "We cannot permit a whole mass of people to swarm through the poor houses, leading almost animal lives, gradually deprived of all awareness, except that of hunger and fear. No. No."
 > 
-> Jacob Collier
+> Adam Chmielowski, *Our God's Brother*
 
 This summer, I spent 99 days sleeping on the sidewalks of downtown Chicago.
 
@@ -3114,6 +3118,12 @@ TODO: redo this survey and write this section
 > *The Princess Bride*
 
 Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives are an interesting part of the human experience that feels relevant to this book, and I've learned life lessons just from meeting them.
+
+# Homeless people I've met
+
+> "I learned something awful last night. I realized that, before saving their souls, we need to allow the poor to live a life of awareness. To have a conscience."
+> 
+> St. Vincent de Paul, *Monsieur Vincent*
 
 ## The philosopher girl
 

@@ -3109,75 +3109,11 @@ A few young women who marked *Always* said "it's a good thing," or "it's the bes
 
 TODO: redo this survey and write this section
 
-# People I've met
-
-> "Who are you?"
-> 
-> "No one of consequence."
-> 
-> *The Princess Bride*
-
-Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives are an interesting part of the human experience that feels relevant to this book, and I've learned life lessons just from meeting them.
-
 # Homeless people I've met
 
 > "I learned something awful last night. I realized that, before saving their souls, we need to allow the poor to live a life of awareness. To have a conscience."
 > 
 > St. Vincent de Paul, *Monsieur Vincent*
-
-## The philosopher girl
-
-She was the first person I met. I didn't realize she was an SAIC student. I had sat down with a sign, one of my very first signs, at the end of the summer of 2025, which said "will debate theology for a nickel." She was one of only two people to come up to me. We had a long conversation, probably 45 minutes, halfway through which she stopped bending over and sat down next to me. She was naming philosophers I'd never heard of, and I was naming ones she'd never heard of, and we talked about many topics. She told me her heart longs to find ways to help other people. A young man joined our conversation, someone she had met once or twice. She later told me that she had went on a date with him once, but that he seemed too interested in himself and not really interested in her and her thoughts.
-
-I saw her a few more times. One of them I remember vividly. It was a cold December day, and she showed me a paper she had written and printed and was going to show one of her professors she was going to have coffee with. We talked about the nature of communication, and of romantic relationships. There was one point in that conversation where it was a perfect opportunity for me to smoothly relate the conversation to her and ask her to go on a date, so I did. Immediately after that, a large truck blared its horn for a solid 15 seconds, so loudly that we couldn't hear each other and had to stand there in awkwardness, laughing together at the perfectly awful timing.
-
-When we could hear each other again, I mentioned my desire to find romance while being celibate. She asked why I was firm on being celibate. I told her one of my reasons is because I want to make sure that the person I'm with is with me for *me*, because they actually enjoy my company, and that they're not just using me selfishly. She insisted, multiple times, that it's entirely possible for a person to want to be with you physically, and for it to *not* be selfish.
-
-Seeing that I wasn't going to convince her on that point, I added there were other reasons, too, such as wanting to follow the ideal of Joseph and Mary, the parents of Jesus, who were celibate their whole lives. She said, "you're still trying to be virtuous?" with palpable disappointment mixed with a little pity. I added that it wouldn't be appropriate for me to hook up with an SAIC student, as word would get around, and people would think I'm only doing my signs and surveys for that purpose. She suggested that I shouldn't care what other people think.
-
-She saw me again during my *Looking For My Soulmate* experiment, and she's the one who told me that it seems I'm looking for a female version of myself. I think, in retrospect, I might have been, but more so I was looking (at the time) for my Marla Singer.
-
-I saw this same woman one night during the summer, during my *Homeless 99 Days in Chicago* experiment, when I was laying down to sleep on the sidewalk less than a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. My heart jumped when I saw her, and then felt crushed, realizing I would never see or hear from her again, which to this day has been true.
-
-The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
-
-## The worse advice girl
-
-The most recent person I met was a young woman, who came out holding a sign that said "even worse advice, $2". She told me she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
-
-We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
-
-As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later, and I asked for the photo her friend took of us. We texted a little more, and made tentative plans to hang out after her finals were over.
-
-But being impatient and wanting to publish my book this upcoming week, and having a feeling of eager excitement, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
-
-## The teacher
-
-This woman was fairly eccentric, a little younger than me. I first met her when I was selling terrible advice, she walked up to me and some young women as I was giving them terrible advice they paid for and were enjoying. She joined into the conversation very comfortably but somewhat awkwardly.
-
-After I was done giving them bad advice, I had a feeling about her that she was odd, but perhaps in a good way. So before she reached the end of the block, I ran after her to ask if she wanted to get coffee and talk for a bit. She was glad to.
-
-As we passed by the mall, she asked if I wanted to go into there and check out this or that place. She seemed fairly spontaneous. I said no, that I just wanted to sit down at a familiar coffee shop, and she asked if I was banned from the mall, which of course I'm not.
-
-I asked if she had a place to sleep, and she said yes but with only room for one person. We both seemed to be gauging whether the other was homeless, and both seemed a little suspicious. After I found out she was a Christian, and had fairly normal Protestant views, I felt more comfortable, perhaps excited, and invited her to sit with me at Panera.
-
-We sat and talked about the Bible and about our views on relationships and our hopes and dreams. It was like a date, but more of a mutual interview. She was doodling in her notebook, or the margins of her Bible, I forget which, as both had doodles in it.
-
-I asked for her phone number and she said she doesn't have one, only an email. She said she was a teacher at the local high school, and kept bringing up stories of her students and how she was guiding them to God and witnessing to them.
-
-After we talked a bit more, I left, and she stuck around to chat with the cashier at Panera about her students. I still couldn't tell whether she was homeless, but that wasn't a big concern of mine, as she seemed sane.
-
-I emailed her asking if she had a suggestion for my next survey, and she said I should do one asking people if they have accepted Jesus as their Lord and Savior. I replied that such a survey would not suit my style, nor would it be an effective form of evangelization, but that she's welcome to come hang out with me while I do my next survey. She decided not to go. I emailed her and said I'm confident God does not want us to be together.
-
-## The eccentric girl
-
-I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
-
-The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
-
-We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
-
-I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.
 
 ## The meth guy
 
@@ -3207,33 +3143,6 @@ One day I asked if he was ready to discuss his views on love and life. These are
 
 I last saw him just before I moved to Chicago, and didn't see him when I moved back.
 
-## The autistic girl
-
-> "don't put our interaction in your book."
->
-> *The autistic girl, in a text*
-
-Sometime in November 2026, I was doing a survey, when a young woman came up, seeming very excited about the survey, and asked if she could ask me questions. She asked me quite a few, and her excitement was charming.
-
-I asked her quite a few extra questions of my own, but ones geared towards seeing if she was potentially someone I could fall in love with for my book. She kept moving out of the way of pedestrian traffic when there was already plenty of room, which was slightly adorable.
-
-I got her number and said we should hang out some time, and we kept talking, for a total of about 45 minutes. She said she goes to a nearby college, that she rejects gender norms, and that she was diagnosed autistic. I don't remember much else we talked about, but I just remembered it seemed like we could be good friends.
-
-Eventually I brought up the idea that I'm looking to fall in love with someone, while remaining radically celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
-
-A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and I said I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
-
-She texted back a few times, and each time we talked for a little bit, and then I deleted her number. Most of the conversations I don't remember at all, except that she was surprised I was giving up on trying to make friends, and tried somewhat to convince me not to. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
-
-At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me. It seemed to have the opposite effect.
-
-A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. A few days later, out of nowhere, she texts me around lunch, demanding that I not include my interactions with her in my book.
-
-All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many more I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
-
-Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
-
-
 ## The weed guy
 
 There's a homeless guy I've known in my hometown for a few years, since he practically lives at the McDonald's. He's friendly to everyone, complimenting people liberally.
@@ -3249,30 +3158,6 @@ I think he might be right.
 ## The homeless witches
 
 In my hometown I've met or at least seen most of the homeless people that come through here. Three out of the five homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
-
-## The art students
-
-When I first started my social experiments on the corner of State and Randolph, I had no idea there was a residency for SAIC, the School for the Art Institute of Chicago, literally a few feet from me. Needless to say, I met a disproportionate number of art students over the past year.
-
-A few of them never talked to me, never even looked at me. Some of them walked by with their noses in the air, some walked by with their eyes down to the ground. But many of them stopped to do my surveys. Eventually some of them began to give detailed answers on their thoughts, or just have general conversations with me.
-
-I don't remember most of them, or our conversations, though I wrote down their thoughts in previous chapters, when applicable and unique. Some of them hung out with me when I was taking breaks in the alley behind the school. According to the tour guides who often went through there, that alley was called Death Alley because of a theater fire long ago, and some believe it's haunted. Being a Catholic, I don't.
-
-Some of them told me that my surveys are legitimate performance art. Some told me that my survey topics are often discussed in their classes, and that I'm a bit of a celebrity in their school, rather unfortunately. But that was last school year. After the summer experiment of being homeless in Chicago for 99 days, I bet popular opinion of me in that school has probably dropped significantly.
-
-## The principled guy
-
-While I was doing the homeless experiment, laying down next to my homeless survey, one man came up to me and talked to me like I was a normal human being. He asked me questions about why I was doing the survey, and we talked a bit about our similar careers. I mentioned that my last software client was stolen from me by AI a few years ago. He said he is firmly against AI, but is not forced to use it by his employers.
-
-After I moved out of Chicago, I saw him again, riding his bike. He said his boss still hasn't fired him, but that they told him to no longer preach against AI at work. We agreed it would have been useless anyway, as the people who don't yet agree with him are not likely to change their minds at this point. He said he's looking forward to my book, and I wonder if he'll read this part and recognize that it was him. The one other thing I can remember is that he avoids all social media except reddit. I have a lot of hope for this man.
-
-## The amateur filmmaker
-
-When I was selling Terrible Advice one day, a man came up and asked if I had ever thought about acting. He gave me his number and said he's looking for someone to play a part in a movie he's shooting. I was open to it, as this was shortly after I started my summer experiment.
-
-So I checked out his YouTube channel and found a lot of amateur short film experiments, which I thought were somewhat interesting, though not impressive. We met up at a coffee shop one morning to discuss the vision he had for the film, and the role he had in mind for me, which was literally just me selling Terrible Advice to the main character.
-
-I still said I was open to it, though the movie sounded even less interesting than I'd hoped. Eventually I emailed him and said I don't think I'm the right man for the part.
 
 ## The two travelers
 
@@ -3337,6 +3222,129 @@ His story is partly documented in the crack head story, as they were friends. Bu
 
 The last time I saw him, I was playing chess with the chess player next to Walgreens. We heard a commotion nearby, and looked over. At the entrance to the Walgreens, he was there, surrounded by police officers, and arguing loudly with them. The chess player said "that guy's a bully," and that he's finally getting what was coming to him for it. I'm not sure if he got arrested, I think he did. That was mid summer, and I've never seen him again.
 
+## The prostitute
+
+I only saw her a few times during the summer when I lived in Chicago. Maybe twice. The first time I saw her, she was with a man and I didn't know she was a hooker. They sat down next to me, and she told me they were together. They were sitting down in death alley, and it was late at night. I offered them a beer and they declined, saying beer does nothing to them now, and they proceeded to smoke crack out of a crack pipe. I immediately got up and left.
+
+Later, probably another night, she came up to me again and asked for money. I told her I only had $5 on me, and she offered sexual acts for it. I told her I was only looking for love, not sex, and suggested she would be happier if she found true love. I asked if she believed in true love like in the fairy tales, and she said no. I told her I could get sex for free if I wanted, and she scoffed, saying what she has to offer is far better than free sex. She eventually left when she realized I wasn't going to pay for sex.
+
+## The duster guy
+
+# Other people I've met
+
+> "Who are you?"
+> 
+> "No one of consequence."
+> 
+> *The Princess Bride*
+
+Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives are an interesting part of the human experience that feels relevant to this book, and I've learned life lessons just from meeting them.
+
+## The philosopher girl
+
+She was the first person I met. I didn't realize she was an SAIC student. I had sat down with a sign, one of my very first signs, at the end of the summer of 2025, which said "will debate theology for a nickel." She was one of only two people to come up to me. We had a long conversation, probably 45 minutes, halfway through which she stopped bending over and sat down next to me. She was naming philosophers I'd never heard of, and I was naming ones she'd never heard of, and we talked about many topics. She told me her heart longs to find ways to help other people. A young man joined our conversation, someone she had met once or twice. She later told me that she had went on a date with him once, but that he seemed too interested in himself and not really interested in her and her thoughts.
+
+I saw her a few more times. One of them I remember vividly. It was a cold December day, and she showed me a paper she had written and printed and was going to show one of her professors she was going to have coffee with. We talked about the nature of communication, and of romantic relationships. There was one point in that conversation where it was a perfect opportunity for me to smoothly relate the conversation to her and ask her to go on a date, so I did. Immediately after that, a large truck blared its horn for a solid 15 seconds, so loudly that we couldn't hear each other and had to stand there in awkwardness, laughing together at the perfectly awful timing.
+
+When we could hear each other again, I mentioned my desire to find romance while being celibate. She asked why I was firm on being celibate. I told her one of my reasons is because I want to make sure that the person I'm with is with me for *me*, because they actually enjoy my company, and that they're not just using me selfishly. She insisted, multiple times, that it's entirely possible for a person to want to be with you physically, and for it to *not* be selfish.
+
+Seeing that I wasn't going to convince her on that point, I added there were other reasons, too, such as wanting to follow the ideal of Joseph and Mary, the parents of Jesus, who were celibate their whole lives. She said, "you're still trying to be virtuous?" with palpable disappointment mixed with a little pity. I added that it wouldn't be appropriate for me to hook up with an SAIC student, as word would get around, and people would think I'm only doing my signs and surveys for that purpose. She suggested that I shouldn't care what other people think.
+
+She saw me again during my *Looking For My Soulmate* experiment, and she's the one who told me that it seems I'm looking for a female version of myself. I think, in retrospect, I might have been, but more so I was looking (at the time) for my Marla Singer.
+
+I saw this same woman one night during the summer, during my *Homeless 99 Days in Chicago* experiment, when I was laying down to sleep on the sidewalk less than a block away from where we first met. She passed by, and it was fairly obvious that I was in her line of vision, but she didn't make eye contact. My heart jumped when I saw her, and then felt crushed, realizing I would never see or hear from her again, which to this day has been true.
+
+The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
+
+## The worse advice girl
+
+The most recent person I met was a young woman, who came out holding a sign that said "even worse advice, $2". She told me she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
+
+We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
+
+As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later, and I asked for the photo her friend took of us. We texted a little more, and made tentative plans to hang out after her finals were over.
+
+But being impatient and wanting to publish my book this upcoming week, and having a feeling of eager excitement, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
+
+## The teacher
+
+This woman was fairly eccentric, a little younger than me. I first met her when I was selling terrible advice, she walked up to me and some young women as I was giving them terrible advice they paid for and were enjoying. She joined into the conversation very comfortably but somewhat awkwardly.
+
+After I was done giving them bad advice, I had a feeling about her that she was odd, but perhaps in a good way. So before she reached the end of the block, I ran after her to ask if she wanted to get coffee and talk for a bit. She was glad to.
+
+As we passed by the mall, she asked if I wanted to go into there and check out this or that place. She seemed fairly spontaneous. I said no, that I just wanted to sit down at a familiar coffee shop, and she asked if I was banned from the mall, which of course I'm not.
+
+I asked if she had a place to sleep, and she said yes but with only room for one person. We both seemed to be gauging whether the other was homeless, and both seemed a little suspicious. After I found out she was a Christian, and had fairly normal Protestant views, I felt more comfortable, perhaps excited, and invited her to sit with me at Panera.
+
+We sat and talked about the Bible and about our views on relationships and our hopes and dreams. It was like a date, but more of a mutual interview. She was doodling in her notebook, or the margins of her Bible, I forget which, as both had doodles in it.
+
+I asked for her phone number and she said she doesn't have one, only an email. She said she was a teacher at the local high school, and kept bringing up stories of her students and how she was guiding them to God and witnessing to them.
+
+After we talked a bit more, I left, and she stuck around to chat with the cashier at Panera about her students. I still couldn't tell whether she was homeless, but that wasn't a big concern of mine, as she seemed sane.
+
+I emailed her asking if she had a suggestion for my next survey, and she said I should do one asking people if they have accepted Jesus as their Lord and Savior. I replied that such a survey would not suit my style, nor would it be an effective form of evangelization, but that she's welcome to come hang out with me while I do my next survey. She decided not to go. I emailed her and said I'm confident God does not want us to be together.
+
+## The eccentric girl
+
+I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
+
+The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
+
+We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
+
+I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.
+
+## The autistic girl
+
+> "don't put our interaction in your book."
+>
+> *The autistic girl, in a text*
+
+Sometime in November 2026, I was doing a survey, when a young woman came up, seeming very excited about the survey, and asked if she could ask me questions. She asked me quite a few, and her excitement was charming.
+
+I asked her quite a few extra questions of my own, but ones geared towards seeing if she was potentially someone I could fall in love with for my book. She kept moving out of the way of pedestrian traffic when there was already plenty of room, which was slightly adorable.
+
+I got her number and said we should hang out some time, and we kept talking, for a total of about 45 minutes. She said she goes to a nearby college, that she rejects gender norms, and that she was diagnosed autistic. I don't remember much else we talked about, but I just remembered it seemed like we could be good friends.
+
+Eventually I brought up the idea that I'm looking to fall in love with someone, while remaining radically celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
+
+A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and I said I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
+
+She texted back a few times, and each time we talked for a little bit, and then I deleted her number. Most of the conversations I don't remember at all, except that she was surprised I was giving up on trying to make friends, and tried somewhat to convince me not to. I also remember telling her that I expected her to say no, I was fine with it, and I had already mourned the possibility of me developing a social life a while ago.
+
+At one point, I gave her this website to check out, thinking maybe she would read it and it would put her mind at ease about me. It seemed to have the opposite effect.
+
+A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignore her entirely. A few days later, out of nowhere, she texts me around lunch, demanding that I not include my interactions with her in my book.
+
+All day I had been feeling defeated by life. I kept remembering countless social faux pas that I had made in the past few months, and many more I had made throughout my whole life. I kept trying to figure out what was wrong with me, why my personality seems irreparably broken.
+
+Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
+
+
+## The art students
+
+When I first started my social experiments on the corner of State and Randolph, I had no idea there was a residency for SAIC, the School for the Art Institute of Chicago, literally a few feet from me. Needless to say, I met a disproportionate number of art students over the past year.
+
+A few of them never talked to me, never even looked at me. Some of them walked by with their noses in the air, some walked by with their eyes down to the ground. But many of them stopped to do my surveys. Eventually some of them began to give detailed answers on their thoughts, or just have general conversations with me.
+
+I don't remember most of them, or our conversations, though I wrote down their thoughts in previous chapters, when applicable and unique. Some of them hung out with me when I was taking breaks in the alley behind the school. According to the tour guides who often went through there, that alley was called Death Alley because of a theater fire long ago, and some believe it's haunted. Being a Catholic, I don't.
+
+Some of them told me that my surveys are legitimate performance art. Some told me that my survey topics are often discussed in their classes, and that I'm a bit of a celebrity in their school, rather unfortunately. But that was last school year. After the summer experiment of being homeless in Chicago for 99 days, I bet popular opinion of me in that school has probably dropped significantly.
+
+## The principled guy
+
+While I was doing the homeless experiment, laying down next to my homeless survey, one man came up to me and talked to me like I was a normal human being. He asked me questions about why I was doing the survey, and we talked a bit about our similar careers. I mentioned that my last software client was stolen from me by AI a few years ago. He said he is firmly against AI, but is not forced to use it by his employers.
+
+After I moved out of Chicago, I saw him again, riding his bike. He said his boss still hasn't fired him, but that they told him to no longer preach against AI at work. We agreed it would have been useless anyway, as the people who don't yet agree with him are not likely to change their minds at this point. He said he's looking forward to my book, and I wonder if he'll read this part and recognize that it was him. The one other thing I can remember is that he avoids all social media except reddit. I have a lot of hope for this man.
+
+## The amateur filmmaker
+
+When I was selling Terrible Advice one day, a man came up and asked if I had ever thought about acting. He gave me his number and said he's looking for someone to play a part in a movie he's shooting. I was open to it, as this was shortly after I started my summer experiment.
+
+So I checked out his YouTube channel and found a lot of amateur short film experiments, which I thought were somewhat interesting, though not impressive. We met up at a coffee shop one morning to discuss the vision he had for the film, and the role he had in mind for me, which was literally just me selling Terrible Advice to the main character.
+
+I still said I was open to it, though the movie sounded even less interesting than I'd hoped. Eventually I emailed him and said I don't think I'm the right man for the part.
+
 ## The nature conservationist
 
 A man about my age came and talked to me again today. I first met him in the summer when I lived in Chicago, and we've talked several times since then.
@@ -3352,12 +3360,6 @@ It came up that he is a Communist and I told him that's so sad, since of course 
 He said most Catholics he met aren't *really* Catholics, elaborating that they don't actually practice it. I told him that a young woman tried to hook up with me over the summer, and it was difficult to turn her down, but that I had to stick with my morals and act with integrity.
 
 He also said that Catholicism is responsible for basically *all* the genocides in the history of the world. I added that atheism and other religions have contributed too, and that I think it's just a *human* thing to genocide, that humans in general tend to like to kill other humans.
-
-## The prostitute
-
-I only saw her a few times during the summer when I lived in Chicago. Maybe twice. The first time I saw her, she was with a man and I didn't know she was a hooker. They sat down next to me, and she told me they were together. They were sitting down in death alley, and it was late at night. I offered them a beer and they declined, saying beer does nothing to them now, and they proceeded to smoke crack out of a crack pipe. I immediately got up and left.
-
-Later, probably another night, she came up to me again and asked for money. I told her I only had $5 on me, and she offered sexual acts for it. I told her I was only looking for love, not sex, and suggested she would be happier if she found true love. I asked if she believed in true love like in the fairy tales, and she said no. I told her I could get sex for free if I wanted, and she scoffed, saying what she has to offer is far better than free sex. She eventually left when she realized I wasn't going to pay for sex.
 
 ## The poetry girl
 

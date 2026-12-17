@@ -129,6 +129,8 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *December 14, 2025*
 
+TODO: find quote
+
 > "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just *do it.*"
 > 
 > *The Jeweller's Shop*
@@ -172,6 +174,8 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 ## Are you in despair?
 
 *December 18, 2025*
+
+TODO: find quote
 
 > "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
@@ -265,6 +269,8 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 *December 22, 2025*
 
+TODO: find quote
+
 > "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
 > Calogero Lorenzo Palminteri
@@ -308,6 +314,8 @@ Some people said you have to grow with each other and work towards becoming soul
 ## Are you ever anxious?
 
 *January 4, 2026*
+
+TODO: find quote
 
 > "It's gonna be okay! Or it's not, I don't know."
 > 
@@ -485,6 +493,8 @@ It seems to me that, if you like any music, it says something about your persona
 *Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
 
 ## Discussing the loneliness epidemic
+
+TODO: find quote
 
 > "It's a lonely life, isn't it?"
 > 
@@ -739,7 +749,7 @@ Fourth, I have been accidentally misleading people. Some people thanked me for m
 
 > "What the hell is wrong with your face?"
 > 
-> Matan Even interviewing a Leonardo DiCaprio lookalike
+> Matan Even interviewing Steiny, a Leonardo DiCaprio lookalike
 
 ### The question
 
@@ -826,6 +836,8 @@ And I'm getting more tired each week.
 ## Collaborative Art
 
 *March 16, 2026*
+
+TODO: find quote
 
 > "Anything not saved will be lost."
 >
@@ -1083,6 +1095,8 @@ Maybe I'll do this sign today.
 ## Looking for my Soulmate
 
 *March 21, 2026*
+
+TODO: find quote
 
 > "I want the truth from you. Why do you want to marry me?"
 > 
@@ -1830,7 +1844,7 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 *August 22, 2026*
 
-> "We cannot permit a whole mass of people to swarm through the poor houses, leading almost animal lives, gradually deprived of all awareness, except that of hunger and fear. No. No."
+> "We cannot permit a whole mass of people to swarm through the poor houses, leading almost animal lives, gradually deprived of all awareness, except that of hunger and fear. No... No."
 > 
 > Adam Chmielowski, *Our God's Brother*
 
@@ -2063,7 +2077,7 @@ He said he was having a hard day, because he woke up from a terrifying zombie dr
 
 *September 27, 2026*
 
-> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just... But in chess, too, huh? So you're telling me it's *official?*"
+> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just, fuckin', \[boxing motions]... But in chess, too, huh? So you're telling me it's *official?*"
 > 
 > Ari Matti
 
@@ -2197,6 +2211,8 @@ The best live rendition of this song was from the very first episode of Late Nig
 ## Lindsay Clancy: Guilty or Innocent?
 
 *October 2, 2026*
+
+TODO: find quote
 
 > "Do you think feminism will end when women realize how retarded they are?"
 > 
@@ -3469,25 +3485,17 @@ A young Mexican Catholic man and gym bro. He still has my number but hasn't text
 
 ## The seniors table
 
-At the McDonald's in my hometown, there are two groups of seniors who come in every morning, one at 5am for an hour, and one at 7am for an hour or two. Some of these guys have known each other about half a century, and it's just a routine to get together every morning.
+At the McDonald's in my hometown, there are two groups of seniors who come in every morning, one at 5am for an hour, and one at 7am for an hour or two. Some of these guys have known each other about half a century, and for them, it's just a routine to get together every morning.
 
 About halfway through my homeless experiment in Chicago, I got so bored that I opened an old online video game I hadn't played in a long time, Quake Live. I found two Chicago servers that each had about 20-30 people. So I played in these servers for a lot of the weekdays.
 
-It turns out, they're the exact same thing. These guys have known each other for decades, since multiplayer online Quake essentially came out in the 90s. Many of them have played with little intermission during that whole time. Some of them popped in and were greeted with people saying "I haven't seen you in years!"
+It turns out, they're the exact same thing. Many of these guys (and some girls) have known each other for *decades*, since multiplayer online Quake essentially came out in the 90s. Many of them have played with little intermission during that whole time span. Some of them popped in and were greeted with people saying "I haven't seen you in *years!*"
 
-It occurred to me, this is the same thing a bunch of guys who regularly have a poker night are doing. It's just an excuse to hang out and do something to kill the boredom, and enjoy each other's company. The activity, whatever it is, provides the context so that they all have a common baseline expectation, whether coffee or cards or a video game where you see who can kill each other the most. Surprisingly, many of the Quake Live players are retired, and at least one woman is 70 years old. Shoutouts to Sheriff, guac, Nice Beaver!, Drunken_brewmaster, 
+It occurred to me, this is the same thing a bunch of guys who regularly have a poker night are doing. It's just an excuse to hang out and do something to kill the boredom, and enjoy each other's company. The activity, whatever it is, provides the context so that they all have a common baseline expectation, whether coffee, or cards, or a video game where you see who can kill each other the most. Surprisingly, many of the Quake Live players are retired, and at least one woman who plays it just turned 70 years old. About half are senior citizens, and the other half are either in their 40s, married, with kids, or in their 20s.
 
-## Quake Live players
+Today, pootytang asked where Mine was, and someone said he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is the choice to either quit quake or quit life?"
 
-Halfway through my homeless experiment in Chicago, I got so bored that I looked up what old games I had on my computer, and found Quake Live. I had forgotten entirely about this, having last played it over a decade ago.
-
-I'm not very good at video games anymore, not like I used to be anyway. The Chicago servers were filled with people who had been playing for decades, some of them with no break. So most of that time was spent dying within seconds of spawning.
-
-So I had to find ways to entertain myself in unorthodox ways. One of them was renaming myself to "a friendly turtle", crouch-walking everywhere, and just not shooting anyone, instead typing in the chat things like "hi! im a frindly turlt! plz dont hurt me mister :)" Surprisingly, half the players *didn't* shoot me! A few of them even began to protect me, hovering around me and shooting players who were near me. But most of them just used me for free kills, seemingly obsessed with a number on a screen.
-
-During this time, I met so many interesting people, like drunken_brewmaster, Nice Beaver (now Spirited Beaver), Huaza, Throngler, 275 Mangere, and more. I got to know some of them pretty well, playing Quake a significant portion of my days off. Beaver would often spectate me without me even knowing, and give me helpful tips from the chat. Several of them said I was improving at the game unusually quickly. Many of them talked with me about their lives and beliefs about life, and I found out many of them are old and retired, many of them are politically liberal or even communistic, some of them are young and getting into an old game, some of them love AI, some hate it. Some of them grew to hate me because I chatted too much, some because of my shenanigans.
-
-For example, to entertain myself, I would leave the match and spectate just before dying to one of them, and rejoin immediately, which infuriated some of them, including an admin who banned me for a few months due to it. One day I found a glitch to force specific-weapon-only against everyone's will, and we had some great matches like nades-only-Aerowalk and mines-only-Bloodrun. Even the owner of the server joined for a few of these matches. But I overused it and he had to disable that plugin.
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, ==chemtrails==, SS\*Sheriff, SS\*Siona69,  likwidstylez, BOZO, BFG20K, Han, Sagnam, ivy, Blaster, SneKks, l13uan7, bestworstplayer, it-not-a-chat-room, 275 Mangere, siggma, 1ll1l||1l111ll, boktor, waxor, EchozZz, HeavyGecko, pootyclause, SniGGy, QCAD, Throngler, Sunwings, Accomodator, tea\[m]ster, Boodah, Blade, RyShask, \[Captain Tango], hypoluxa, Tony Pepperoni (we don't know if it's the real one), General Malaise, boode, \*ease, moochm, eggsalad, ...
 
 # Failed romances
 

@@ -2748,6 +2748,8 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 *November 6, 2026*
 
+TODO: find quote
+
 > "How's that working out for you, being clever?"
 > 
 > Tyler Durden, *Fight Club*
@@ -3025,6 +3027,8 @@ I'm so tired of doing these surveys. I hate it so much, it's so lonely. I think 
 ## Have you ever been in love?
 
 *December 5, 2026*
+
+TODO: find quote
 
 > "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
@@ -3544,11 +3548,7 @@ Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvu
 
 # Failed romances
 
-> Prince Humperdinck: For the last time, surrender!
-> 
-> Westley: *Death first!*
->
-> *The Princess Bride*
+TODO: find quote
 
 Despite my constant failures, I have still tried throughout the past year to make friends and fall in love. But, being a complete idiot, I have done it all the wrong way, every single time.
 

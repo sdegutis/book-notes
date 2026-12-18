@@ -2530,9 +2530,15 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 
 *October 18, 2026*
 
-> "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
+> "Father, that man's bad!"
 > 
-> Matan Even interviewing a female comedian
+> "There's no law against that."
+> 
+> "There is; God's law!"
+> 
+> "Then God can arrest him."
+>
+> *A Man For All Seasons (1966)*
 
 This is the first survey I did today, for a few hours before the other one.
 

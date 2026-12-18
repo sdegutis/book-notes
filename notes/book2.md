@@ -622,11 +622,9 @@ Monsieur Vincent quote about judges
 
 
 
-
-> "Father, that man's bad!"
-> "There's no law against that."
-> "There is; God's law!"
-> "Then God can arrest him."
+> "Do you think the funniest female comedian is funnier than a crow who knows several phrases?"
+> 
+> Matan Even interviewing a female comedian
 
 
 

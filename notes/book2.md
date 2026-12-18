@@ -634,6 +634,24 @@ Monsieur Vincent quote about judges
 
 
 
+---
+
+Thomas More quotes:
+
+> I do none harm. I say none harm. I think none harm. And if this be not enough to keep a man alive, then in good faith, I long not to live.
+
+> God made the angels to show Him splendor, as He made animals for innocence and plants for their simplicity. But Man He made to serve Him wittily, in the tangle of his mind. If He suffers us to come to such a case that there is no escaping, then we may stand to our tackle as best we can, and, yes, Meg, then we can clamor like champions, if we have the spittle for it. But it's God's part, not our own, to bring ourselves to such a pass. Our natural business lies in escaping.
+
+> I have no window to look into another man's conscience. I condemn no one.
+
+---
+
+
+
+
+
+
+
 
 
 

@@ -1916,6 +1916,28 @@ Eventually I had to buy Off! bug spray, because waking up to mosquito bites was 
 
 More bad things happened, but I'll save that for my book.
 
+### More stories
+
+One time I was talking from the library down State Street, and some black guys were hanging out like they always do by the park. As I passed them, one of them said something like "excuse me sir" to try to stop me. I was quite pissed off that day so I said "sorry, I'm married" as I kept walking. He said "what's that mean?" then, very angrily, "what's that got to do with me?" as he started to follow me a little bit. By the time I started down the stairs to the subway, he had stopped, and I didn't care either way, I was so pissed off.
+
+One time when I was trying to sleep inside my blanket near the Taco Bell, a group of black guys were hanging out nearby. I stuck my feet out the end of the blanket, because it was a little too warm that day. Then I heard one of the black guys saying to the others, "yo, ngl though, I actually do that same thing, sticking my feet out the end of the blanket."
+
+Most homeless people in the loop seem to walk around at night, and sleep in the library or outside during the day. I guess it's more secure for them that way. I chose to just sleep near buildings that had active security guards near the entrance, like hotels.
+
+Once, when I had bought a new suit from the thrift store, I went into the Planet Fitness to change out of my old suit and into my new suit, and just left, without working out this time. The next time I came in, shortly after I checked in, the new girl at the desk---or at least I think she was new, I hadn't seen her before---told me that I'm not allowed in without proper workout clothes. I said I'm not going to work out, just shower, and she said I'm not allowed in *at all*. I was pretty sure she was wrong, but I couldn't do anything about it, so I left.
+
+One time, I was in a very confident mood, and I wanted to put my briefcase somewhere else while I walked around town, instead of the usual spot. So I put it up in the top of the scaffold in front of the ABC News building that I was passing. Later, I came back to get it, and was surprised it was gone. I panicked for a minute, since that had my laptop in it. But then I thought to go inside the lobby. Sure enough, the security worker had it with him. He told me they went into emergency mode, thinking it was a bomb or something, and almost called the police. Presumably they stopped when they opened it to find just a laptop and some markers. But he was *sooo* pissed off. Anyway he gave it back to me and I apologized and said it won't happen again, and that was the last of that. I saw him again on the street in passing, a few days later, and almost offered him a cigar, but stopped myself.
+
+There are four types of homeless people. First, there's the drug addicts who don't want to quit or be rehabilitated. These people have given up on life. Second, there are mentally ill people. These people usually get a lot of money from social security checks, and often use it on drugs. Third, there are people who have criminal records that prohibit them from getting reasonable jobs. Often they are men who have been beaten down so badly by life that they just don't want to get back up. These people are often only homeless for a short while, because their criminal past prevents them from being allowed into shelters or given almost any support. Usually they end up getting an awful job and move in with similar roommates in some rundown house. And finally, there are people who are just down on their luck for a time, and they have nobody in their life to take them in. They're still usually only homeless for a short while, as they can get a new job pretty quickly, or make new friends fairly easily who can help them get out of that situation, or find shelters easily.
+
+The homeless people I've met all tell me that they make at least $100 per day, whether in the city or the suburbs, and $200 on each weekend day. I've offered some of them the solution of doing funny signs like I've done, and literally every single one of them turned it down as not worth their time. They make far more money this way, though pretty much all of them spend it on drugs. I no longer think anyone should give panhandlers money.
+
+One time, when I was on the 8th floor of the Harold Washington Library in Chicago, I was in the bathroom stall, and I heard the man in the stall next to me audibly masturbating. He then came out of his stall, still masturbating, and looked into my stall, and made eye contact with me, while masturbating. I'm guessing he was trying to do some gay shit with whoever was in my stall. But it turned out to be me, and I'm not gay. After one or two seconds of that, he left the bathroom. I wonder how often criminal activities happen in those stalls.
+
+One time, I was at the Harold Washington Library, sitting at a desk on the 8th floor, outside the piano practice rooms. At a neighboring desk was an extremely suspicious man, so suspicious that I didn't trust leaving my laptop there while I went to the bathroom, but packed it up with me. At one point, I heard an argument, so I took out my earbuds and listened, and looked around. One of the librarians, a fat black woman, was arguing with a young woman about the usage of the practice piano room. The young woman had a child with her, presumably her little sister, who was coloring with crayons in the practice room. The librarian told her that the girl wasn't allowed in the room with the young woman unless she was involved in the piano practice. The young woman was pleading that it was just her little sister, and that she had to watch her, and had nowhere else to watch her. The librarian insisted. I interjected and told the librarian that it's unreasonable to separate the girl from the young woman who was watching over her, and have the girl sitting out with strangers where the woman can't keep her safe. The librarian still argued, but eventually said that she would use her discretion and allow it just this one time. I asked to see her supervisor so I could try to get her fired for this bullshit, but she told me that her supervisor was off this day. She had such an arrogant demeanor for someone so incompetent.
+
+One day, I was in the subway, waiting for a train, after buying some food from Jewel. It was almost empty there, being midday on a weekday, and I sat down on a bench next to a young black woman. Paying her no attention, I watched an interesting YouTube video on my phone about programming. After a minute, she asked me what it was about. We talked about it a bit, and I don't remember how we got to this topic (as I'm writing this months later), but I mentioned that I seem to be attracted to lesbians, or rather, women who hate men. She suggested I try being more open to any type of woman I meet, and that I might find a woman who's willing to try to be like what I want.
+
 ### The end
 
 Anyway, I moved back to my hometown.
@@ -3139,7 +3161,11 @@ That caused me to want to be friends with him, except his morals were fairly inc
 
 He said in the past he did fentanyl and lived, and told me it must be for a reason. I couldn't tell if he was trolling me based on my belief in fate and destiny which I imprudently revealed to him early on.
 
-In his journey to escape his temporary homelessness, which he kept calling "ascending," he said he wanted to join a band. He showed me the kind of music he likes and it was absolutely incompatible with my taste. But he kept insisting I join the band and move with him out of my hometown.
+In his journey to escape his temporary homelessness, which he kept calling "ascending," he said he wanted to join a band. He showed me the kind of music he likes and it was absolutely incompatible with my taste. But he kept insisting I join a band with him and move with him out of my hometown.
+
+One morning, he decided to test his boundaries with me for some reason. So he started pretending like he was going to unplug my earbuds from my laptop, while I was working on it at McDonald's. I ignored him, until he actually grabbed the power cord, at which point I grabbed his finger and tried to bend it as far back as I could, but he turned his hand and made it difficult, so I just let him go. He left, and I later found out that, after this, he went to start a fight with another homeless person in this town around their tents, but that other one went to grab his ax from his tent, at which point this one ran off. I found this out because I saw bruises on him next time I saw him, and asked about it. I guess he was just in a mood to start trouble that day.
+
+He told me at one point that he creates new accounts in the Taco Bell app, with new emails, to get free food. I respected how much of a problem solver he was, even though I despised his morals.
 
 One day, when I was selling Premium Snowballs for $1 each in Chicago, he decided to come with me after I had invited him a few times. He met a few of my friends out there and I vaguely remember he was trolling them.
 
@@ -3292,6 +3318,15 @@ All day I had been feeling defeated by life. I kept remembering countless social
 
 Then for her to text like this out of nowhere, it was just the nail in the coffin. I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
 
+## The old man
+
+In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, talking with the 5am coffee group often, but regularly hanging out with the 7am coffee group.
+
+He recently began to go to college again to get his degree, because he was fired from teaching first graders for not having proper credentials to do so. He told me about his methodology to teach them, and how proud he was of his ability to get first graders reading whole paragraphs by the end of the year.
+
+He listens to a lot of conspiracy theorists, and invests a lot of money into silver and gold. He also does appraising on the side to make extra cash. He told me some stories about how he had gotten on TV when he was a boy, and how when he owned a home, he had the whole thing moved once.
+
+There's a few things he does that strike me as Boomer things. He has an alliteration for each day, like Mellow Monday, etc. He also keeps insisting that I should help him market the 5 rules of success that he came up with, which includes being thankful, being prepared, persevering, etc. And then he created the 6 P's for---I don't know, success or something, I forgot---which includes persevering, patience, planning, and some others. It really seems like a Boomer thing.
 
 ## The art students
 
@@ -3457,6 +3492,16 @@ But she has one of those faces that always looks like she's smiling, and to add 
 
 So imagine my surprise when it turned out she wasn't flirting at all, just being polite. I asked a flirty question she didn't take well, apologized, and we never spoke again.
 
+## The well dressed tweaker
+
+This very well might be the same young man I met in the prologue of this book. I had sat down next to him one day, just to chat with strangers, and very oddly, he kept bragging about how expensive his watch and suit was. The girl from the prologue said he sat down and talked to her a few days prior, and that he was weird and boring.
+
+Anyway, I saw him a few more times over the summer. Once, I saw him walking down the street, smoking a cigar in his fancy suit, so I stopped him and asked what kind of cigar it was, since it smelled good. When I looked it up, it was a $7 cigar, much cheaper than any I ever bought.
+
+The next time I saw him, it was 4am, I had just woken up and was walking to the gym. It was chilly, and the streets were nearly empty, but I saw him walking, fully dressed in his nice suit.
+
+The last time I saw him, he was sitting in Panera, with an odd look in his eyes. Later, when I came back, the security guard at Panera, who I had talked to many times, told me that he had to kick that guy out, because that guy was tweaking, and insulting and threatening the security guy.
+
 ## The art girl
 
 I met her about two months ago. A young woman who lives in the same town as me. I saw her pretending to be homeless in Chicago, selling drawings on the sidewalk as she drew more. She told me she makes at least $100 per day doing it.
@@ -3495,7 +3540,7 @@ It occurred to me, this is the same thing a bunch of guys who regularly have a p
 
 Today, pootytang asked where Mine was, and someone said he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is the choice to either quit quake or quit life?"
 
-Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, ==chemtrails==, SS\*Sheriff, SS\*Siona69,  likwidstylez, BOZO, BFG20K, Han, Sagnam, ivy, Blaster, SneKks, l13uan7, bestworstplayer, it-not-a-chat-room, 275 Mangere, siggma, 1ll1l||1l111ll, boktor, waxor, EchozZz, HeavyGecko, pootyclause, SniGGy, QCAD, Throngler, Sunwings, Accomodator, tea\[m]ster, Boodah, Blade, RyShask, \[Captain Tango], hypoluxa, Tony Pepperoni (we don't know if it's the real one), General Malaise, boode, \*ease, moochm, eggsalad, ...
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, ==chemtrails==, SS\*Sheriff, SS\*Siona69,  likwidstylez, BOZO, BFG20K, Han, Sagnam, ivy, Blaster, SneKks, l13uan7, bestworstplayer, it-not-a-chat-room, 275 Mangere, siggma, 1ll1l||1l111ll, boktor, waxor, EchozZz, HeavyGecko, pootyclause, SniGGy, QCAD, Throngler, Sunwings, Accomodator, tea\[m]ster, Boodah, Blade, RyShask, \[Captain Tango], hypoluxa, Tony Pepperoni (we don't know if it's the real one), General Malaise, boode, \*ease, moochm, eggsalad, b00bster,  ...
 
 # Failed romances
 
@@ -3587,7 +3632,7 @@ In the middle of summer, a young Jewish woman that I met while selling Terrible 
 
 She was 19 and in college, and told me her parents were overprotective, and kept a close eye on her and all her whereabouts, so that dating would be hard. But, curiously, she also told me not to believe everything people say. She kept trying to get me to install Signal and only talk to her there. A few months later, I put two and two together, and realized that she probably had a boyfriend, and was trying to cheat on him with me.
 
-We only saw each other in person two times after the first meeting. I pushed her away several times through texts and deleting her number, but she kept texting me back, even after I kept asking who it was. One of those times, she offered me oral sex if I came to visit her in Skokie, which I declined. Some days I hate that Catholicism is objectively true. She was so pretty, too.
+We only saw each other in person two times after the first meeting. I pushed her away several times through texts and deleting her number, but she kept texting me back, even after I kept asking who it was. Several of those times, she offered me sexual favors if I came to visit her in Skokie, which I declined. Some days I hate that Catholicism is objectively true. She was so pretty, too. One time, she told me over text, in much more polite words than these, that nobody cares about my stupid goal of meeting people and making friends, but confirmed that my interpretation of her words was correct.
 
 At one point I asked her to go kayaking with me, and she said it's overrated. Later, she asked me to go to an art museum with her, so I said it's overrated.
 

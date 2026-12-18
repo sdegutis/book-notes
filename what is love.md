@@ -2754,8 +2754,6 @@ While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I 
 
 *November 6, 2026*
 
-TODO: find quote
-
 > "How's that working out for you, being clever?"
 > 
 > Tyler Durden, *Fight Club*

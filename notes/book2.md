@@ -617,6 +617,21 @@ Monsieur Vincent quote about judges
 
 
 
+> "Is a man allowed to cry if his whole family is murdered?"
+> 
+> "A hundred percent, yeah."
+> 
+> "But doesn't that make him a bitch?"
+>
+> Matan Even interviewing a gay Zionist
+
+
+
+
+
+
+
+
 
 
 

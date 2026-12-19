@@ -251,7 +251,7 @@ As an aside, a Catholic deacon named Steven D. Greydanus has written an article 
 
 ### Helping others
 
-> Did what just happened here not teach you anything? What happened was symbolic. There's a great mass of people that wants to have, it simply wants to take. What will you do if it needs more? Let's count on that force of anger. Let's assume that by that force of anger, they're able to lift themselves up, and take possession of many goods. Man's poverty is deeper than the resources of *all* those goods you are talking about. All those goods man can aspire to by the force of his anger.
+> "Did what just happened here not teach you anything? What happened was symbolic. There's a great mass of people that wants to have, it simply wants to take. What will you do if it needs more? Let's count on that force of anger. Let's assume that by that force of anger, they're able to lift themselves up, and take possession of many goods. Man's poverty is deeper than the resources of *all* those goods you are talking about. All those goods man can aspire to by the force of his anger."
 
 The most fundamental question of human social experience is how to relate to others, and how to help others in a general sense, and in the more specific senses that each individual's context and situation allows, or even demands. To the artist, this would mean the question of how to inspire beauty in others, how to recreate a positive experience that moves other souls toward a meaningful destiny.
 
@@ -646,7 +646,7 @@ People have told me I have a natural gift for it. Still not sure what good it's 
 > 
 > Zach: "Sara, will you go on a date with me?"
 > 
-> Sara (blushing): "Are you asking right now?"
+> Sara, blushing and failing to hide it: "Are you asking right now?"
 > 
 > Zach: "Yeah."
 
@@ -1144,7 +1144,7 @@ But one thing I think I learned is that I have to be the one to look for her. I 
 
 *March 22, 2026*
 
-> "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special. Then, bam, it's on the side of the road."
+> "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special, hen, *bam*, it's on the side of the road."
 > 
 > Marla Singer, *Fight Club*
 
@@ -1461,7 +1461,11 @@ This survey also had the effect of introducing many people to my signs and the i
 
 > "Adam transforms so much within himself, and then marks the results on the canvas. But to me, he's not a typical painter. No, I see a difference here. Your lives happen, they're expressed by you on the canvas. But that's why, gentleman, you cannot see them objectively; you're bound up with your canvases, your palettes, paints. But with Adam, it's different. For him, the need for canvas, for paint, drags way behind the need of his inner self. His attitude towards his craft is far more detached than yours, far more independent. He lives within himself, develops, contracts within himself, not on the canvas. As I said, he's not a typical painter."
 > 
-> Adam Chmielowski
+> "Then what is he?"
+> 
+> "A typical seeker of life."
+> 
+> *Our God's Brother*
 
 This movie, Our God's Brother (1997), is why I started smoking cigars, about 5 or 6 years ago. Not that the movie glorifies or recommends it, but Adam smoking one while monologuing about art in one of the first scenes is what initially gave me the idea.
 
@@ -2518,7 +2522,7 @@ The narrator is quite a bit naive, but that gives it even more charm, and makes 
 > 
 > "There's no law against that."
 > 
-> "There is; God's law!"
+> "There is, God's law!"
 > 
 > "Then God can arrest him."
 >
@@ -2672,7 +2676,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 *October 26, 2026*
 
-> "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? I'm the man who's gonna burn your house down! *With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
+> "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? *I'm the man who's gonna burn your house down! With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
 > 
 > Cave Johnson, *Portal 2*
 

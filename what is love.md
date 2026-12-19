@@ -129,11 +129,9 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 *December 14, 2025*
 
-TODO: find quote
-
-> "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just *do it.*"
+> "Both my wife and daughter think I'm this gigantic loser, and they're right, I have lost something."
 > 
-> *The Jeweller's Shop*
+> *American Beauty*
 
 Wow, it's the first survey ever that's not a landslide! In fact, it was kind of close! We have 50 yes's, and 60 no's by my count.
 
@@ -174,8 +172,6 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 ## Are you in despair?
 
 *December 18, 2025*
-
-TODO: find quote
 
 > "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
@@ -269,8 +265,6 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 *December 22, 2025*
 
-TODO: find quote
-
 > "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
 > Calogero Lorenzo Palminteri
@@ -314,8 +308,6 @@ Some people said you have to grow with each other and work towards becoming soul
 ## Are you ever anxious?
 
 *January 4, 2026*
-
-TODO: find quote
 
 > "It's gonna be okay! Or it's not, I don't know."
 > 
@@ -940,11 +932,13 @@ Obviously there's a huge selection bias here. Most people aren't going to answer
 
 Once again, I think I had too many words, and they were too small. Plus, the people of St. Peter's aren't used to my surveys. Very likely they thought it was a scam, begging, or something nefarious.
 
-But here's where things went wrong. I'll summarize the events. If you ask me in person, I'll tell you in more detail. I'll almost definitely add it all to my book, too. It summarizes criticisms I have with so many Catholics, as a Catholic.
+But here's where things went wrong. I'll summarize the events. It summarizes criticisms I have with so many Catholics, as a Catholic.
 
-One Franciscan monk came out shortly after I started the survey, and as soon as I spoke to him, he interpreted me as being hostile, and he reciprocated with a rather confrontational and accusatory tone. As he spoke to me, the two security guards came out, one of whom I respect a lot.
+One Franciscan monk came out shortly after I started the survey, and as soon as I spoke to him, he interpreted me as being hostile, and he reciprocated with a rather confrontational and accusatory tone.
 
-I asked him if he wanted to take my survey, and he said maybe another time. The other one asked me to move off church property. I told him that standing at the edge of the sidewalk wasn't church property. He told me that people had complained to him about feeling unsettled by me. I said it's not my intention to unsettle anyone, and then I moved down a bit, telling him that I only intend to be a good Catholic, which he very visibly scoffed at as he went back in.
+As he spoke to me, the two security guards came out, one of whom I respect a lot. I asked him if he wanted to take my survey, and he said maybe another time.
+
+The other one asked me to move off church property. I told him that standing at the edge of the sidewalk wasn't church property. He told me that people had complained to him about feeling unsettled by me. I said it's not my intention to unsettle anyone, and then I moved down a bit, telling him that I only intend to be a good Catholic, which he very visibly scoffed at as he went back in.
 
 As a slight backstory, my first interaction with this particular security guard was about 3 months ago, on a day of freezing rain some time in December, when I was changing my freezing wet socks for a dry pair in their bathroom stall, while standing and holding the stall door to balance myself, which he loudly and suddenly banged on, telling me the church is closing soon. When I left the bathroom, he was there, with a face that was clearly judging and condemning me. I forgive him and I pray that God soften his heart and give him inner peace.
 
@@ -2228,11 +2222,9 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 *October 2, 2026*
 
-TODO: find quote
-
-> "Do you think feminism will end when women realize how retarded they are?"
+> "I have no window to look into another man's conscience. I condemn no one."
 > 
-> Matan Even interviewing Harland Williams
+> Thomas More, *A Man For All Seasons (1966)*
 
 ### Results
 
@@ -3022,8 +3014,6 @@ I'm so tired of doing these surveys. I hate it so much, it's so lonely. I think 
 
 *December 5, 2026*
 
-TODO: find quote
-
 > "And if you can't react to another person, then there's no possibility of action or interaction. And if there isn't, I don't really know what the word 'love' means, except beauty, obligation, sentimentality, fear."
 > 
 > *My Dinner with Andre*
@@ -3526,23 +3516,31 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 
 A young Mexican Catholic man and gym bro. He still has my number but hasn't texted me in a long time. He doesn't really belong on this list. He's a genuine guy, a good guy. But he's the only person who still has my number and still might text me one day.
 
-## The seniors table
+## The online gamers
 
-At the McDonald's in my hometown, there are two groups of seniors who come in every morning, one at 5am for an hour, and one at 7am for an hour or two. Some of these guys have known each other about half a century, and for them, it's just a routine to get together every morning.
+> Nice Beaver!: "quakd is the bets game"
+> 
+> Nice Beaver!: "\*best"
 
-About halfway through my homeless experiment in Chicago, I got so bored that I opened an old online video game I hadn't played in a long time, Quake Live. I found two Chicago servers that each had about 20-30 people. So I played in these servers for a lot of the weekdays.
+About halfway through my being homeless in Chicago, I got so bored, that I pulled out my laptop, looked to see what was on it, and found an old game called Quake Live, which I had long forgotten about. It's an online video game, one of the very first arena first person shooters. I hadn't played since 2010, when I had to quit because it was so addicting.
 
-It turns out, they're the exact same thing. Many of these guys (and some girls) have known each other for *decades*, since multiplayer online Quake essentially came out in the 90s. Many of them have played with little intermission during that whole time span. Some of them popped in and were greeted with people saying "I haven't seen you in *years!*"
+There are two servers in Chicago, a free for all server and a freeze tag server, and both have little communities of about 20 or 30 regulars, some of whom have played together for 30 years. They are a surprisingly diverse group.
 
-It occurred to me, this is the same thing a bunch of guys who regularly have a poker night are doing. It's just an excuse to hang out and do something to kill the boredom, and enjoy each other's company. The activity, whatever it is, provides the context so that they all have a common baseline expectation, whether coffee, or cards, or a video game where you see who can kill each other the most. Surprisingly, many of the Quake Live players are retired, and at least one woman who plays it just turned 70 years old. About half are senior citizens, and the other half are either in their 40s, married, with kids, or in their 20s.
+Some of them are homeless and have mental illnesses, and play at the library every morning. Some of them are middle aged guys, married with children. Some are retired senior citizens, in their 60s and 70s. Some are young newcomers in their 20s with a full life ahead of them, who are discovering this fast paced game for the first time. Their talent is quite mixed, but spread fairly evenly, with the retired seniors often beating the middle aged players.
 
-Today, pootytang asked where Mine was, and someone said he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is the choice to either quit quake or quit life?"
+Recently, the player named pootytang asked where the played named Mine was, and someone replied that he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is our choice to either quit quake or quit life?"
 
-Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, ==chemtrails==, SS\*Sheriff, SS\*Siona69,  likwidstylez, BOZO, BFG20K, Han, Sagnam, ivy, Blaster, SneKks, l13uan7, bestworstplayer, it-not-a-chat-room, 275 Mangere, siggma, 1ll1l||1l111ll, boktor, waxor, EchozZz, HeavyGecko, pootyclause, SniGGy, QCAD, Throngler, Sunwings, Accomodator, tea\[m]ster, Boodah, Blade, RyShask, \[Captain Tango], hypoluxa, Tony Pepperoni (we don't know if it's the real one), General Malaise, boode, \*ease, moochm, eggsalad, b00bster,  ...
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, ==chemtrails==, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, 275 Mangere, ivy, Boodah, SS\*\*Blaster, SneKks, l13uan7, siggma, EchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, b00bster, ...
+
+I have annoyed most of these people in several ways. In general, they say I talk too much, which can be distracting during battle, but I am very social. I once asked each person what their name means or where they got it from. A few people gave me serious answers, such as Nice Beaver! who said it's an *Airplane! (1980)* quote, and guac, who said he really liked guacamole as a kid, and ==chemtrails==, who's name is literally visualizing chemical trails from airplanes.
+
+I also found a bug in a plugin that allowed me to force matches to only have whatever weapon I chose, with infinite ammo. This got me banned for a month after abusing this for a few days straight. But having 20 people playing grenades-only on Aerowalk and proxy-mines-only on Bloodrun made it *soooo* worth it. Come to think of it, we should have done mines-only on EyeToEye. Missed opportunity :(
 
 # Failed romances
 
-TODO: find quote
+> "Since the invention of the kiss, there have been five kisses rated the most passionate, the most pure. This one left them all behind."
+> 
+> *The Princess Bride*
 
 Despite my constant failures, I have still tried throughout the past year to make friends and fall in love. But, being a complete idiot, I have done it all the wrong way, every single time.
 

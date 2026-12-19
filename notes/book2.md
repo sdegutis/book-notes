@@ -510,11 +510,6 @@ Monsieur Vincent quote about judges
 
 
 
-> "quakd is the bets game"
-> 
-> Player "Nice Beaver!" in Quake Live Dark Fiber Chicago server
-> 
-> (I asked how he got his name, and he said it's an *Airplane!* quote.)
 
 
 
@@ -602,7 +597,17 @@ Monsieur Vincent quote about judges
 
 > "Both my wife and daughter think I'm this gigantic loser and they're right, I have lost something. I'm not exactly sure what it is but I know I didn't always feel this... sedated. But you know what? It's never too late to get it back."
 
+
 > "I am sick and tired of being treated like I don't exist."
+> 
+> *American Beauty*
+
+
+
+
+> "I thought you were like your father. Someone says no to you, and you don't know what to do? My Andre wouldn't have asked *anyone* how to win a girl. He'd just *do it.*"
+> 
+> *The Jeweller's Shop*
 
 
 
@@ -706,9 +711,12 @@ Thomas More quotes:
 
 > God made the angels to show Him splendor, as He made animals for innocence and plants for their simplicity. But Man He made to serve Him wittily, in the tangle of his mind. If He suffers us to come to such a case that there is no escaping, then we may stand to our tackle as best we can, and, yes, Meg, then we can clamor like champions, if we have the spittle for it. But it's God's part, not our own, to bring ourselves to such a pass. Our natural business lies in escaping.
 
-> I have no window to look into another man's conscience. I condemn no one.
-
 ---
+
+
+> "Do you think feminism will end when women realize how retarded they are?"
+> 
+> Matan Even interviewing Harland Williams
 
 
 

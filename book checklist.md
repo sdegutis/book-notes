@@ -4,6 +4,7 @@
   - [ ] TODO, FIXME
   - [ ] comments
   - [ ] blog
+  - [ ] book
   - [ ] article
   - [ ] gospel by gen z
 - [ ] Check end of chapters for blog-style paragraphs

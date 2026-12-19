@@ -3316,7 +3316,7 @@ He recently began to go to college again to get his degree, because he was fired
 
 He listens to a lot of conspiracy theorists, and invests a lot of money into silver and gold. He also does appraising on the side to make extra cash. He told me some stories about how he had gotten on TV when he was a boy, and how when he owned a home, he had the whole thing moved once.
 
-There's a few things he does that strike me as Boomer things. He has an alliteration for each day, like Mellow Monday, etc. He also keeps insisting that I should help him market the 5 rules of success that he came up with, which includes being thankful, being prepared, persevering, etc. And then he created the 6 P's for---I don't know, success or something, I forgot---which includes persevering, patience, planning, and some others. It really seems like a Boomer thing.
+There's a few things he does that strike me as Boomer things. He has an alliteration for each day, like Mellow Monday, etc. He also keeps insisting that I should help him market the 5 rules of success that he came up with, which includes being thankful, being prepared, persevering, etc. I said there's plenty of wisdom in the Bible already, and he said that these rules summarize the Bible. He later created the 6 P's for---I don't know, success or something, I forgot---which includes persevering, patience, planning, and some others.
 
 ## The art students
 

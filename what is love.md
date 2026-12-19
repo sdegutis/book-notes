@@ -825,11 +825,9 @@ And I'm getting more tired each week.
 
 *March 16, 2026*
 
-TODO: find quote
-
-> "Anything not saved will be lost."
+> "I wish there was a way to know you're in the good old days before you actually left them."
 >
-> Profound Nintendo Wii quit message
+> Andy, *The Office*
 
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 

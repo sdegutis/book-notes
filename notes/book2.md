@@ -596,6 +596,51 @@ Monsieur Vincent quote about judges
 
 
 
+> "I guess I could be pretty pissed off about what happened to me... but it's hard to stay mad, when there's so much beauty in the world."
+
+> "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
+
+> "Both my wife and daughter think I'm this gigantic loser and they're right, I have lost something. I'm not exactly sure what it is but I know I didn't always feel this... sedated. But you know what? It's never too late to get it back."
+
+> "I am sick and tired of being treated like I don't exist."
+
+
+
+
+
+
+
+
+> "I can't carry it for you, but I can carry you."
+>
+> Samwise Gamgee?
+
+
+
+
+
+> "I guess that's it, I have to film with Long Neck now."
+> 
+> "Oh, well, I hope you enjoy your time in the UK."
+> 
+> "I hope horrible things happen to you for the rest of your life."
+> 
+> Matan Even interviewing a possessed sexual predator
+
+
+
+
+
+
+
+
+> "I wish there was a way to know you're in the good old days before you actually left them."
+>
+> Andy, *The Office*
+
+
+
+
 
 
 > "Well generally speaking, men and women are looking for different things in their partners. Women typically find a man more attractive the more socially and financially established he is along with having leadership shills and life experience. Men value youth, fertility, and femininity. Men typically start to hit their stride in life by early to mid 30’s based on the factors mentioned above and women are their most youthful feminine and fertile in their early to mid 20’s. So all that being said I think your situation is ideal if you’re looking for something long term."
@@ -623,7 +668,7 @@ Monsieur Vincent quote about judges
 > 
 > "But doesn't that make him a bitch?"
 >
-> Matan Even interviewing a gay Zionist
+> Matan Even interviewing a lesbian Zionist
 
 
 
@@ -665,6 +710,16 @@ Thomas More quotes:
 
 ---
 
+
+
+
+
+
+> "I want the truth from you. Why do you want to marry me?"
+> 
+> "You made me see a beauty that touched my mind. There are all kinds of other choices, but only one truth. My love for you has been a collision, a collision with the profound realization that we *ought* to belong together, no matter what our moods and sensations might be."
+>
+> *The Jeweller's Shop*
 
 
 

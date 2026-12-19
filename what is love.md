@@ -494,13 +494,9 @@ It seems to me that, if you like any music, it says something about your persona
 
 ## Discussing the loneliness epidemic
 
-TODO: find quote
-
-> "It's a lonely life, isn't it?"
+> "We're a generation of men raised by women. I'm wondering if another woman is really the answer we need."
 > 
-> "Sometimes."
-> 
-> *The French Dispatch*
+> Tyler Durden, *Fight Club*
 
 *January 20, 2026*
 
@@ -1096,13 +1092,11 @@ Maybe I'll do this sign today.
 
 *March 21, 2026*
 
-TODO: find quote
-
-> "I want the truth from you. Why do you want to marry me?"
+> "It's a lonely life, isn't it?"
 > 
-> "You made me see a beauty that touched my mind. There are all kinds of other choices, but only one truth. My love for you has been a collision, a collision with the profound realization that we *ought* to belong together, no matter what our moods and sensations might be."
->
-> *The Jeweller's Shop*
+> "Sometimes."
+> 
+> *The French Dispatch*
 
 Today I wanted to see what would happen if I put out an advertisement for my soulmate. I had no idea what to expect, except that I almost definitely would not find her today.
 
@@ -2909,13 +2903,9 @@ No		46	%24
 
 *November 16, 2026*
 
-> "I guess that's it, I have to film with Long Neck now."
-> 
-> "Oh, well, I hope you enjoy your time in the UK."
-> 
-> "I hope horrible things happen to you for the rest of your life."
-> 
-> Matan Even interviewing a possessed sexual predator
+> "Many that live deserve death. Some that die deserve life. Can you give it to them, Frodo? Do not be too eager to deal out death in judgment. Even the very wise cannot see all ends."
+>
+> Gandolf, *Lord of the Rings*
 
 ### Results
 

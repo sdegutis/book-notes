@@ -269,6 +269,8 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 > 
 > Calogero Lorenzo Palminteri
 
+### Answers
+
 Today's question was whether soul mates are a real thing. This time, I wrote down people's conversational answers shortly afterwards, by taking notes on my phone. So there's more of them, and they're more accurate since they were fresh in my memory.
 
 One man said he wants to be an optimist but he just doesn't think soul mates exist so he put no.
@@ -304,6 +306,16 @@ One young woman wrote Brooke + Max under yes, and had someone take a photo of he
 It's interesting that there were more than twice as many yes's than no's, though I didn't bother to count either side. People seem to strongly believe in this concept.
 
 Some people said you have to grow with each other and work towards becoming soul mates, but that you can. This is my answer now. I think you have to find someone who you're very compatible with, someone you initially vibe with strongly, and then you have to grow together and work towards making a perfect relationship together.
+
+### My thoughts
+
+As a Catholic, there's evidence on both sides. For one thing, some people are called by God to be single and celibate forever, such as John the Baptist, in which case, God never assigned them soulmates.
+
+On the other hand, it seems that Adam and Eve were soulmates, and Joseph and Mary, the parents of Jesus, seemed to be soulmates too. But I'm not convinced that's true. Adam's initial job was to save Eve, to die for her, not to marry her. And he failed at that. Jesus succeeded as the New Adam, and Mary was the New Eve, being designated this role from the beginning of creation. But that doesn't mean they were soulmates.
+
+And as a Catholic, the idea of romantic fairy tale love is secondary to marriage. A marriage for any reason other than love---whether to strengthen political alliances, or to help a poor widow (shout out to St. Thomas More and Lady Alice), or just because the people can't control their sexual desires---can all be valid Sacramental marriages in the eyes of the Catholic Church.
+
+So I don't think God designates individuals to be romantic soulmates with one another. I think a person should just find someone they're morally compatible with, and learn to love them and grow with them. St. Francis de Sales warns against looking for love in physical attraction, and suggests looking only for moral virtues instead, and I think this is the best advice.
 
 ## Are you ever anxious?
 

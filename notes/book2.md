@@ -582,11 +582,11 @@ Monsieur Vincent quote about judges
 
 
 
-> "I don't object to you sleeping with him, Mrs. Krementz. We all have that freedom. (It's a fundamental human right we fight for, in fact.) What I object to is: I think you're in love with Zeffirelli! That's wrong: or, at the very least--it's vulgar. You're an old maid!"
+
+
+> "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
 > 
-> "Kindly leave me my dignity."
->
-> *The French Dispatch*
+> Butters, *South Park*
 
 
 
@@ -594,9 +594,6 @@ Monsieur Vincent quote about judges
 > "I guess I could be pretty pissed off about what happened to me... but it's hard to stay mad, when there's so much beauty in the world."
 
 > "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
-
-> "Both my wife and daughter think I'm this gigantic loser and they're right, I have lost something. I'm not exactly sure what it is but I know I didn't always feel this... sedated. But you know what? It's never too late to get it back."
-
 
 > "I am sick and tired of being treated like I don't exist."
 > 
@@ -630,7 +627,7 @@ Monsieur Vincent quote about judges
 > 
 > "I hope horrible things happen to you for the rest of your life."
 > 
-> Matan Even interviewing a possessed sexual predator
+> Matan Even interviewing a (possessed?) sexual predator
 
 
 
@@ -643,11 +640,6 @@ Monsieur Vincent quote about judges
 
 
 
-
-
-> "Well generally speaking, men and women are looking for different things in their partners. Women typically find a man more attractive the more socially and financially established he is along with having leadership shills and life experience. Men value youth, fertility, and femininity. Men typically start to hit their stride in life by early to mid 30’s based on the factors mentioned above and women are their most youthful feminine and fertile in their early to mid 20’s. So all that being said I think your situation is ideal if you’re looking for something long term."
->
-> \[deleted] on reddit
 
 
 
@@ -691,11 +683,6 @@ Monsieur Vincent quote about judges
 
 
 
-> Prince Humperdinck: For the last time, surrender!
-> 
-> Westley: *Death first!*
->
-> *The Princess Bride*
 
 
 

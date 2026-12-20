@@ -173,9 +173,9 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 *December 18, 2025*
 
-> "Well yeah, and I'm sad, but at the same time I'm really happy that something could make me feel that sad. It's like, it makes me feel alive, you know? It makes me feel human. And the only way I could feel this sad now is if I felt somethin' really good before. So I have to take the bad with the good, so I guess what I'm feelin' is like a, beautiful sadness."
+> "I guess some people are just born with tragedy in their blood."
 > 
-> Butters, *South Park*
+> *Donnie Darko*
 
 This is an earlier sign I did, about mid November, which is why it's such thin marker and hard to read. Because of that, I don't remember many of the specific answers.
 
@@ -1303,9 +1303,11 @@ Don't get me wrong. None of what I'm saying implies anything creepy. I have thou
 
 *March 28, 2026*
 
-> "I guess some people are just born with tragedy in their blood."
+> "I don't object to you sleeping with him, Mrs. Krementz. We all have that freedom. (It's a fundamental human right we fight for, in fact.) What I object to is: I think you're in love with Zeffirelli! That's wrong: or, at the very least--it's vulgar. You're an old maid!"
 > 
-> *Donnie Darko*
+> "Kindly leave me my dignity."
+>
+> *The French Dispatch*
 
 ### Saturday
 
@@ -3126,6 +3128,72 @@ One young black woman put *Never* and said "to be brief, it's a mindset."
 One young Latina woman put *Never* and when I asked why, she said "I'm winning."
 
 A few young women who marked *Always* said "it's a good thing," or "it's the best thing." I asked one of them if she meant being a loser in the sense of being counter-cultural, and she said yeah. I asked that because she was dressed in that style.
+
+## The end of my surveys
+
+*December 13, 2026*
+
+> Prince Humperdinck: "For the last time, surrender!"
+> 
+> Westley: "*Death first!*"
+>
+> *The Princess Bride*
+
+I don't like doing surveys anymore.
+Actually, I never really did.
+I started doing them because I was bored and lonely.
+I was tired of sitting inside an empty 3 bedroom house every day.
+
+I had no intentions on writing a book at first.
+It wasn't until a few months in that I began to write.
+My first survey was "How alone do you feel?"
+I only did it because *I felt completely alone.*
+
+While doing my signs in Chicago, I have met many people.
+But none of them turned into friendships.
+The few people who still do my surveys,
+for them it is merely a fun little side quest.
+
+Partly it's because something is broken within me.
+I was traumatized as a kid, and though I've healed,
+I still lost out on learning how to socialize
+during the most critical years of my youth.
+One of my next books will hopefully prevent that
+from happening to others, by inspiring legislation fixes.
+
+Anyway, it doesn't matter now.
+The fact is, I have no more friends.
+The few "friends" I made at church,
+they ghosted me when I divorced my toxic ex-wife.
+That's when I realized they were never my friends.
+
+Now I'm too old to make friends.
+And too tired, and too broken.
+I tried to make friends during my surveys,
+which was a last ditch attempt to do so.
+But [that clearly failed](/blog/people-ive-met-in-chicago.html).
+
+So I'll just finish my book,
+and come out there when it's time to publish it.
+
+Part of me wants to put my phone number or email here,
+in a desperate attempt to still try to make friends.
+But I know that the reality is that, even if someone contacted me,
+I wouldn't know what to say or do. I don't know how to hang out.
+I just don't know how to be a friend. And it's too late to learn.
+
+The drawing at the top of this, by the way,
+is a minimalist white-charcoal drawing I made
+back in like May or so, when I was still drawing,
+of Scott Pilgrim kissing Ramona Flowers.
+It's my favorite thing I've ever drawn.
+
+My Prologue is about my attempt to find love,
+and I was hoping that my Epilogue would parallel it,
+finally finding a perfect fairy tale First Kiss ending.
+I suppose my Epilogue will be about how I failed to, instead.
+
+Anyway, I put together a little montage of strangers kissing and falling in love, on my YouTube channel @ChicagoSignGuy. None of it is staged, almost all of it is borrowed from clips of people who did these as candid social experiments.
 
 ## Is true love real?
 

@@ -3603,6 +3603,8 @@ A young Mexican Catholic man and gym bro. He still has my number but hasn't text
 > Nice Beaver!: "quakd is the bets game"
 > 
 > Nice Beaver!: "\*best"
+>
+> *Dark Fiber Chicago FFA*
 
 About halfway through my being homeless in Chicago, I got so bored, that I pulled out my laptop, looked to see what was on it, and found an old game called Quake Live, which I had long forgotten about. It's an online video game, one of the very first arena first person shooters. I hadn't played since 2010, when I had to quit because it was so addicting.
 

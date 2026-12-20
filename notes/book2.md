@@ -755,3 +755,17 @@ Several times, I have met women who have vibed with me and I with them. And afte
 I don't want to be with someone who is afraid of me, who thinks I'm a danger, who inherently distrusts me, who seriously doubts I can be civil, who believes she needs to tame me, and who thinks she's morally superior to me.
 
 But so far, that's every women who's flirted with me. Maybe that's the whole problem in the first place. Maybe I need to flirt first with women I might like. But that's just as dangerous for me and my reputation. What if she's one of the above? Then my flirting will be taken as sexual harassment, no matter how harmless, innocent, and lawful it is. Then I will be blasted on social media and canceled. Is that a reasonable risk?
+
+
+## Age gap notes
+
+Mentioned age gaps in relationships, she said "I don't want him knowing more than me."
+
+White Nights, Dostoevsky, young woman wanted to marry man older. Not young and not old.
+
+Adam and Eve, Joseph and Mary, etc.
+
+Seems the ideal is for a young woman to marry a man
+who has experience and a steady career
+and whose reputation can be attested to,
+which can't readily be said of a young man yet.

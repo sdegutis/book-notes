@@ -3683,10 +3683,6 @@ It didn't occur to me until years later that people could just travel to visit e
 
 
 
-Mentioned age gaps in relationships, she said "I don't want him knowing more than me."
-
-White Nights, Dostoevsky, young woman wanted to marry man older. Not young and not old.
-
 
 
 

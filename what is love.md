@@ -3376,7 +3376,9 @@ We met in Chicago this past summer while I was living there, and smoked and talk
 
 We then texted for months over the summer about the struggles of being a young man in the city.
 
-One day I texted him while in a bad mood, saying I give up on life. Usually he would encourage me to keep going. This time he just never texted back. That was months ago.
+One day I texted him while in a bad mood, saying I give up on life. Usually he would encourage me to keep going. This time he just never texted back.
+
+Then I saw him again at Mass one day, months later. We were receiving Communion at the exact same time, but in different lines, so he didn't see me. After Mass, I waited for him, and we reconnected, and were happy to see each other. We talked for the next hour or so. This was on the feast of the Immaculate Conception, when I had a sign that was merely advertising to Catholics that they had a mandatory day off.
 
 ## The urbex guy
 

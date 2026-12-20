@@ -3236,6 +3236,16 @@ At least a couple of the SAIC students told me I should try listening to this ho
 
 Barnes & Noble opened up, and I haven't seen her since.
 
+## The sad girl
+
+One woman sits down looking sad and holding a sign. She was near the same spot as me one day when I was selling Terrible Advice so we talked a little bit about my sign. I suggested she try to do what I was doing instead of begging for money. She said that it doesn't work for her, that she gets more money by sitting down and looking sad. I said we should hang out some time and she told me she had a husband.
+
+One day when I was at the library, I saw her and her "husband," who looked like he was a meth addict, going up the escalators to sit down at the tables like many homeless people do during the day.
+
+It's strange to me, but I've consistently seen homeless people refer to their partners as "husband" or "wife." Once, I saw a very old black man, who must have been at least 65, on the train with a very young woman, who seemed to be 25 or so. I talked to them a bit and he said she was his wife. She thought my Terrible Advice sign was funny. She said she wasn't really married to him, it's just a thing homeless people say. Then she told me she's often on the blue line and seemingly invited me to come see her again.
+
+A few months after this, I saw the sad woman again, and in a mood of indignation toward homeless drug addicts, I asked if she needed money for meth. She took offense and I left. A few minutes later, a man came up to me out of nowhere, seemingly from behind me, while I was selling Terrible Advice and said "did you ask my wife if she needs money for meth?" Being startled by his appearance, I said "no" and he warned me, "if you so much as *breathe* in her direction ever again, I will break your jaw," and he left. I felt guilty for lying, so a minute later I went to go find him and tell him the truth, but I had lost him in the crowd by that point.
+
 ## The chess player
 
 A homeless man came up to me while I was doing a survey and living in Chicago, and asked if I wanted to play chess. I told him I couldn't now, but later. I didn't know if I'd see him again, but I found it an odd offer.

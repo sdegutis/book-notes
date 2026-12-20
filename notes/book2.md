@@ -491,6 +491,32 @@ His next sentence applies to men, pointing out their guaranteed common moral res
 
 
 
+
+Protestants misuse the word grace to mean mercy. I'm not sure this definition is never used in the Bible. But seemingly because it sounds profound and intellectual, may Catholics have adopted it. Grace simply means the ability to do things the right way. God gives us grace. God is also gracious to us meaning he treats us with mercy, though without neglecting justice as protestants think.
+
+Speak the word then suffer to infuse it with life.
+Life is in the blood.
+
+Fulton sheen. Problem so many texts cut the pages ink runs out not blood.
+
+Righteousness and peace and joy in the holy Spirit. If you do things the right way, you won't be plagued with the same fears and anxieties everyone else has, and you will have joy that they don't know of.
+
+God is truth. God is love. God is reason. God is unity. God is community. Without God we have none of these. With God we have all of these.
+
+Benefits to men choosing voluntary homelessness. Toughens you up. Humbles you. Makes you appreciate convenience of a house. Makes you more thrifty and resourceful. Gives you more time to help others. Helps you become more minimalist and rely more on God.
+
+Female is like a halfway point between man and child. Children all have high voices but male voices deepen at puberty whereas female voices remain high and soft. Adult females are shorter than adult males, but taller than children. Man and child are represented in the Trinity as father and son. The holy Spirit is the link between them. The woman is the link between man and child. The man first knows the woman, and then the woman bears the child, and the man meets the child. The holy Spirit is not female and also not male, though we use male verbs because he is God and part of the Trinity, but the holy Spirit is the spouse of Mary, and she has no other spirit that moves her.
+
+A woman's eyes, when she's happy, light up like little moons, which she also syncs up with monthly. Mary has the moon under her feet. She was the only one to reach heaven, and the lowest part of it.
+
+Everyone in the world is playing a game of, I will pretend you are innocent if you pretend I'm innocent. Anyone who violates this illusion is crucified. Cain hates Abel because Abel was good and Cain was evil.
+
+ 
+
+
+
+
+
 ## Quotes
 
 

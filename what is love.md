@@ -1868,6 +1868,8 @@ Pope Benedict XVI made the point somewhere that it's not material help that can 
 
 There is a fundamental Catholic belief that any suffering you endure patiently for God, you can use as currency to purchase sinners, in other words, to pay the debt they owe God, and obtain for them the grace to quit sin and love truth. St. Monica prayed and sacrificied for years for the grace of conversion for the great St. Augustine, which paid off in spades. Saints used to fast and pray all night for the conversion of this or that individual. St. Louis de Montfort recommends giving all your sufferings to the Blessed Virgin Mary and simply letting her choose how to spend it. This is what I did. Being homeless for 99 days is just another form of suffering.
 
+There are also practical benefits to men choosing voluntary homelessness. It toughens you up. It humbles you. It makes you appreciate the convenience of a house. It makes you more thrifty and resourceful. It gives you more time to help others. It helps you become more minimalist and to rely more on God and his Divine Providence.
+
 ### How did I survive?
 
 First, I was able to easily make money every weekend, by holding a sign that said "Terrible Advice Only $3", partly to innovate a way that homeless people could earn money, and partly because I did not think begging would be dignified.
@@ -3207,15 +3209,91 @@ I suppose my Epilogue will be about how I failed to, instead.
 
 Anyway, I put together a little montage of strangers kissing and falling in love, on my YouTube channel @ChicagoSignGuy. None of it is staged, almost all of it is borrowed from clips of people who did these as candid social experiments.
 
-## Is true love real?
+## Is "fairy tale love" real?
 
-*December 13, 2026*
+*December 20, 2026*
 
 > "Death cannot stop true love. All it can do is delay it for a while."
 >
 > *The Princess Bride*
 
-TODO: redo this survey and write this section
+## Results
+
+Answer		#		%
+Yes			145	75%
+No			48		25%
+
+These are fairly rough counts but pretty close.
+
+It looks like most people believe in fairy take love!
+
+## What is fairy tale love?
+
+I chose this question instead of redoing "is true love real," because the answers for that one were more generic. I wanted to focus in specifically on romantic fairy tale love. So I worded it this way.
+
+A few people asked what I meant by fairy tale love, and I clarified that it was "like in The Princess Bride." A few people hadn't seen that movie, and I really didn't have a better way of describing it. But most people just seemed to have an intuitive understanding of what it meant.
+
+If I have to describe it for this book, I would say that fairy tale love is when it all just feels right and perfect and you can't explain why.
+
+## Reasons
+
+One man put *Yes* and said "she's proof," referring to the woman he was with.
+
+Two homeless men missing teeth put *Yes*, looked at all the *No*'s and one of them said "man, those people are cynical!"
+
+One young woman put *No* and said "I was just cheated on, now I'm sad." She was pretty cheerful though.
+
+Two men put *No* and one said "it's more beautiful this way, because of all the work you have to put into it." I asked them if it's like a spark that turns into a fire, they agreed, and one said "that's a beautiful way to put it." Their friend, another man, put *Yes* and said it's what he has right now.
+
+One man put *Yes* and said "I found it."
+
+A young woman put *No* and said "it's a good idea," but that it's not true.
+
+One young man said "for some people."
+
+One young woman who put *No* said "people aren't vulnerable, they're afraid of getting hurt, so they just play games now." Her friend also put *No* and said "people don't care about love anymore."
+
+One young woman put *Yes* and said "you have to believe! I believe!"
+
+One family sent their kid to answer, and he put *No* and they all laughed and said he's a realist. I think he was too young to understand it at all.
+
+Out of a group of five young women, one put *No* and the rest put *Yes*.
+
+One woman who put *Yes* said "of course."
+
+Two police officers on bikes, parked about 30 feet away from me, looked at my sign, and the woman motioned *Yes* and the man motioned *No*.
+
+One young women put *No* saying "you think you have it all until you don't; it doesn't exist."
+
+A group of young men all put *No* and said hypergamy was their reason why. One said "I'm a victim of it." They said I should do another survey, "can you find true love if you're under six foot." One said "only the short kings would put *No*."
+
+One police woman put *Yes*, and when I said she's an optimist, she said "sadly" with a smile.
+
+A young group of friends, mostly girls, all put *Yes*, but the boy put *No* and one girl teased him saying "people like you are the problem."
+
+Three young women voted, one put *Yes*, one put *Yes* adding that she felt it would be bad luck to put *No*, and the other put *No*, jokingly adding that she's scared now.
+
+One woman said that 44 years ago she met the man she was with at Oktoberfest, and they saw each other again 6 weeks later, with no phones, no internet, agreeing that it was just fate. She didn't put an answer though, she just walked by.
+
+One young man put *No* and said "I thought it was, I was proven wrong."
+
+One young black man simply called out "sometimes" as he walked by with his friend.
+
+One young black woman said "I don't believe in love at first sigh, it grows," and I think she put *No* but I don't remember, because she looked high af, and she must have thought I was homeless because she told me where I can find food and clothing. I pointed to my very nice coat and told her I was already too fat.
+
+A young mexican man put *No* sand said "not everything is a happily ever after at the end of the day."
+
+A couple put *Yes* and said "we were both born in Chicago, we met in Texas, and we ran into each other at weird points in our lives."
+
+A man said *Yes* and said "I haven't found mine yet, but I do believe it exists somewhere."
+
+A young woman put *No* and said "I haven't experienced it yet."
+
+A woman put *No* and said "I was married thirty years." I couldn't tell if she was still married and meant their marriage and love was hard work, or if she was divorced and disillusioned about it. Her daughter, a young woman, put *Yes*.
+
+One woman put *Yes* saying "I hope so."
+
+One woman put *No* and when I asked why, she thought about it, started to answer, but then said "I guess I'm not qualified."
 
 # Homeless people I've met
 

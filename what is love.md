@@ -3400,13 +3400,13 @@ Little needs to be said about him, beyond what his wikipedia page already says. 
 
 I first spoke to him last winter. I asked about his sign, and what he thought could be done to help him, or what he needed. He basically said prayers were the only thing that would help.
 
-He saw my Terrible Advice Only $3 sign and thought it was really funny. I seemed to have made an impression on him, because every time I pass by him now, he recognizes me, and even offers me a fist bump, which I never refuse.
+On another day, I showed him my Terrible Advice Only $3 sign, and he thought it was very funny. I asked if I could stand next to him and sell it, and at first he said sure. But after a minute, he asked me to move, saying it could mislead people. He seems to take his sign pretty seriously.
 
 Over the summer, while I was living in Chicago, I told him I had moved there, and he told me about a place where you can shower every week. But I explained that I have a gym membership so I go there instead.
 
 I also saw him once being helped by the van that drives around offering medical assistance to homeless people. I've seen that van in front of St. Peter's before, where they park, and a licensed physician comes out and offers help to homeless people, one person at a time, with a few assistants.
 
-Obviously he has some kind of mental issue that makes him think is sign will be in any way effective, ever. But beyond that, he seems like a sweet, good-hearted man.
+Obviously he has some kind of mental issue that makes him think is sign will be in any way effective, ever. But beyond that, he seems like a sweet, good-hearted man. It seems I made an impression on him, because every time I pass by him, he recognizes me, and even offers me a fist bump, which I never refuse.
 
 ## The chess player
 

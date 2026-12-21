@@ -516,6 +516,21 @@ Everyone in the world is playing a game of, I will pretend you are innocent if y
 
 
 
+God in the old testament showed his justice in its fullness and in the new testament showed his mercy in its fullness. He showed justice first so that we can know the depths of his mercy and be warned not to neglect it. "If they did not escape who were warned here on earth, much less shall we escape if we neglect such a great salvation from him who warns from heaven."
+
+God probably did things much more clearly with cause and effect in the first age of the world, where if you were good, good things happened to you, and if you were bad, bad things happened to you. Job was likely written just after the flood, when this began to change toward what we have now. He probably acted this way at the beginning so people would have a history of the intuitive fact that God intervenes with justice and mercy in actual history, for posterity, for our sake. He probably also did it because the world was new and a father teaches his children through cause and effect, so he would want to make sure the early people knew that sin earned punishment and virtue earns reward.
+
+There is no escaping suffering or God's justice. Every evil we commit will be repaid to us, and we will suffer physically and psychologically, either in this life, or purgatory, or eternal hell. Suffer it now or you may wake up in hell. The only time we are really guaranteed is now. The very next moment may be taken from us by a stroke or a car crash. The only two moments that determine your eternal fate are now and the moment of your death. Who you are at the moment of your death is sealed forever, good or evil, and you never know when that moment will come, it may come one second from now. And the only moment that you can choose to be good or evil is now, and that moment may be your last. So choose to be good, you may wake up dead and suffering in hell forever.
+
+
+
+
+Women's heads are smaller making their eyes look bigger.
+Their heart physically matches their eyes.
+This adds to their aesthetic softness.
+
+
+
 ## Quotes
 
 

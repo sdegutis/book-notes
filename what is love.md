@@ -13,49 +13,45 @@ layout: my-fancy-layout
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
-There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a little younger than me.
+There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a twenty five year old with an laid back, alternative aesthetic.
 
-"Did it hurt?" I prompted.
+"Did it hurt?" I prompted. "Did what hurt?" she asked, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
 
-"Did what hurt?" she asked, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
+"When you fell over there," I teased, intentionally butchering the line. "I saw it. You thought nobody saw it, but I saw it. You're clumsy." "Caught me in 4k," she said. We immediately clicked.
 
-"When you fell over there," I teased, intentionally butchering the line. "I saw it. You thought nobody saw it, but I saw it. You're clumsy."
-
-We immediately clicked. I mentioned that I just finished talking with that well dressed guy over there, and she said that he came up and hit on her the other day, still dressed to the nines. We agreed he was boring and a little creepy. After putting a few more cracks in the ice, I got her number, and I told her I was going to go mess with more strangers for fun, because I was on a roll.
+I mentioned that I just finished talking with that well dressed guy over there, and she said that he came up and hit on her the other day, still dressed to the nines. We agreed he was boring and a little creepy. After putting a few more minutes of vibing and making each other laugh, I got her number, and I told her I was going to go mess with more strangers for fun, because I was on a roll.
 
 But after only about twenty minutes, she was still on my mind, because we clicked so well. So instead of texting her later, I came back right away, and she was still there.
 
-"Want to come troll people with me?" I offered. "Sure, what do you have in mind?" "Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Of course, we'll have to hold hands to really sell the story."
+"Want to come troll people with me?" I offered. "Sure, what do you have in mind?" "Let's pretend to be boyfriend and girlfriend and join that couple's conversation. Obviously we'll have to hold hands to really sell the story."
 
-We sat down and joined one couple's conversation. We joined another couple's Uno game. We saw a guy sitting in his kayak, trying to take a selfie, so I had him throw the camera to me, and I took his photo for him, and threw it back. Other such shenanigans ensued, and it was a blast.
+So we went over and sat down with them for a few minutes. We joined another couple's Uno game. We saw a guy sitting in his kayak, trying to take a selfie, so I had him throw the camera to me, took his photo for him, and threw it back. Other such shenanigans ensued, and it was so much more fun than pen and paper can bear.
 
-Once or twice throughout the night, I bought us a drink at the bar next door. We passed by a group of people from Mexico playing loud music from their boat, and chatted with them for a while, improvising our fake backstory together, as they offered us some tequila they insisted was high end liquor, direct from Mexico.
+Once or twice throughout the night, I bought us some overpriced glasses of wine. We passed by a group from Mexico playing loud music from their boat, who offered us some of their exquisite tequila from Mexico. We chatted with them for a little bit, improvising our fake backstory together as they asked.
 
-As one point, when we were sitting by ourselves, she noticed that my neck had a rashy mark from my necklace, which she said was an allergic reaction. "I'm a nurse, trust me on this, it's from the copper in your necklace," she said, as she touched my neck. She told me she's moving to another city for her career in a week.
+At one point, when we were sitting by ourselves, she noticed that my neck had a rash from my necklace, which she said was an allergic reaction. "I'm a nurse, trust me on this, it's from the copper," she said, as she touched my neck. She told me she's moving to another city in a week for her career.
 
-We went back to the place where we met, and it was almost nine o'clock. We laughed and reminisced about all the crazy fun we had. "Can I just say, that was *so* fun," she said a few times in a few different ways.
+We went back to the place where we met, and it was almost nine o'clock. We laughed and reminisced about all the crazy fun we had. "Can I just say, that was *so* fun," she said, recalling this or that specific thing we did.
 
-It felt like the perfect moment. What a perfect day with a perfect stranger who matched my energy so perfectly. Could life get more perfect?
+It felt like the perfect moment. What a perfect day, with a perfect stranger, who matched my energy so perfectly. Could life get more perfect?
 
 "I wish this moment could last forever," I sighed.
 
-"Look," she said, pointing out the countdown that was being projected on the skyscraper in front of us.
+"Look," she said, smiling and pointing out the countdown that was being projected on the skyscraper in front of us.
 
-"What is it for?"
-
-"Anything you want," she hinted with a smile.
+"What is it for?" "Anything," she hinted.
 
 I didn't get it. Why was there a countdown? It wasn't new years. Why was she pointing it out to me? More than anything else, I just felt lost.
 
 As it hit zero, her disappointment was palpable.
 
-But it started counting down again! So she pointed it out, hoping I would finally see what she saw, a beautiful and perfect next step for me to take. She knew full well that if I saw it too, without her telling me, then it would be a clear sign, it would be fate.
+But it started counting down again! So she pointed it out again, hoping I would finally see what she saw, a beautiful and perfect next step for me to take. She knew full well that, if I saw it too, without her telling me, it would be perfect.
 
 But the kiss never crossed my mind.
 
-"Thanks, I had a good time," she said as she got up and left. It felt so abrupt and out of nowhere, and I felt even more lost.
+"Thanks, I had a good time," she said after a minute, as she got up and left. It felt so abrupt and out of nowhere, and I felt even more lost.
 
-It was one of the most fun days of my life, and at the same time one of the most soul crushing. I thought I met my soulmate, but things didn't line up in the end. Was something wrong with me? Was something missing within me? Or did fate intervene? What is just not meant to be?
+It was one of the most fun days of my life, and at the same time one of the most soul crushing. I thought I met someone special, perhaps my soulmate, but things didn't line up in the end. Was something wrong with me? Was something missing within me? Or did fate intervene? Maybe it was just not meant to be?
 
 I had to find answers.
 
@@ -65,17 +61,17 @@ I had to find answers.
 > 
 > *The Princess Bride*
 
-This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship, for significant human contact in any form. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
+This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-Who am I? Besides a Catholic convert, software engineer, and somewhat shy nerd, I'm nobody special, a man of average intelligence and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires.
+Who am I? Besides a Catholic convert, author, and somewhat shy software engineer, I'm nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires.
 
-But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, he can take my place with vague familiarity as he navigates this journey.
+But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, so that everyone can take my place with vague familiarity as he navigates the journey that this book documents.
 
-Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. Each survey was simple. I would write a question on a poster board with a few answers, and hold out a marker. I didn't need to say anything, people would just come up and begin to tally.
+Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. Each survey was simple. I would write a question on a poster board with a few answers, and hold out a marker. I didn't need to say anything, people would just come up to me and tally their answer.
 
-I have left each chapter almost completely as they were at the time of writing. I think the rawness of this story is in itself an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment intact, to hopefully paint a clearer and more authentic picture of this journey, with all its ups and downs and warts and beautiful sunsets.
+I have left each chapter almost completely as they were at the time of writing. I think the rawness of this story is, in itself, an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment fairly intact, to hopefully paint a clearer and more authentic picture of this journey, with all its ups and downs and warts and beautiful sunsets.
 
-It begins about a year ago, with the first survey I took notes on.
+The story begins about a year ago, with the first surveys I did in Chicago Loop.
 
 # Surveys
 

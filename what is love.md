@@ -3394,6 +3394,20 @@ It's strange to me, but I've consistently seen homeless people refer to their pa
 
 A few months after this, I saw the sad woman again, and in a mood of indignation toward homeless drug addicts, I asked if she needed money for meth. She took offense and I left. A few minutes later, a man came up to me out of nowhere, seemingly from behind me, while I was selling Terrible Advice and said "did you ask my wife if she needs money for meth?" Being startled by his appearance, I said "no" and he warned me, "if you so much as *breathe* in her direction ever again, I will break your jaw," and he left. I felt guilty for lying, so a minute later I went to go find him and tell him the truth, but I had lost him in the crowd by that point.
 
+## The FBI sign guy
+
+Little needs to be said about him, beyond what his wikipedia page already says. But there are a few details I think I can add.
+
+I first spoke to him last winter. I asked about his sign, and what he thought could be done to help him, or what he needed. He basically said prayers were the only thing that would help.
+
+He saw my Terrible Advice Only $3 sign and thought it was really funny. I seemed to have made an impression on him, because every time I pass by him now, he recognizes me, and even offers me a fist bump, which I never refuse.
+
+Over the summer, while I was living in Chicago, I told him I had moved there, and he told me about a place where you can shower every week. But I explained that I have a gym membership so I go there instead.
+
+I also saw him once being helped by the van that drives around offering medical assistance to homeless people. I've seen that van in front of St. Peter's before, where they park, and a licensed physician comes out and offers help to homeless people, one person at a time, with a few assistants.
+
+Obviously he has some kind of mental issue that makes him think is sign will be in any way effective, ever. But beyond that, he seems like a sweet, good-hearted man.
+
 ## The chess player
 
 A homeless man came up to me while I was doing a survey and living in Chicago, and asked if I wanted to play chess. I told him I couldn't now, but later. I didn't know if I'd see him again, but I found it an odd offer.

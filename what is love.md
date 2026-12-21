@@ -3345,6 +3345,8 @@ He said it makes him want to get up and get a job, to get out and do something, 
 
 Then one day, he's back at McDonald's. He says they're still together, but he just needs space. But then he proceeds to tell me about how the cops were called because he was being loud like he always is, and how he taunted them because he doesn't have a criminal record and wasn't breaking any laws.
 
+He told me about how the homeless people in this town get help from a certain woman who uses government money to run certain programs. Every week they get a place to shower, and they can get free tents, bicycles, and clothing. And for Christmas, they get a hotel room for a week, and also any day that it falls below a certain temperature. I don't know what government program she works with, but they all refer to her by name.
+
 ## The homeless witches
 
 In my hometown I've met or at least seen most of the homeless people that come through here. Three out of the five homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
@@ -3432,7 +3434,9 @@ Later, probably another night, she came up to me again and asked for money. I to
 
 A homeless man I met in my hometown years ago, because he's often at the McDonald's. Last winter, I sat down and talked with him for a while. We were about the same age, and so we both grew up playing the same video games and watching the same movies. It was a fun little trip down nostalgia lane, and helped me to see him as a person just like me.
 
-When I asked what he wanted out of life, if he could have anything he wanted, he said he wanted to get married and have a family. He has a smart phone, like almost all homeless people do, and he was always looking up cheap ways to buy land or small cottages out in the woods.
+When I asked what he wanted out of life, if he could have anything he wanted, he said he wanted to get married and have a family. He has a smart phone, like almost all homeless people do, and he was often looking up cheap ways to buy land or small cottages out in the woods.
+
+He told me about how, when the temperatures got extremely cold a few years ago, he tried several different things, but the only thing that worked was buying several comforters for $2 each at the local thrift store, and stacking about 5 of them on top of each other. He said that, under these, it felt like a sauna, even in negative temperatures.
 
 Apparently he gets about $1,100 from social security checks every month. He told me he was diagnosed with schizophrenia. The weed guy told me that this guy used to use those checks to buy all the homeless people things or just give them $100 each. Now he just spends it all on computer duster cans, which he huffs, and then goes out panhandling for the rest of the month to afford more dusters.
 

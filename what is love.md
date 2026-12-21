@@ -3710,7 +3710,7 @@ Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvu
 
 I have annoyed most of these people in several ways. In general, they say I talk too much, which can be distracting during battle, but I am very social. I once asked each person what their name means or where they got it from. A few people gave me serious answers, such as Nice Beaver! who said it's an *Airplane! (1980)* quote, and guac, who said he really liked guacamole as a kid, and ==chemtrails==, who's name is literally visualizing chemical trails from airplanes. QCAD said his stands for "quit crying and die," and another player said, "really? I've known you for \[so many\] years, and I never knew that." I'm out here strengthening bonds :)
 
-I also found a bug in a plugin that allowed me to force matches to only have whatever weapon I chose, with infinite ammo. This got me banned for a month after abusing this for a few days straight. But having 20 people playing grenades-only on Aerowalk and proxy-mines-only on Bloodrun made it *soooo* worth it. Come to think of it, we should have done mines-only on EyeToEye. Missed opportunity :(
+I also found a bug in player *roast*'s plugin that allowed me to force matches to only have whatever weapon I chose, with infinite ammo. This got me banned for a month after abusing this for a few days straight, along with a few other unorthodox shenanigans. But having 20 people playing grenades-only on Aerowalk and proxy-mines-only on Bloodrun made it *soooo* worth it. Come to think of it, we should have done mines-only on EyeToEye. Missed opportunity :(
 
 # Failed romances
 

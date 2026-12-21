@@ -7,6 +7,7 @@
   - [ ] book
   - [ ] article
   - [ ] gospel by gen z
+- [ ] Perhaps write about Cole? Not sure...
 - [ ] Check end of chapters for blog-style paragraphs
 - [ ] Make sure dates are under titles
 - [ ] Make sure all quotes have italic attribution

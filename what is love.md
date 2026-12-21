@@ -632,7 +632,7 @@ I started sketching a few weeks ago. I was bored and browsing reddit and came ac
 
 People have told me I have a natural gift for it. Still not sure what good it's for, or how I can make any use of this talent.
 
-*Addendum:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or practicing something. It seems appropriate for women to say to very small children, but for anyone else, I think the plain truth is more helpful. It occurred to me that my talent isn't so great when I saw several people sketching just as well but in a tenth of the time. After that, I felt embarrassed about how proud I was of my "talent."
+*Addendum:* I've decided to use my drawings throughout this book. Also, I now take all such compliments with a large grain of salt. I've realized how common it is for people to give undeserved compliments to people with the aim of encouraging them to keep going or to keep practicing something. It seems appropriate for women to say that to very small children, but for anyone else, I think the plain truth is *much* more helpful. It occurred to me that my talent isn't so great, when I saw several people sketching just as well, but in a tenth of the time I did. After that, I felt embarrassed about how proud I was of my skill.
 
 ## Should women ask men out?
 

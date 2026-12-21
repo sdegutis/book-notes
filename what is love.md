@@ -7,9 +7,9 @@ layout: my-fancy-layout
 
 *Summer of 2022*
 
-> "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
-> 
-> Jacob Collier
+> "I wish there was a way to know you're in the good old days before you actually left them."
+>
+> Andy, *The Office*
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
@@ -389,7 +389,7 @@ So overall, this guilt of not remembering people is very seriously making me rec
 
 ## The role of pain in art and creation
 
-*1/8/2026*
+*January 8, 2026*
 
 > Bart: "This is the worst day of my life."
 > 
@@ -835,11 +835,11 @@ And I'm getting more tired each week.
 
 ## Collaborative Art
 
-*March 16, 2026*
+> "There's this funny myth that you need to somehow know what you're doing, but people who know what they're doing don't make interesting work."
+> 
+> Jacob Collier
 
-> "I wish there was a way to know you're in the good old days before you actually left them."
->
-> Andy, *The Office*
+*March 16, 2026*
 
 This Sunday, I did a brief survey just for Catholics, and things went very wrong. There's a short section at the end of this article about it. But instead of a typical survey, I had the idea for a social experiment.
 

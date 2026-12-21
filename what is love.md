@@ -735,9 +735,9 @@ Fourth, I have been accidentally misleading people. Some people thanked me for m
 
 ## Rate yourself
 
-> "What the hell is wrong with your face?"
-> 
-> Matan Even interviewing Steiny, a Leonardo DiCaprio lookalike
+> "I don't want to blow smoke up my own ass, but I *do* think I'm a genius."
+>
+> Caroline Grossman
 
 *March 7, 2026*
 
@@ -2666,7 +2666,7 @@ For the first time ever (I think), I just crashed out and left my survey early.
 
 It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks, and, shortly after, threw it away and left.
 
-Anyway, I threw away the survey and waited for my YouTube downloads to finish. Matan Even hosted a mock debate I wanted to watch.
+Anyway, I threw away the survey and waited for my YouTube downloads to finish. Matan Even hosted a mock religious debate I wanted to watch.
 
 While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 

@@ -65,21 +65,15 @@ This book is a story, made up of little stories. The story is my search for mean
 
 Who am I? Besides a Catholic convert, author, and somewhat shy software engineer, I'm nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires.
 
-But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for everyman, so that everyone can take my place with vague familiarity as he navigates the journey that this book documents.
+But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for the "everyman," so that most people can take my place with vague familiarity as they navigate the journey that this book documents. I allowed myself to experience the rawness of each situation I was in, and wrote down what I observed, including within myself, in its pure authenticity.
 
 Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. Each survey was simple. I would write a question on a poster board with a few answers, and hold out a marker. I didn't need to say anything, people would just come up to me and tally their answer.
 
 I have left each chapter almost completely as they were at the time of writing. I think the rawness of this story is, in itself, an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment fairly intact, to hopefully paint a clearer and more authentic picture of this journey, with all its ups and downs and warts and beautiful sunsets.
 
-The story begins about a year ago, with the first surveys I did in Chicago Loop.
+The story begins about a year ago, with the first surveys I did in downtown Chicago, at State and Randolph.
 
 # Surveys
-
-## First surveys
-
-*October & November, 2025*
-
-I didn't take notes on any of these surveys, but I include the photos here because they might be interesting. Some of the questions I redid later.
 
 ## Do you deserve love?
 
@@ -109,7 +103,7 @@ There were two separate guys that stopped to have a really good conversation wit
 
 There were a few answers for "no" that I was expecting people to say, but nobody did.
 
-The first is that I don't deserve love because I have done more wrong than right, more harm than healing, more bad than good. I expected at least one person beside me to say that they feel too guilty for their past mistakes, and aren't sure they have made up for them enough quite yet. But no.
+The first is that I don't deserve love because I have done more wrong than right, more harm than healing, more bad than good. I expected at least one person to say that they feel too guilty for their past mistakes, and aren't sure they have made up for them enough quite yet. But no.
 
 The second is more pragmatic. I expected at least one person to say they don't deserve love, whether romantic or friendship, simply because they are boring. I so often feel that I would not "perform" well enough, that nobody would enjoy my company, even over a simple cup of coffee, and therefore I am not good enough to spend time with, let alone be loved.
 
@@ -135,7 +129,7 @@ I wasn't super happy with my wording, after one guy early on pointed out that it
 
 ### Not a good start
 
-I started it late. I got to the sign spot at 10:30, after going to Mass and having a cigar. And I figured it was too cold. So I made an ad hoc sign on some throwaway cardboard saying that I would be in Panera if anyone wanted to discuss the topic. After three hours, nobody showed up. So I changed my mind and decided to rough the cold anyway, and bought the sign board from Blick and got started.
+I started it late. I got to the sign spot at 10:30, after going to Mass and having a cigar. And I figured it was too cold. So I made an ad hoc sign on some throwaway cardboard saying that I would be in Panera if anyone wanted to discuss the topic. After three hours, nobody showed up, and I felt like an idiot. So I changed my mind and decided to rough the cold anyway, and bought the sign board from Blick and got started.
 
 ### The conversations
 

@@ -425,7 +425,7 @@ Most people who answered are split between None and Kinda. They vastly outweigh 
 
 As usual, I didn't ask many people to do the survey. I would just stand there, and hold the marker out. A few times I softly said "survey?" when I saw people whose answer I was particularly curious about. Most of them just kept walking.
 
-This is the first survey where I used a pencil to try and space the letters properly. I didn't use a ruler though, I just eyeballed it, so it still turned out a bit weird. But it seemed better proportioned than before! Ruler next week.
+This is the first survey where I used a pencil to try and space the letters properly. I didn't use a ruler though, I just eyeballed it, so it still turned out a bit weird. But it seemed better proportioned than before!
 
 ### Second time
 
@@ -442,31 +442,35 @@ This is actually a repeat of one of my very first surveys, back in mid October. 
 
 
 
-The proportions are different this time. I'm guessing it's because I've gotten better at surveys, and got more answers.
+The proportions are different this time. I'm guessing it's because I've gotten better at doing surveys, and got more answers.
+
+### Song of the day
+
+*Addendum:* This was before I started adding a song of the day to my surveys, but I think I would have used Lux Aeterna from the soundtrack to the movie *Requiem for a Dream*.
 
 ### The interactions
 
-I didn't write any of the interactions down immediately afterwards like I did before. Partly because it was so cold that my fingers were barely working. Also, two weeks ago, a group of three gang members tried to steal my phone. And last week, someone stole my joke sign and ran off.
+I didn't write any of the interactions down immediately afterwards like I did before. Partly because it was so cold that my fingers were barely working. Also, two weeks ago, a group of three gang members tried to steal my phone. And last week, another one stole my funny sign and ran off and told me to stop doing them.
 
 One young woman who looked very sad in her eyes put two marks for 100%, telling me "it's 200%."
 
 One young man who looked somewhat high, and both sad and angry in his eyes, drew a giant "100". It looks like he also crossed it off, but I don't remember that part.
 
-In fact, almost everyone who put 100% looked very, very sad in their eyes. I really wanted to comfort them, but I couldn't do much. I told some that I felt the same way, I told some that I hoped it got better, and all left with an awkward goodbye. There's not much I can do.
+In fact, almost everyone who put 100% looked very, very sad in their eyes. I really wanted to comfort them, but I couldn't do much. I told some that I felt the same way, I told some that I hoped it got better, and all left with an awkward goodbye. There's not much I can do but pray for them. I hope God blesses them all, and I know he will.
 
-One young woman with her friend did ask "what's the catch?" They felt very comfortable when I said that I would put any details people give in my book. Maybe I should put this info on the sign itself next time.
+One young woman with her friend asked "what's the catch?" They felt more comfortable when I said that I would put any details people give in my book. Maybe I should put this info on the sign itself next time.
 
-Two young women were across the street, and saw my sign, and after a little discussion, they turned to cross my way, literally crossing during a red light between cars, instead of the way they planned to cross. One told me she was convinced by the other to do the survey, because it's fun to do these kinds of social experiments. They said something like, it's not like now we can't go ice skating afterwards.
+Two young women were across the street, saw my sign, and after a little discussion, they turned to cross my way, literally crossing during a red light between cars, as a detour instead of going the way they planned to. One told me she was convinced by the other to do the survey, because it's fun to do these kinds of social experiments. They said, "it's not like now we can't go ice skating afterwards."
 
-One woman, who had to be about 55 and had short hair, put None or Kinda, I forget which. She told me, "it's hard to feel alone with so much activism." She said a little more that I can't remember. To her, companionship apparently seems to mean having political solidarity.
+One woman, who had to be about 55 and had short hair, put None or Kinda, I forget which. She told me, "it's hard to feel alone with so much activism." She said a little more that I can't remember. To her, companionship apparently means having political solidarity.
 
 One woman, who had to be about 65, passed me by, then stopped, turned around, and asked rather angrily, "what will you do with it?" After I answered, she again rather angrily said, "and then what?" After I said I would put the results in my book, she turned and walked off. I still have no idea what she could possibly have been so upset about.
 
 One middle aged woman, who I think put None, told me that she liked a quote from a yogi who said "there is no other." I told her it reminded me of a quote from the philosopher Bill Hicks, not realizing she would recognize that name. I didn't tell her the quote, only that it was in the song Third Eye by Tool. I was glad she didn't realize my comparison was not a positive one. I was not at all in the mood to have a religious debate. She was all smiles too.
 
-One young man put None, telling me that he moved here 6 months ago, and it can be lonely when you move to a new place, until you meet people and find the local drug supply. I guess to him loneliness means not having people to do drugs with. I suppose everyone's definition of friendship means having people who you can spend time with.
+One young man put None, telling me that he moved here 6 months ago, and it can be lonely when you move to a new place, until you meet people and find the local drug supply. I guess, to him, loneliness means not having people to do drugs with. I suppose everyone's definition of friendship means having people who you can spend time with doing the things you enjoy together.
 
-One young woman, who was very friendly, began to ask me about my answer and why. I did tell her it was 100%. She asked why, and I said it's like that saying, you can be in a room full of people but still feel completely alone. She said "are you okay with it?" I said "yeah, you just get used to it."
+One young woman, who was very friendly, began to ask me about my answer and why. I did tell her it was 100%. She asked why, and I said it's like that saying, you can be in a room full of people but still feel completely alone. She said "are you okay with it?" I lied and said "yeah, you just get used to it."
 
 That's all I remember off the top of my head.
 
@@ -474,11 +478,11 @@ That's all I remember off the top of my head.
 
 After the train ride home, after I got off the train, while I was listening to Around the Bay by Department of Eagles, waiting for the train to leave so I could get in my car, someone tapped me on the shoulder.
 
-I turned around, and it was a woman I know, who I have absolutely nothing in common with. I immediately asked her if she ever heard of Department of Eagles. She said no, so I walked to my car. She followed and offered me some of her pizza. I asked if she wanted to hear the song, and she listened, and said it wasn't her style. I did not have any of her pizza.
+I turned around, and it was a young woman I know, who I have little in common with. I immediately asked her if she ever heard of Department of Eagles. She said no, so I walked to my car. She followed and offered me some of her pizza. I asked if she wanted to hear the song, and she listened, and said it wasn't her style. I did not have any of her pizza, and we parted ways.
 
 It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I've so far never met anyone who shared my taste in music.
 
-*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on Hacker News and we discussed it at length.
+*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on the popular elitist forum Hacker News and we discussed it at length.
 
 ## Discussing the loneliness epidemic
 
@@ -488,19 +492,17 @@ It seems to me that, if you like any music, it says something about your persona
 
 *January 20, 2026*
 
-It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds.
+It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds called Hacker News.
 
-So that gave me an idea. I've been wanting to do a social experiment, where I hold up a sign inviting people to a group discussion at a specific time on a specific topic. Why not do it with this one?
+So that gave me an idea. I've been wanting to do a social experiment, where I hold up a sign inviting people to a group discussion at a specific time on a specific topic.
 
-After all, I've been doing my signs and surveys for so many months that I've made dozens of acquaintances and a few friends. So I figured, if nothing else, it's kind of an ad hoc invitation for any of them to come say hi and kill time.
+Why not do it with this one? After all, I've been doing my signs and surveys for so many months that I've made dozens of acquaintances and a few friends. So I figured, if nothing else, it's kind of an ad hoc invitation for any of them to come say hi and kill time.
 
 But none of them showed up. And then I just felt like a weirdo. So I went home.
 
-I don't blame anyone, of course. But it made me reconsider doing social experiments. I don't mind if people look down on me or think poorly of me. But it occurred to me that I might be making people uncomfortable. That's something I would like to actively avoid.
+I don't blame anyone, of course. But it made me reconsider doing social experiments. I don't mind if people look down on me or think poorly of me. But it occurred to me that I might be making people uncomfortable with these more esoteric social experiments. That's something I would like to actively avoid.
 
-So maybe I'll just stick to the surveys from now on. Or host the discussions in the outside spot when it's warmer out, with specific time slots and not giant 2-hour windows.
-
-Oh well. You live and you learn. I'm such a slow learner.
+So maybe I'll just stick to the surveys from now on. Or host the discussions in the outside spot when it's warmer out, with very specific times, and not giant two-hour windows. Oh well. You live and you learn. I'm such a slow learner.
 
 ## Does the world need you?
 

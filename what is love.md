@@ -3343,9 +3343,9 @@ Then, as this winter was starting, he meets another woman, a taxi driver. He see
 
 He said it makes him want to get up and get a job, to get out and do something, and that he's already putting together his resume and applying for jobs. He said every guy acts manly, but as soon as they get physical touch from a woman, even just on the back of the neck, he melts, because men need this kind of physical affection. I think he might be right.
 
-Then one day, he's back at McDonald's. He says they're still together, but he just needs space. But then he proceeds to tell me about how the cops were called because he was being loud like he always is, and how he taunted them because he doesn't have a criminal record and wasn't breaking any laws.
+Then one day, he's back at McDonald's. He says they're still together, but he just needs space. But then he proceeds to tell me about how the cops were called because he was being loud like he always is, and how he taunted them because he doesn't have a criminal record and wasn't breaking any laws. Later, I see him again and he says he's back there. But on another day, he says they had another argument, and as he was packing up his tent and things, she said he could keep it in the garage, telling him "we will have bad days."
 
-He told me about how the homeless people in this town get help from a certain woman who uses government money to run certain programs. Every week they get a place to shower, and they can get free tents, bicycles, and clothing. And for Christmas, they get a hotel room for a week, and also any day that it falls below a certain temperature. I don't know what government program she works with, but they all refer to her by name.
+Over the past year, he told me about how the homeless people in this town get help from a certain woman who uses government money to run certain programs. Every week they get a place to shower, and they can get free tents, bicycles, and clothing. And for Christmas, they get a hotel room for a week, and also any day that it falls below a certain temperature. I don't know what government program she works with, but they all refer to her by name. He also told me that all the homeless people in this town are rock smokers, meaning they're on crack.
 
 ## The homeless witches
 

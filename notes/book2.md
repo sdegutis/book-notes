@@ -631,9 +631,16 @@ Monsieur Vincent quote about judges
 
 
 
-> "I guess I could be pretty pissed off about what happened to me... but it's hard to stay mad, when there's so much beauty in the world."
 
-> "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
+> "It's gonna be okay! Or it's not, I don't know."
+> 
+> *Good Luck, Have Fun, Don't Die*
+
+
+
+
+
+> "I guess I could be pretty pissed off about what happened to me... but it's hard to stay mad, when there's so much beauty in the world."
 
 > "I am sick and tired of being treated like I don't exist."
 > 

@@ -309,9 +309,11 @@ So I don't think God designates individuals to be romantic soulmates with one an
 
 ## Are you ever anxious?
 
-> "It's gonna be okay! Or it's not, I don't know."
+> Bart: "This is the worst day of my life."
 > 
-> *Good Luck, Have Fun, Don't Die*
+> Homer: "The worst day of your life *so far!*"
+>
+> *The Simpsons*
 
 *January 4, 2026*
 
@@ -347,15 +349,15 @@ One thing she said that stuck out to me is that most people have a sense that Go
 
 This morning, as I was sitting at Panera, I suddenly had strong anxiety. It gave me the idea for today's survey, as I wanted to know how many other people felt the same way.
 
-Anxiety is something I have often struggled with, and so it's something I've thought about a lot. I especially feel very anxious after a particularly bad social interaction. When it gets very bad, I utter short prayers, even in public sometimes, which I suppose some people may have noticed. The other answers above have helped me, too.
+Anxiety is something I have often struggled with, and so it's something I've thought about a lot. I especially feel very anxious after a particularly bad social interaction. When it gets very bad, I utter short prayers, even in public sometimes, which I suppose some people may have noticed. Some of other answers above have helped me, too, such as listening to relaxing music.
 
-It seems that anxiety is really just fear. We're afraid of certain things. Some people's answers today helped distinguish the types of anxiety we have. We're anxious about finances, or relationships, or how we handle ourselves in unfamiliar or difficult social situations, or just general anxiety about life.
+It seems that anxiety is really just fear. We're afraid of certain things. Some people's answers today helped distinguish the types of anxiety we have. We're anxious about finances, or relationships, or how we handle ourselves in unfamiliar or difficult social situations, or the political and economic state of the world, or just general anxiety about life. I think a trust in God is what gave the saints relief from this.
 
 ### Strange thrift find
 
-Perhaps it's relevant to share a rather strange thrift find from a few weeks ago. I found a diary or journal that was mostly empty. But the first maybe 3 pages were filled with diary entries from 2015, about an anonymous person who was struggling with heroin addiction and recovery, possibly as part of rehab. The last entry was just a reminder not to miss a 10:30 am appointment.
+Perhaps it's relevant to share a rather strange thrift find from a few weeks ago. I found a diary or journal that was mostly empty. But the first maybe 3 pages were filled with diary entries from 2015, about an anonymous woman who was struggling with heroin addiction and recovery, possibly as part of rehab. The mysterious last entry was just a reminder not to miss a 10:30 am appointment. I wonder what happened to her.
 
-I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it. Perhaps it's for the best.
+I bought it just to get it off the shelf of the thrift store. I've met some people who I think might like to have this book from an artistic perspective, and I was planning to offer it to one of them. But each time I saw them, I forgot about it.
 
 ## Why I avoid becoming famous
 
@@ -367,51 +369,43 @@ I bought it just to get it off the shelf of the thrift store. I've met some peop
 
 I very much do not want to become famous. This is part of why I have been avoiding creating social media. As a Catholic, I know that it's more God's choice than mine, and if he has a good reason, then he will make me famous. But if I can avoid it at all costs except sin, I will.
 
-For one thing, fame tempts to pride and arrogance. I already struggle with not being humble enough. I already have a difficulty placing others above myself, even though I know it's just the truth. Add to that the admiration of crowds and fans, and it's a recipe for absolute self destruction. There's a fine line between confidence and pride. I'm trying to figure that line out.
+For one thing, fame tempts to pride and arrogance. I already struggle with not being humble enough. I already have a difficulty placing others above myself, even though I know it's just the truth that they would have done better than me if they were in my shoes. Add to that the admiration of crowds and fans, and it's a recipe for absolute self destruction. There's a fine line between confidence and pride. I'm trying to figure that line out.
 
-But also, fame makes it hard to have genuine friends, or to fall in love knowing that it's sincere love, two goals I'm not actively seeking but somewhat open to. It's hard to know that people are after you for *you* and not for your money, connections, or other advantages. And even if they're not, often they love an *idea* of you, an *idealized version* of you, but not the real you.
+But also, fame makes it hard to have genuine friends, or to fall in love knowing that it's sincere love, two goals I'm not actively seeking right now but am somewhat open to. It's hard to know that people are after you for *you* and not for your money, your connections, or other advantages. And even if they're not, often they love an *idea* of you, an *idealized version* of you, but not the real you, with all your flaws and baggage. I feel so bad for all the famous celebrities whose dating pools and potential friend groups have significantly shrunk because of their fame. I don't want that fate.
 
-I feel so bad for all the famous celebrities whose dating pools and potential friend groups have significantly shrunk because of their fame. I don't want that fate.
+Another downside to fame that I only recently realized is that people often recognize me but I don't recognize them. I am already not good at remembering faces in general. But when I see a thousand faces per day, and interact with a hundred people, and have dozens of conversations, they usually remember me, the weird looking guy holding a funny sign or a survey out in Chicago. Which is why I feel so absolutely guilty and sorry when they later come up to me or pass me by, and say hi in a happy and familiar way, but I don't remember them, and then sometimes their tone changes completely to a disappointed one. I also really don't like bearing false witness by pretending to recognize or remember them, which adds to my guilt.
 
-Another downside to fame that I only recently realized is that people recognize me but I don't recognize them. I am already very bad at remembering faces in general. But when I see a thousand faces per day, and interact with a hundred faces indirectly, and dozens of faces in personal conversations, they absolutely remember me, the weird looking guy holding a funny sign or survey out in Chicago. Which is why I feel so absolutely guilty and sorry when they later come up to me or pass me by, and say hi in a happy way, but I don't remember them, and their tone changes completely to disappointed. I also really don't like bearing false witness by pretending to recognize or remember them.
-
-So overall, this guilt of not remembering people is very seriously making me reconsider doing signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
+So overall, this guilt of not remembering people is very seriously making me reconsider standing out there holding these signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
 
 ## The role of pain in art and creation
 
-> Bart: "This is the worst day of my life."
+> "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
 > 
-> Homer: "The worst day of your life *so far!*"
->
-> *The Simpsons*
+> *American Beauty*
 
 *January 8, 2026*
 
-A few months ago, I was walking down an empty road. It was late, everyone was asleep already. Winter had just begun, and it was snowing gently, but the wind was still blowing leaves from trees. The dim street lamps pointed out leaves and snow and a few of the houses.
+A few months ago, I was walking down an empty road. It was late at night, and everyone must have been asleep already. Winter had just begun, it was snowing gently, and the wind was blowing leaves from the trees. The dim street lamps pointed out leaves and snow and a few of the houses.
 
-I had just gotten off the train from a long day in Chicago. It must have been one of the days I was doing my surveys. My car was out of commission, so I had to walk 20 minutes. While I forced myself to walk, I was listening to Spotify. The track Shepherd (Piano Version) by Joep Beving was on.
+I had just gotten off the train from a long day in Chicago. It must have been one of the days I was doing my surveys. My car was out of commission, so I had to walk 20 minutes, and I was exhausted tired. While I forced myself to push forward, I was listening to Spotify. The track Shepherd (Piano Version) by Joep Beving was on.
 
 In that moment, or some moment within that moment, I was overwhelmed with a feeling of deep emotion, to the point that I was legitimately tearing up. I don't remember what I was feeling, or why. I only remember thinking of the beauty of that moment; the leaves, the snow, the dark, the solitude.
 
 The feeling was so intense that I wanted to share it. Incorrectly, I associated it with the piano piece itself. So I began to learn it on the piano on my days off. I was determined to master it so I could play it for others.
 
-But as I listened to it more and more often on Spotify, and the more I practiced playing it, that feeling faded. I think part of it was the demystification of the song. As we learn how something works, its more mystery slowly fades. But that doesn't seem to be the whole picture.
+But as I listened to it more and more often on Spotify, and the more I practiced playing it, that feeling faded. I think part of this was due to the demystification of the song. As we learn how something works, its more its mystery slowly fades. But that doesn't seem to be the whole picture.
 
-I think the fact that the song was touching a pain in my heart, maybe healing a wound deep within my heart, was causing the feeling. I never talk about myself or what I'm going through during my surveys. My goal when doing those is to focus entirely on helping others. But like everyone else, I too have much to heal from.
+I think it was the fact that the song was touching a pain in my heart, maybe healing a wound deep within me, that was causing the feeling. I never talk about myself or what I'm going through during my surveys. But like everyone else, I too have much to heal from.
 
-It was that moment, walking through the snowy autumn night, and seeing the harmonious beauty of the whole experience, that truly brought those emotions up within me. The song had almost nothing to do with it, except that it was a part of that overall experience. If I could paint, and remember how that night looked, I would paint it over and over until it was perfect. I would paint it from multiple angles, every image I saw.
+It was that moment, walking through the snowy autumn night, and seeing the harmonious beauty of the whole experience, that truly brought those emotions up within me. The song had almost nothing to do with it, except that it was a part of that overall experience, and its beauty matched what I saw and felt outside me and within me. If I could paint, and remember how that night looked, I would paint it over and over until it was perfect. I would paint it from multiple angles, every image I saw.
 
-When I go to the gym and exercise, listening to music, I can often push myself much further with specific songs. It's almost as if those songs become part of my muscles. As I listen to the music, it enters me through my ears, flows down into my heart, pumps into my bloodstream, and through hypertrophy, becomes part of my muscles. The principles and morals and character of those songs, the hopes and dreams and aspirations they propose, get baked into your body, becoming part of you.
+In general, this rule seems to apply to all things in life: the more we suffer, the more we grow. Nothing is free. A marriage proposal is preceded by sacrificed time to purchase a ring. Birth is preceded by labor pains. Without teeth, jawbones atrophy. Without fasting first, a feast becomes painful. No one walks or talks without years of difficult practice as a small child.
 
-In general, this rule seems to apply to all things in life. The more we suffer, the more we grow. Nothing is free. A marriage proposal is preceded by sacrificed time. Birth is preceded by labor pains. Without teeth, jawbones atrophy. Without fasting, feasting leads to nausea. No one walks or talks without years of difficult practice as a small child.
+Every good thing seems to be purchased by intense pain. Some of the most moving and inspiring music I have ever heard was very clearly born of extreme pain. The only good live performance of Radiohead's song Creep is the one they performed on Conan O'Brien's very first episode in 1993. In all other performances, by Radiohead or anyone else, the notes are there, but the beauty of it all is more or less gone.
 
-Every good thing seems to be purchased by intense pain. Some of the most moving and inspiring music I have ever heard was very clearly born of extreme emotional pain. The only good live performance of Radiohead's song Creep is the one they performed on Conan's very first episode in 1993. In all other performances, by Radiohead or anyone else, the notes are there, but the beauty of it all is more or less gone.
+As a Catholic, I am convinced that there is a mystical reason for this. I think God allows pain to be a secret ingredient that imbues anything we do with a special efficacy or potency, whether art or music or raising a child or embarking on a career to make the world a better place. The Venerable Archbishop Fulton Sheen once lamented that when you cut the pages of theology books these days, ink runs out, not blood.
 
-As a Catholic, I do firmly believe there is a mystical connection. I am convinced that, in the spiritual world, pain is a currency. You can store up suffering, and use it to pay for things. It can be used to pay for a good number of things, for ourselves or for others, now or in the future. It can pay off spiritual debts accrued by injustices, or spiritual benefits undeserved and otherwise unearned. Jesus, Mary and Joseph did this by their whole lives. The Saints did this throughout their lives.
-
-If this is true, then it can be applied to all forms of art just as well. The pain you suffer throughout life is stored up in a treasury of sorts. Whatever endeavor you then apply yourself to, the pain is also applied to. The efficacy of the thing is magnified significantly. If it's art, then it's intended beauty is reproduced within its viewers. I think this is why the writings of the saints were so inspiring and produced so many conversions, and why Fulton Sheen was able to convert so many people.
-
-Dulling the pain through alcohol or drugs diminishes its effect. This is why Mary didn't say "we have no wine" but "they have no wine." She did not drink any wine herself. Neither did Joseph. Art, or any creation, is most efficacious when it is carved out of pain.
+Art, or any creation, is imbued with a particular beauty when it is carved out of pain.
 
 ## How alone do you feel?
 

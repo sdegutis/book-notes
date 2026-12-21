@@ -954,8 +954,6 @@ As a slight backstory, my first interaction with this particular security guard 
 
 Later, he came out again, and I tried to get his attention several times, which he blatantly ignored, until I finally just asked if I was far enough, which he said yes to, while still ignoring me thanking him.
 
-*Update 2026:* I've had several more interactions with that effeminate security guard, and have seen how he deals with other people. He's just an angry, hostile, and judgmental person, who assumes the worst of everyone. That's just who he is. It wasn't about me personally.
-
 Next week, I want to do another survey, but I am very concerned that the one security guard would actually call the police, and even though I'm not breaking any laws as far as I'm aware of, I'm definitely not a lawyer, and I'm not willing to die on this particular hill. At least not in this way, and not so soon. I have a book to finish.
 
 ## Ad Hoc Art Exhibit

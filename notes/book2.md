@@ -563,6 +563,20 @@ Why do women need to cover up their chest? Because that's where their heart is. 
 
 
 
+
+
+
+Tool time. Jill called her husband mature for throwing a drag race to keep his car working. She praised him as if he as a child. And he accepted it as if she was his mom. It's a common half joke that men are like an extra child to their wives. Women really think they are better than their husbands. A generation of boys grew up watching these shows and thinking this is just life and how things should be. Homer Simpson is an incompetent loser but some liberal college kids told me this is what's endearing about him. Boys are raised to believe they are either evil or incompetent by nature, and that they must be trained out of it by this women worshipping society. And if they fight this at all, they are canceled immediately and harshly. Cancelling is a feminine form of aggression and manipulation. They can't fight wars so they take over through fear and guilt, playing the victim. Women are afraid of capable, independent men, and villify them and treat them like oppressors probably because it's the only way they can keep this charade up and keep usurping legislative and doctrinal authority from God on earth.
+
+
+
+
+
+
+
+
+
+
 ## Quotes
 
 

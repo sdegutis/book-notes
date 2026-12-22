@@ -377,6 +377,8 @@ Another downside to fame that I only recently realized is that people often reco
 
 So overall, this guilt of not remembering people is very seriously making me reconsider standing out there holding these signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
 
+There's one more reason people should avoid fame, and it's related to the quote at the top of this chapter. King Henry VIII famously said "silence is violence," and beheaded St. Thomas More simply for remaining Catholic. If Thomas wasn't so renowned in his day, his opinion would not have been so lethal.
+
 ## The role of pain in art and creation
 
 > "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."

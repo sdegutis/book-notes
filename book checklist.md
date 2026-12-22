@@ -6,6 +6,7 @@
   - [ ] blog
   - [ ] book
   - [ ] article
+  - [ ] St. Peter's
   - [ ] gospel by gen z
 - [ ] Perhaps write about Cole? Not sure...
 - [ ] Check end of chapters for blog-style paragraphs

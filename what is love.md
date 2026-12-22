@@ -729,7 +729,7 @@ Second, sometimes employees at local businesses take my survey, and then avoid m
 
 Third, there is an unfortunate bias to my surveys. When I picked the spot to do them in, I had no idea there was an art school residence nearby. Because of that, a not-insignificant number of votes and discussion answers come from some of them. This perhaps tips the scales too much in one direction.
 
-Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. But my surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified even a little, is that people have told me they appreciate them.
+Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. But my surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified, even a little, is that people have told me they appreciate them.
 
 ## Rate yourself
 
@@ -1069,96 +1069,88 @@ If I ever do find her, I imagine it will be fate. I will come across her, and ev
 
 ### Prologue
 
-The sign was originally going to be "do you *feel* like God loves you?" Because I rarely do, and I was going to do it outside St. Peter's again. The only time I *feel* like he does is when I'm first waking up in the morning under warm, soft, cozy blankets and my mind is blank. I did do this survey outside St. Peter's but I made it more generic in case I wanted to do it elsewhere.
+The sign was originally going to be "do you *feel* like God loves you," because I struggle with this a lot. But I made it more generic.
 
-One or two priests have said I shouldn't work on Sundays and should find something else to do, like a hobby or helping at a soup kitchen, but I think this counts as one of the seven spiritual works of mercy, which are allowed today.
+One or two priests have said I shouldn't work on Sundays and should find something else to do, like a hobby or helping at a soup kitchen, but I think this counts as one of the seven spiritual works of mercy, which are allowed on Sundays.
 
 ### Results
 
 Rough tally counts:
 
 *Answer*	*Votes*	*Percent*  
-Never		3	1%  
-Rarely		25	12%  
-Often		70	34%  
-Usually	90	44%  
-Always	15	7%
-
-Most of the Catholics coming out of Mass didn't see my sign, because an older man with a foreign accent, who came out early and stopped to talk with me, stood right in front of it and talked at me for about 5 whole minutes. He was very nice though, and oblivious, and supportive.
-
-I got about 5 or 10 answers there, in Often or Usually. One of them was that same young woman I briefly mentioned a few weeks ago. Two of them were the homeless people outside the church. The security people didn't come out and shoo me away today, which was nice.
-
-Since I had nothing better to do today, I went to continue the survey at my normal spot at State and Randolph.
+Never		3		1%  
+Rarely		25		12%  
+Often		70		34%  
+Usually		90		44%  
+Always		15		7%
 
 Most people put Usually or Often. I feel like there's selection bias again. People who feel Rarely or Never are probably not walking around Chicago, or if they are they're probably not looking at random signs, or if they are they probably aren't in the mood to participate.
 
-I didn't put Always as the last option like I was about to, because I felt like people in a really good mood would put it down, even if it's not realistic. I think that was a mistake. They probably just put Usually down anyway, which ended up watered down the meaning of Usually here.
+I didn't put Always as the last option like I was about to, because I felt like people in a really good mood would put it down, even if it's not realistic. I think that was a mistake. They probably just put Usually down anyway, which ended up watering down the meaning of Usually here.
 
-Very early on someone asked why there wasn't an always category, I said I don't think it's true for anyone that they feel loved 24/7/365. He said he would have put always if it was there. About 5 or 7 people said they would put always if it was there and put Usually since it wasn't. Around 5pm or so, someone I've talked with a few times came and did the survey and asked if she could put always, and I said I wouldn't stop her. After her a few people added theirs to it.
+Very early on, someone asked why there wasn't an always category, I said I don't think it's true for anyone that they feel loved 24/7/365. He said he would have put always if it was there. About 5 or 7 people said they would put always if it was there and put Usually since it wasn't. Around 5pm or so, someone I've talked with a few times came and did the survey and asked if she could put always, and I said I wouldn't stop her. After her, a few people added theirs to it.
 
 One effeminate young man said that a lot of people love the idea of him that they have in their head, but not him per se.
 
 One friendly woman I'd never seen before asked me what my answer was and I said Rarely, and she said something nice that I don't remember and asked if I wanted a hug which I accepted. The hug felt rather meaningless and empty, a mere statement about her extroversion and compassion, and not at all a reflection of my actual worth.
 
-Two people who put Never were with friends or family, and still said yeah they were serious. One young man asked if the people who put Never looked sad or were just joking around and I said yeah they looked sad and seemed serious about it.
+Two people who put Never were with friends or family, and confirmed that they still felt this way. One young man asked if the people who put Never looked sad or were just joking around, and I said yeah they looked sad and seemed serious about it.
 
 One group of three black friends all put Rarely. I found it odd because they seemed so friendly with each other, so full of comradery, so I assumed they all felt like each of the others loved them. I guess not though? That was so odd.
 
 A few people asked if there was a Sometimes, and I had to explain that Often is meant to be somewhere between Rarely and Usually but I couldn't think of a better word. So they all put Often, except one person drew a tally between Often and Usually, and another person called out Sometimes and I drew a tally next to that one for them. In retrospect, I think Sometimes probably means Rarely.
 
-A large Ukrainian or something man came by and did his answer, and asked for my answer and I said Rarely, and he gave me a fist bump and then said something like "I love you bro" and walked away. I can't describe how it went down that well in words, but just know that in person, it was one of the coolest things ever, not even a little weird. He was just *that guy.*
+A large Ukrainian or something man came by and did his answer, and asked for my answer, and I said Rarely, and he gave me a fist bump and then said something like "I love you bro" and walked away. I can't describe how it went down that well in words, but just know that, in person, it was one of the coolest things ever, not even a little weird. He was just *that guy.*
 
-I saw another young couple that I had met before and they remembered me but I don't remember our conversation, only that I met them before, and only because the girl's eyes were so locked in and so big and so round and so doey. The couple were also probably high as frick though, because they said they feel loved by the sun and the moon who look after them from above or something. I'm not doing justice to how little what they said made sense. She stared at me silently with blank, unblinking, dumb, happy eyes for *so long* bro, literally.
+I saw another young couple that I had met before, and they remembered me, but I don't remember our conversation, only that I met them before, and only because the girl's eyes were so locked in and so big and so round and so doey. The couple were also probably high as frick though, because they said they feel loved by the sun and the moon, who look after them from above, or something. I'm not doing justice to how little what they said made sense. She stared at me silently with blank, unblinking, dumb, happy eyes for *so long* bro, literally.
 
 ### Events
 
-One of my close acquaintances stopped by but was running late for something. She said "are you good?" and her question threw me off, because usually people only ask that when something is wrong, and I wasn't aware of giving off any such vibe. I asked her what she meant and she clarified asking if I'm okay, and I said "never, but you're running late." So she left, and I forgot to ask if she watched that movie yesterday that she said she was going to and which I recommend to people. I doubt it, but it doesn't matter. *Update:* At the time of editing this book, *nobody* has watched that movie so far.
+One of my acquaintances stopped by, but said she was running late for something. She added, "are you good?" and her question threw me off, because usually people only ask that when something is wrong, and I wasn't aware of giving off any such vibe. I asked her what she meant, and she clarified asking if I'm okay, and I said, "never, but you're running late." So she left, and I forgot to ask if she watched that movie yesterday that she said she was going to, the one I recommend to people. I doubt it, but it doesn't matter. *Addendum:* At the time of editing this book, *nobody* has watched that movie so far. Oh well, their loss.
 
-It was freezing and sometimes raining so I took a lot of breaks in that little area and sang some songs from my playlist of genre bending cover songs. Among the ones that fit the theme for today was Mad World (Gary Jules did it better), and Creep. I wanted to see what would happen if I sang to myself in public. It turns out nothing. People just ignore you. As I was walking away from the cigar shop, a young woman walked by who was singing audibly with her headphones on, a rare treat. I almost stopped her to say I was just doing that before I bought my cigar, but didn't.
+It was freezing and sometimes raining, so I took a lot of breaks in that little area and sang some songs from my playlist of genre bending cover songs. Among the ones that fit the theme for today was Mad World (Gary Jules did it better), and Creep. I wanted to see what would happen if I sang to myself in public. It turns out, nothing. People just ignore you. As I was leaving the cigar shop, a young woman walked by who was singing audibly with her headphones on. I almost stopped her to say I was just doing that before I bought my cigar, but didn't for some reason.
 
-I gave a few people a light with my giant zippo lighter, including a homeless woman who was surprised by how big it was (no diddy). That was my proudest moment today, impressing a homeless woman.
+I gave a few people a light with my giant old fashioned lighter, including a homeless woman who was surprised by how big it was (no diddy). That was my proudest moment today, impressing a homeless woman.
 
 I helped someone move a solid wood desk about half a block. For those two minutes I felt like a useful human being.
 
-I saw a Panera employee try to get some police officers attention and failed to so I asked what's up and she said there's a guy in Panera bothering people so I offered to help defuse the situation, which is one of my unusual talents. I've defused and deescalated arguments and fights in public many times; on the train, in fast food places or drive thrus, it's an incredibly fun gift, but one I rarely get to use. She said sure, and we went over there, but the guy left already. Shortly after, police came to Panera. Later police came again to Panera and I asked, "again?" One said yeah and another laughingly said "it wasn't you, was it?"
+I saw a Panera employee try to get some police officers attention and failed to so I asked what's up, and she said there's a guy in Panera bothering people, so I offered to help defuse the situation, which is one of my unusual talents. I've defused and deescalated arguments and fights in public places many times; on the train, in fast food places or even drive thrus. It's an incredibly satisfying gift, but one I rarely get to use. She said sure, and we went over there, but the guy left already. Shortly after, police came to Panera. Later, more police passed by, heading toward Panera, and I asked, "again?" One said yeah, and another jokingly said, "it wasn't you, was it?"
 
-Around 6pm, this guy who was 4 inches taller than me came over and asked if my sign was religious, and started ranting about politics and evangelicals for literally 20 minutes, saying people on the left need to get guns, how women are dying because of right wingers, how he used to live in his car for a decade, among many other things. At some point, when he was very heated about a certain topic, I said I can't agree with him on his moral stance because I'm Catholic, and I wondered if he would get violent over it, but he didn't. Anyway he made me miss my train. A lot of people looked like they wanted to do my survey but kept walking presumably because he was there, until one young black woman came up with her friends and just butted in and started doing the sign, at which point the man ranted 20 seconds more about something and finally left.
+Around 6pm, this guy who was 4 inches taller than me came over and asked if my sign was religious, and started ranting about politics and evangelicals for literally 20 minutes, saying people on the left need to get guns, how women are dying because of right wingers, and how he used to live in his car for a decade, among many other things. At some point, when he was very heated about a certain topic, I said I can't agree with him on his moral stance because I'm Catholic, and I wondered if he would get violent over that, but he didn't. Anyway, he made me miss my ideal train. A lot of people looked like they wanted to do my survey but kept walking, presumably because he was there, until one young black woman came up with her friends and just butted in and started doing the survey, at which point the man ranted 20 more seconds about something and finally left.
 
-Just as I was saying goodbye to a close acquaintance, an alarm went off in the Zara building and a couple firetrucks pulled up, and more emergency vehicles too, and blocked an area off with tape. I didn't find out what's going on, I went into Panera to warm up.
+Just as I was saying goodbye to a close acquaintance, an alarm went off in the Zara building and a couple firetrucks pulled up, and more emergency vehicles too, and blocked an area off with tape. I didn't find out what's going on, and instead went into Panera to warm up.
 
 ### Professional Ragebaiter
 
 I rarely get pissed off by anything or anyone while doing my signs, even when gang bangers tried to rob me or drug dealers tried to scare me away because I'm making their beggar customers lose out on drug money.
 
-One couple who were about 65 and looked like vegan hikers wandered by, looking at their phone and trying to figure out how to get to their destination.
+One couple who were about 65, who could best be described as vegan hikers, wandered by, looking at the map on their phone and trying to figure out how to get to their destination.
 
-As the man passed me by smilingly, he didn't even look at my sign, but looked at me smilingly, shook his head, and waved his hand as if to say "pass," and kept walking by.
+As the man passed me by smilingly, he didn't even look at my sign, but looked at me smilingly, shook his head, and waved his hand as if to say "pass," and kept walking by. I didn't even say anything to him.
 
-I saw him come back my way about 2 minutes later, and while his wife was checking directions, the man smilingly looked at my sign for a solid 10 seconds while he stood there waiting for her to figure out the directions.
+I saw him come back my way about 2 minutes later, and while his wife was standing there trying to figure out the directions, the man smilingly looked at my sign for a solid 10 seconds, while he stood there waiting for her.
 
-As they walked past me again, I said "survey?" He smilingly said "sorry I don't have any money" as he walked past me with his navigator wife. I replied "I said nothing about money" while they were still in earshot and they kept walking. I said "that was rude" but they didn't turn around.
+As they walked past me again, I said "survey?" He smilingly said "sorry I don't have any money" as he walked past me with his navigator wife. I replied "I said nothing about money" while they were still in earshot, and they kept walking. I added "that was rude" but they didn't turn around.
 
-I felt some emotions in that moment. I didn't say anything else, but if I had to put words to those emotions retrospectively, they'd be: "The fuck dude. You had plenty of time to read my sign, and clearly read some of it, and saw nothing about money. And I didn't ask for money, or mention money, and I'm wearing $600 Hugo Boss pants, a $400 wool overcoat, and $160 Timberlands. I'm deeply offended. *Go fuck yourself.*"
+I felt some emotions in that moment. I didn't say anything else to him, but if I had to put words to those emotions retrospectively, they'd be: "The fuck dude. You had plenty of time to read my sign, and clearly read some of it, and saw nothing about money. And I didn't ask for money, or mention money, and I'm wearing $600 Hugo Boss pants, a $400 wool overcoat, and $160 Timberlands. *Go fuck yourself.*"
 
-Of course I didn't say any of this, and my emotions might have overreacted, but how arrogant do you have to be to smilingly stare at a survey with *very* few words, being held by an expensively dressed man, and assume he's begging?
+Of course I didn't say any of this, and my emotions might have overreacted, but how arrogant do you have to be to smilingly stare at a survey with *very* few words, being held by an expensively dressed man, and assume he's begging for money?
 
-To be clear, I don't mind people thinking I'm homeless. Some of the nicest people I've met are homeless people. People who don't speak English have offered me money and I declined. Some people who do speak English even offered me a buck or two, and while I appreciated it, I still declined, and chalked them up as just too busy to read my sign.
+To be clear, I don't mind people thinking I'm homeless. Some of the nicest people I've met are homeless people. People who don't speak English have offered me money and I declined. Some people who do speak English even offered me a buck or two, and while I appreciated it, I still declined, and chalked them up as just being too busy to read my sign.
 
 But this was different. To this man, I wasn't even worth him paying the *slightest* attention to *any* of my words, spoken or written, *even when he had ample time.* He seems to live on a higher plane of existence than the rest of us mere mortals.
 
-The only way I could excuse him is if he barely speaks English and can't read any English, which is entirely possible, though I didn't discern any obvious accent.
-
 ### Epilogue
 
-At the end, as I was leaving, I saw one of my close acquaintances, who invited me to hang out with him and his friends, but it was not possible due to circumstances. We shook hands as we said goodbye, and his handshake felt far more meaningful than that one woman's hug.
+At the end, as I was leaving, I saw one of my close acquaintances, who invited me to hang out with him and his friends, but it was not possible due to circumstances. We shook hands as we said goodbye, and his handshake felt *far* more meaningful than that one woman's hug.
 
-When I got off the train, McDonald's was closed for maintenance, so I went to Jewel to buy some snacks to get fatter with, and saw a homeless man I know sitting outside the door. I asked if I could sit with him and he said yeah.
+When I got off the train, McDonald's was closed for maintenance, so I went to Jewel to buy some snacks to get fatter with, and saw a homeless man I know sitting outside the door. I asked if I could sit with him and he said sure.
 
 We talked for a bit, and I shared my cookies with him. I showed him my survey, and asked what his answer was. He said more than Rarely, because he has a lot of friends. He declined my hot chips because they'd upset his stomach.
 
 I know a few people who care about me, and seemingly not for any selfish reasons, nor as a mere reflection of their own conceit, but just out of genuine and selfless compassion. When I talk to those people, I feel loved.
 
-My tentative plan next week is to do "Do you feel worthy of love?" I wonder what makes a person feel that way or not. This time I'll add "bonus question: why?" like I planned to do this week but didn't.
+My tentative plan next week is to do "Do you feel worthy of love?" I wonder what makes a person feel that way or not. This time I'll add "bonus question: why" like I planned to do this week but didn't.
 
 ## When I'm happy
 

@@ -926,11 +926,10 @@ These are some ideas I wrote down late last year.
 
 - Upvote/downvote, but physically somehow
 - Aura farming sign; did this already
-- Ad hoc ad space; meant for Black Friday
 - 5 minute friend; tried it, just got weird looks
 - Podcast with 72 hosts; random unrealistic idea
 - Free 3 minute vent; the winner so far
-- What's your talent? Let people show off.
+- What's your talent? Let people show off
 - Do improv with me; too similar to Terrible Advice
 - Trade weird hats; I have a new weird hat, too!
 
@@ -938,6 +937,7 @@ These are some ideas I wrote down late last year.
 
 - Do you feel fulfilled?
 - Is your job ethical?
+- Can romantic love be celibate?
 
 ### Discussions
 
@@ -951,18 +951,17 @@ These can't be surveys because they're too open ended.
 - What is masculinity?
 - What is femininity?
 - How do you fall in love?
-- Can romantic love be celibate?
 
 ### Grind
 
-These are services I sell for anywhere from $1 to $3. This helps me afford signs, markers, and cigars. It's also fun for me, and brings joy and laughter to some people.
+These are services I sell for anywhere from $1 to $3. This helps me afford signs, markers, and cigars. It's also fun for me, and brings joy and laughter to some people as they walk by, which brightens my day.
 
+- Ad hoc ad space; meant for Black Friday
 - Premium Gaslighting; tried it, but it's hard!
-- Bad jokes / $3
-- Negative rizz lessons / $2
+- Bad jokes / $3; too similar to Terrible Advice
+- Negative rizz lessons / $2; too similar to Terrible Advice
 - Awkward small talk / $3
-- Terrible gift ideas / $3
-- Ad hoc ad space
+- Terrible gift ideas / $3; too similar to Terrible Advice
 - Story that's maybe true / $3
 - Snowballs for sale / $1
 - Terrible advice / $3
@@ -973,9 +972,9 @@ This section is based on another section that I found in my notes, a whole note 
 
 I've been doing these signs nearly every weekend for the past 6 months or so. At some point, I met enough people, and made enough fans that recognized me, that I thought maybe I could finally call in a favor.
 
-I've never been in love. (I was in a codependent relationship for some time, where we just used each other.)
+I've never been in love.
 
-Partly because I'm so absolutely unique. I don't mean in an arrogant sense. I mean, everyone is one or two types of person, generally. Athlete, geek, stoner, gym bro, lawyer, skater, artist, etc. I don't seem to fit into *any category*. It's utterly frustrating in countless ways.
+Partly because I'm unfortunately unique. People generally fit into one or two categories: athlete, geek, stoner, gym bro, lawyer, skater, artist, etc. I don't seem to fit into *any category*. It's utterly frustrating in some ways.
 
 So I took some notes in the middle of winter, which were my guesses of who I would want to be with, or who might possibly resonate with me. And I made them short, because I wanted to write them *on a sign*.
 
@@ -992,15 +991,13 @@ So I took some notes in the middle of winter, which were my guesses of who I wou
 - Willing to sing in public because who cares
 - Won't have children, to avoid ruining them
 
-I don't mind most problems I have in life. What I *do* mind is not having *ever* made any meaningful human connections, *with anyone, ever*.
-
-While doing my funny signs and serious surveys, many women have waited what seemed like 3-5 business days for me to ask for their number, before walking away. But I never have. I could tell they each wanted an ordinary life, one I can't give them.
+While doing my funny signs and serious surveys, several women have waited what seemed like 3-5 business days for me to ask for their number, before walking away. But I never have. I could tell they each wanted an ordinary life, but I don't.
 
 I met someone on Thursday who does street performance art like me, and checks off some of these boxes. So for the first time ever, I asked for someone's number while doing a sign. I told my friends a little about her, and they told me to just be myself. With friends like these, who needs enemies? She left me on read and that's probably the end of that.
 
 Maybe I'll do this sign today.
 
-*Update:* I sent her a photo of this sign, asking if she knew anyone like this, and she replied saying she does not. I'm not sure we've ever texted again after that.
+*Addendum:* I sent her a photo of this sign, asking if she knew anyone like this, and she replied saying she does not. I'm not sure we've ever texted again after that, and that was over half a year ago.
 
 ## Looking for my Soulmate
 
@@ -1016,31 +1013,31 @@ Today I wanted to see what would happen if I put out an advertisement for my sou
 
 ### Prelude
 
-Before I did the sign, I was smoking a cigar, thinking up what sign to do today. A woman who was probably on crack and ranting to no one in particular came up and after a minute asked me for a light for her cigarette. She saw my wool brimmed black hat hanging next to me and asked if she could trade hats. I said I wanted to give it to a friend. After a minute I said she could try it on. She did and I told her it's so perfect on her that she has to keep it now. She gave me her hat in return. She left a little while afterwards and thanked me again.
+Before I did the sign, I was smoking a cigar, thinking up what sign to do today. A woman who was probably on crack, and ranting to no one in particular, came up and after a minute asked me for a light for her cigarette. She saw my wool brimmed black hat hanging next to me and asked if we could trade hats. I said I was waiting to give it to a friend. After a minute I said she could try it on. She did, and I told her it's so perfect on her that she has to keep it now. She gave me her hat in return. She left a little while afterwards and thanked me again. I do not regret it, it fit her personality perfectly.
 
-Then I saw a young man I know, a student and painter and aspiring comic and graphic novel illustrator. We talked about the potential for this sign and he suggested that my requirements were not good. He said I shouldn't try to change people, and I shouldn't focus on their past. I thought a lot about that.
+Then I saw a young man I know, a student and painter and aspiring comic and graphic novel illustrator. We talked about the potential for this sign, and he suggested that my requirements were not good. He said I shouldn't try to change people, and I shouldn't focus on their past. I thought a lot about that.
 
 ### The experiment
 
 I started late. About 3pm. Ended at 6pm.
 
-Almost immediately after I put up my sign, a couple in their 40s came up to me and the woman was very amused and intrigued by the sign. She asked if 30s is a hard requirement and why, and I said yeah, for philosophical reasons she has to be younger than me and I'm 40, and she agreed that's her preference too. I didn't get a chance to say it's similar to how she has to be shorter than me. She looked a little disappointed at my answer. It was a longer conversation I don't remember much of. But the entire time, she was looking at me in a way that surprised me given her man was there, but he wasn't paying much attention. It occurred to me that people consider relationships trade-up-able.
+Almost immediately after I put up my sign, a couple in their 40s came up to me, and the woman was very amused and intrigued by the sign. She asked if 30s is a hard requirement and why, and I said yeah, for philosophical reasons she has to be younger than me and I'm 40, and she agreed that's her preference too, to have an older man. (I didn't get a chance to say it's similar to how she has to be shorter than me.) She looked a little disappointed at my answer, though. It was a longer conversation that I don't remember much of. But the entire time, she was looking at me in a way that surprised me, given her man was there---though he wasn't paying much attention---a look of undeniable attraction and strong interest. It occurred to me, in that moment, that people consider relationships trade-up-able.
 
-A disproportionate number of black men said things like hell yeah or other forms of approval. In fact almost nobody else did that.
+A disproportionate number of black men said things like "hell yeah" or other forms of approval. In fact, almost nobody else did that.
 
-A disproportionate number of black women stopped and read some of it and laughed in approval and often took photos.
+A disproportionate number of black women stopped and read some of it, and laughed in approval, and often took photos.
 
-A good number of people did a double take a smiled. Many of them took photos, some asked beforehand if they could. One person said they'd post it to help me find her.
+A good number of people did a double take and smiled. Many of them took photos, some asked beforehand if they could. One woman said she'd post it to help me find her.
 
-Someone asked if my soulmate has to have any political preference and I said no. In retrospect I think ideally she would be apolitical, thinking politics is mostly for show, but I'm not firm on that.
+Someone asked if my soulmate has to have any political preference, and I said no. In retrospect I think ideally she would be apolitical, thinking politics is mostly for show, but I'm not firm on that.
 
-One young woman I know, who back in December wanted to hook up and was disappointed that I wouldn't ("are you still trying to be virtuous?" she said), read the sign today and suggested that maybe I'm looking for a female version of myself. It was an interesting thought I hadn't considered. After some thought, I think I'm just looking for someone in the same state of mind, with a common disillusionment with the facades most people seem content to join in on. I'd be okay if she was wildly different in most other ways.
+One young woman I know, who back in December wanted to hook up and was disappointed that I wouldn't ("are you still trying to be virtuous?" she said), read the sign today and suggested that maybe I'm looking for a female version of myself. It was an interesting possibility I hadn't considered. After some thought, I think I'm just looking for someone in the same state of mind, with a common disillusionment with the facades most people seem content to live within. I'd be okay if she was wildly different in most other ways.
 
-Another young woman I know, also a college student, and one who feels like a little sister to me, came up and we talked for a while about many things. I told her about what the other young man said before I did the sign, and she suggested that it comes from the fact that he's so young and inexperienced. She suggested that the "about me" section should be equal in length to the "about her" section to be fair and balanced. I protested that my book and snowball business counted as about 5 slots.
+Another young woman I know, also a college student, and one who feels a little like a little sister to me, came up to me and we talked for a while about many things. I told her about what the other young man said before I did the sign, and she suggested that it comes from the fact that he's so young and inexperienced. She suggested that the "about me" section should be equal in length to the "about her" section to be fair and balanced. I protested that my book and snowball business counted as about 5 slots.
 
-One guy who was probably high on weed but generally seemed normal functioning, asked me "what, did someone kidnap her?" And after I tried to explain it a few times, he still seemed to not get the idea behind the sign, and just walked on. It was kinda funny how much he seemed almost annoyed at me and my sign, while at the same time seeming to not care at all.
+One guy who was probably high on weed but generally seemed normal-functioning, asked me "what, did someone kidnap her?" And after I tried to explain it a few times, he still seemed to not get the idea behind the sign, and just walked on. It was kinda funny how much he seemed almost annoyed at me and my sign, while at the same time not caring at all.
 
-Near the very end, a young black woman came up and asked if the woman has to be in her 30s, and I said yeah. She said "age is just a number baby" and that she's 25 and has 3 kids, as she walked back to her group. Her tone was clearly that she was joking, but perhaps genuinely down.
+Near the very end, a young black woman came up and asked if the woman has to be in her 30s, and I said yeah. She said "age is just a number baby," and said that she's 25 and has 3 kids, as she walked back to her group. Her tone was clearly that she was joking, but perhaps genuinely down.
 
 A good number of people looked at me like I'm an idiot. They might be right.
 
@@ -1050,17 +1047,15 @@ I tried to get across a few points about my dream girl as concisely as I could. 
 
 The last line, "misses a smell she can't remember," for example, is to find a woman who is tired of a life of self indulgence and superficiality, who longs for a time when life was more vibrant and colorful and innocent and wholesome and true.
 
-The idea that the woman should be shorter and younger than the man is deeply rooted in the idea of Adam and Eve and their creation in Genesis 2. A man has a mission and must invite the right woman into it. This is also why women wait for men to ask them out or ask for their number. They instinctively know that if they do the initiating, then they have veered off the path of their own happy destiny.
+The idea that the woman should be shorter and younger than the man is deeply rooted in the idea of Adam and Eve and their creation in Genesis 2. A man has a mission and must invite the right woman into it. This is also why most women wait for men to ask them out. They unconsciously know that if they do the initiating, then they have veered off the path of their own happy destiny.
 
 "Doesn't care what she looks like anymore," and in fact barely puts herself together and has given up on makeup, is also based on Adam and Eve and the dragon, the first love triangle ever, which I will have to elaborate more on in my next book. But the short version is that she no longer wants to create her own vision of reality physically through brute force.
 
-I didn't put my requirement that she swore off sex like I planned to, because I wanted to keep the sign PG. But the idea is that she sees that by itself sex is empty, and she longs for a deeper connection. It's not to say it can't strengthen a connection, but that it's not a useful means to building one.
+I didn't put my requirement that she swore off sex like I planned to, because I wanted to keep the sign PG. But the idea is that she sees that, by itself, sex is empty, and she longs for a deeper human connection. It's not to say it can't strengthen a connection, but that it's not a useful means to building one. I truly believe Joseph and Mary found that connection, which is part of why they were both content to remain virgins their whole lives, even though either would have gladly consented if the other wanted to consummate their marriage physically.
 
 I will not likely ever find her. And in retrospect, I don't think this ever would have led to me finding her. But I mostly just wanted to have an opportunity to think these things through, and get other people's thoughts on it.
 
 If I ever do find her, I imagine it will be fate. I will come across her, and everything will seem right. I just have to pay attention.
-
-But one thing I think I learned is that I have to be the one to look for her. I have to meet more people. If she approaches me then it's not fate. She can come across me and pass me by. But I have to be the one to initiate the invitation into my life.
 
 ## Do you feel loved?
 

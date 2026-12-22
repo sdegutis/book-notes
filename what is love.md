@@ -656,22 +656,22 @@ The first side got filled up fast, because the first people to take it were very
 
 Two problems with this one.
 
-First, the wording was too ambiguous. I wanted an option that meant "men should *never* ask women out, *only* women should do the asking" but that didn't translate well when people read "preferred" or "ideal". They just took those to mean an emphatic "yes". I tried explaining that to a few people, but gave up on that fairly quickly.
+First, the wording was too ambiguous. I wanted an option that meant "men should *never* ask women out, *only* women should do the asking" but that didn't translate well when people read "preferred" or "ideal". They just took those to both mean an emphatic "yes". I tried explaining that to a few people, but gave up on that fairly quickly.
 
 Second, the wording was inconsistent in the redo. There's a big difference between "should" and "can".
 
 ### Results
 
 *Answer*	*Votes*  
-No!		32  
-Unideal	30  
-Fine		112  
+No!			32  
+Unideal		30  
+Fine			112  
 Ideal!		63  
 "I'm gay"	12
 
 If we add "no" to "not ideal" (roughly 62) and "fine" to "ideal/preferred" (roughly 175) then it looks like a 1:3 ratio.
 
-About twice as many people think yes, it's at least fine if not great for women to ask men out.
+About twice as many people think yes, it's at least fine (if not great) for women to ask men out.
 
 That's actually fairly surprising, to have such a low ratio, considering Chicago is so liberal.
 
@@ -679,7 +679,7 @@ Also, near the beginning of the second version, someone added "I'm gay" and a fe
 
 ### Demographics
 
-Most of the people who put "no" and "not ideal" were young people, which was very surprising. A few were middle aged. You'd think younger people would be more progressive, and older people would be more traditional.
+Most of the people who put "no" and "not ideal" were young people, which was very surprising. A few were middle aged. I thought younger people would be more progressive, and older people would be more traditional.
 
 In fact, one older woman asked who put "no" when there was only one, and I said it was an older woman, and she said "oh that makes sense, it's a generation thing."
 
@@ -689,7 +689,7 @@ Fine/ideal were fairly mixed in age, ethnicity, culture. No/unideal were fairly 
 
 I took this note after the survey but don't remember what it means: "More men than women seemed to put ideal/preferred." (*Addendum:* How was this confusing to me at the time? Seems pretty straightforward. Maybe I was having another off day.)
 
-It seems that older people are generally more liberal, and younger people are generally more progressive!
+It seems that older people are generally more liberal, and younger people are generally more conservative!
 
 ### Conversations
 
@@ -701,7 +701,7 @@ A young woman who identifies as a "guy," yet seems very traditionally feminine, 
 
 Related to that, one confident young man who seems like a gym bro, said that it's dangerous for men to ask women out, because if they read the situation wrong, all it takes is one accusation of harassment, and he gets #MeToo'd and his life is ruined.
 
-One young man who I think identifies as gay and is usually dressed very effeminately said that he believes men should be traditional in the beginning, by asking her out, and paying for dates, because he's basically a dog on a leash, and needs to be led by her in this and similar such ways.
+One young man, who I think identifies as gay and is usually dressed very effeminately, said that he believes men should be traditional in the beginning, by asking her out, and paying for dates, but it's because he's basically a dog on a leash, and needs to be led by her in this and similar such ways.
 
 One person said it's the man's job to lead in a relationship.
 
@@ -711,23 +711,23 @@ I actually did this survey on Saturday instead of Sunday like I usually do. Afte
 
 So this Sunday, I intended to take the day off, and enjoy some cigars. I made an ad hoc cardboard sign that said "aura farming corner" as social commentary on how people look at me because of how I'm dressed, and smoked my cigar near that sign for a while, and a few people snapped some photos, and a few guys laughed or said something approving.
 
-During that time, I ran into a young man I met and talked to a few times, and we talked about potential surveys about masculinity. He brought up a Dostoevsky's book, which I'm sure he said was *The Underground Man* but I think he meant *Notes from Underground*, and Kierkegaard's book *The Sickness Unto Death*. I gave him a cigar and he smoked it all wrong.
+During that time, I ran into a young man I met and talked to a few times, and we talked about potential surveys about masculinity. He brought up one of Dostoevsky's books, which I'm sure he said was *The Underground Man* but I think he meant *Notes from Underground*, and Kierkegaard's book *The Sickness Unto Death*. I gave him a cigar and he smoked it all wrong, but we smoked and talked for a while.
 
-But besides that, it was such a boring day, and I have no one in my life to talk to, so I made another ad hoc cardboard sign that said "what is masculinity?" and affixed it to the light post with a stick. I almost think resourcefulness is a masculine trait.
+But besides that, it was such a boring day, and I had no one to talk to, so I made another ad hoc cardboard sign that said "what is masculinity?" and affixed it to the light post with a stick. I wonder if resourcefulness is a masculine trait. (*Addendum:* I think it's just a general virtue.)
 
-I got only two answers, both from liberal art students I've talked to before. The first was that its entirely a social construct, and that it's pushed on boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are.
+I got only two answers, both from liberal art students I've talked to before. The first was that its entirely a social construct, and that it's pushed onto boys too much and causes them harm, because then they feel like they can't discover their actual identity. The second answer was that people from Jupiter wouldn't care what gender we are. Unfortunately, I did not have any conversations with people who believe that masculinity is a good or real thing.
 
 ### Future surveys?
 
-I am very seriously considering stopping my surveys altogether, and just finishing my book with what I have so far, for a few reasons.
+I am very seriously considering stopping my surveys altogether, and instead just finishing my book with what I have so far, for a few reasons.
 
 First, I feel so very guilty when I don't recognize someone's face. There are many people I do recognize, but quite a few that recognize me, and I don't recognize them. I do wonder if some of them have just stopped approaching me and doing my surveys altogether, though I wouldn't know, because I wouldn't recognize them just walking by. This makes me feel like an awful, arrogant person.
 
-Second, sometimes employees at local businesses take my survey, and then avoid me or even making eye contact with me. It seems it's likely because they regret taking it, sharing a personal thought through a vote with a stranger, who then sometimes goes into their place of business. I regret causing people anxiety like this so unnecessarily and I regret creating and sustaining this scenario.
+Second, sometimes employees at local businesses take my survey, and then avoid me or even making eye contact with me. It seems it's likely because they regret taking it, sharing a personal thought through a vote with a complete stranger, who then sometimes goes into their place of business. I regret causing people anxiety like this so unnecessarily, and I regret creating and sustaining this scenario.
 
 Third, there is an unfortunate bias to my surveys. When I picked the spot to do them in, I had no idea there was an art school residence nearby. Because of that, a not-insignificant number of votes and discussion answers come from some of them. This perhaps tips the scales too much in one direction.
 
-Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. Overall, my life has been a net negative. I've not been a good person for most of my life, if ever. My surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified a little is that people have told me they appreciate them.
+Fourth, I have been accidentally misleading people. Some people thanked me for my surveys. One young woman in a coffee shop said I'm a good person. But my surveys are entirely selfish. I'm writing a book and collecting data. I'm trying to understand life through other people's perspectives. The only way my surveys can be justified even a little, is that people have told me they appreciate them.
 
 ## Rate yourself
 

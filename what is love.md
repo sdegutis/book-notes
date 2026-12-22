@@ -387,27 +387,27 @@ There's one more reason people should avoid fame, and it's related to the quote 
 
 *January 8, 2026*
 
-A few months ago, I was walking down an empty road. It was late at night, and everyone must have been asleep already. Winter had just begun, it was snowing gently, and the wind was blowing leaves from the trees. The dim street lamps pointed out leaves and snow and a few of the houses.
+A few months ago, I was walking down an empty road. It was late at night, and everyone must have been asleep. Winter had just begun. It was snowing gently, and the wind was blowing leaves away from the trees. The dim street lamps pointed them out as they made their way downward, amid little flurries of snow.
 
 I had just gotten off the train from a long day in Chicago. It must have been one of the days I was doing my surveys. My car was out of commission, so I had to walk 20 minutes, and I was exhausted tired. While I forced myself to push forward, I was listening to Spotify. The track Shepherd (Piano Version) by Joep Beving was on.
 
-In that moment, or some moment within that moment, I was overwhelmed with a feeling of deep emotion, to the point that I was legitimately tearing up. I don't remember what I was feeling, or why. I only remember thinking of the beauty of that moment; the leaves, the snow, the dark, the solitude.
+In that moment, or some moment within that moment, I was overwhelmed with a feeling of deep emotion, to the point that I was legitimately tearing up. I don't remember what I was feeling, or why. I only remember thinking of the beauty of that moment; the leaves, the snow, the dark, the quiet, the solitude.
 
 The feeling was so intense that I wanted to share it. Incorrectly, I associated it with the piano piece itself. So I began to learn it on the piano on my days off. I was determined to master it so I could play it for others.
 
 But as I listened to it more and more often on Spotify, and the more I practiced playing it, that feeling faded. I think part of this was due to the demystification of the song. As we learn how something works, its more its mystery slowly fades. But that doesn't seem to be the whole picture.
 
-I think it was the fact that the song was touching a pain in my heart, maybe healing a wound deep within me, that was causing the feeling. I never talk about myself or what I'm going through during my surveys. But like everyone else, I too have much to heal from.
+I think it was the fact that the song was touching a pain in my heart, maybe healing a wound deep within me, that was causing the feeling. I never talk about myself or what I'm going through during my surveys. But like anyone else, I too have much to heal from.
 
-It was that moment, walking through the snowy autumn night, and seeing the harmonious beauty of the whole experience, that truly brought those emotions up within me. The song had almost nothing to do with it, except that it was a part of that overall experience, and its beauty matched what I saw and felt outside me and within me. If I could paint, and remember how that night looked, I would paint it over and over until it was perfect. I would paint it from multiple angles, every image I saw.
+It was that moment, walking through the snowy autumn night, and seeing the harmonious beauty of the whole experience, that truly brought those emotions up within me. The song had almost nothing to do with it, except that it was a part of that overall experience, and its beauty matched what I saw outside and felt within. If I could paint, and remember how that night looked, I would paint it over and over until it was perfect. I would paint it from multiple angles.
 
-In general, this rule seems to apply to all things in life: the more we suffer, the more we grow. Nothing is free. A marriage proposal is preceded by sacrificed time to purchase a ring. Birth is preceded by labor pains. Without teeth, jawbones atrophy. Without fasting first, a feast becomes painful. No one walks or talks without years of difficult practice as a small child.
+In general, this rule seems to apply to all things in life: the more we suffer, the more we grow. Nothing is free. A marriage proposal is preceded by sacrificed time to purchase a ring. Birth is preceded by labor pains. No one walks or talks without years of difficult practice as a small child.
 
 Every good thing seems to be purchased by intense pain. Some of the most moving and inspiring music I have ever heard was very clearly born of extreme pain. The only good live performance of Radiohead's song Creep is the one they performed on Conan O'Brien's very first episode in 1993. In all other performances, by Radiohead or anyone else, the notes are there, but the beauty of it all is more or less gone.
 
-As a Catholic, I am convinced that there is a mystical reason for this. I think God allows pain to be a secret ingredient that imbues anything we do with a special efficacy or potency, whether art or music or raising a child or embarking on a career to make the world a better place. The Venerable Archbishop Fulton Sheen once lamented that when you cut the pages of theology books these days, ink runs out, not blood.
+As a Catholic, I am convinced that there is a mystical reason for this. I think God allows pain to be a secret ingredient that imbues anything we do with a special efficacy or potency, whether art or music or raising a child or embarking on a career to make the world a better place. The Venerable Archbishop Fulton Sheen once lamented that, when you cut the pages of theology books these days, ink runs out, not blood.
 
-Art, or any creation, is imbued with a particular beauty when it is carved out of pain.
+Art, music, or any creation, is endowed with a peculiar, otherworldly beauty, when it is painted on the canvas of pain.
 
 ## How alone do you feel?
 

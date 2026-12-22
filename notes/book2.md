@@ -531,6 +531,38 @@ This adds to their aesthetic softness.
 
 
 
+One lesson Mary Magdelene taught me by wiping the feet of Jesus with her hair is that hair makes a great towel for your hands after washing them.
+
+
+
+
+Jesus is the truth. Without him we live in lies, deception and illusion. Jesus is the logos. Without him we are unreasonable, our logic is broken, our words are ineffective and useless, and we divorce cause from effect. We try to create our own reality in vain.
+
+People who want others removed from society are evil and going to hell. The people who wanted Jesus removed for curing the possessed man, and who cast out the possessed man. Paul says they will say peace and security and the end will come. They said that because they thought they finally got rid of all the evil people. Those who kill you will think they are offering service to God, says Jesus. Away with such a fellow from the earth, for he ought not to live, said an evil man about St. Paul.
+
+It makes sense for a man to take a young woman as his wife, partly so the man can train the woman in his ways and morals. Thus God leads the man and the man leads the woman. One liberal young woman told me she doesn't want a man older than her because "I don't want him to know more than me." God is the head of the man and the man is the head of the wife. A woman who wants to be the head of the man is a monstrosity in God's eyes. Countless times from the beginning of society after God cast them out of the garden, all throughout the rest of the Bible, the people of God chose women with idols for wives, and adopted her idols. Adam first did this. So a young woman with good morals is a safe bet for a wife. She will adopt the man's ways.
+
+This is not to say men are seeking power. Only people hungry for power think of life as a power struggle. Today it is women who are power hungry and usurping the God given authority of men in families, so they can set up their little utopias with their false idols and have a submissive and subservient man to support them, either while living with them if he is obedient to her, or while divorced and paying for child support under a deeply unjust legal system that has given in to such worship of women.
+
+The justice system of this world is never fully just. Sometimes the innocent are condemned and the guilty go free, like with Jesus and Barabbas. Sometimes human malice inflicts far more cruelty than God approves of. Sometimes legislation is short sighted or even designed for false security, neither preventing nor punishing crimes properly.
+
+The confessional is the best place to find true justice. God in his mercy forgives you but also inspires those hearts, who are open to him, to do proper penance to make up for their crimes proportionately, although this will never satiate the bloodlust of the wicked, who always want a scapegoat to fall for their own sins, and who weren't even satisfied when the innocent lamb of God had his flesh nearly whipped clean off, but shouted crucify him, crucify him!
+
+The confessional is the best therapy, far better than anything the world could provide, for the general moral case, and I would argue all cases, since in order to cure most ailments you must first have God right in your life, and then like setting a broken bone, the rest falls into place.  Plus it is ideally devoid of the atheistic and feministic and other evil and nonsensical psychology of the world, and is instead based on the true cause and effect of the soul, which in most cases has its roots in moral faults. After these are cleared up, the rest of the problems begin to fade like the morning mist when seen by the rising sun.
+
+The church is correct that psychology is a natural science and a good one. But it didn't say that the particular implementation and current status quo is good. What we have today has its roots in atheistic science and pseudo science from the past few hundred years. Raw data is good and valid. But interpreting it correctly is just as important a task. Catholic counselors are a joke. It's like starting frlm
+
+What remains of our past? The effects we let it have on our personality, talents and character. Nothing else.
+
+Wolves in sheeps clothing. St John Paul a saint? St Faustina? Yes. Canonizations are infallible. Recipe the glorious ones. 
+
+Why do women need to cover up their chest? Because that's where their heart is. She just guard her heart. Men too, but theirs is already covered by a plate of armor.
+
+
+
+
+
+
 ## Quotes
 
 

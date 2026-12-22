@@ -6,6 +6,8 @@
   - [ ] blog
   - [ ] book
   - [ ] article
+  - [ ] fuck
+  - [ ] shit
   - [ ] St. Peter's
   - [ ] gospel by gen z
 - [ ] Perhaps write about Cole? Not sure...

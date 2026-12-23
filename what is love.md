@@ -2109,13 +2109,13 @@ Guilty was *My Name is Mud* by Primus. In the song, a man describes how he murde
 
 ### Results
 
-*Answers*	\#	%  
-Yes		92	61%  
-No		58	39%
+*Answers*	\#		%  
+Yes				92		61%  
+No				58		39%
 
 About 2/3 of people say Yes, and only 1/3 say No.
 
-There are two sides, worded slightly differently, because the first side, where it says "perpetually," seemed confusing to people, who were saying Yes too easily. So I worded it simpler on the back.
+There are two sides, worded slightly differently, because the first side, where it says "perpetually," seemed confusing to people, who were saying Yes too easily. And after a few times where I had to clarify what it meant, it was clear people didn't quite get it. So I worded it simpler on the back.
 
 Any time people asked to clarify, I said "*nothing* sexual, forever." That changed a few minds: some who almost put Yes put No.
 
@@ -2137,21 +2137,19 @@ Someone made the point that you may be an asexual person, that is, having no sex
 
 Someone made the point that if your partner is disabled, or becomes disabled while together, you can still be in love with them.
 
-One black man of about 60 who put No, said in a very vulgar way that he essentially can't control himself, and that if he ends up sexually aroused, he can't resist having sex with his woman.
+The old black security guard from a previous survey put No, and said in a very vulgar way that if he ends up sexually aroused, he can't resist having sex with his woman.
 
-One person who put No asked, then what's the point of a relationship?
+One person who put No asked, "then what's the point of a relationship?"
 
 One young woman who put Yes said, "it's not for me, not my lifestyle, but it can be for someone else."
 
-One young man, who clearly goes to the gym, who seemed to be eastern European of some kind, probably an Orthodox Christian by his looks, put Yes, saying we are more than animals, and that love is higher than sexual pleasure. He added that he doesn't drink anymore either, and that it took him a year to get his creativity back after he left his formerly hedonistic lifestyle.
+One young man, who clearly goes to the gym, who seemed to be eastern European of some kind, probably an Orthodox Christian by his looks, put Yes. He said that we are more than animals, and that love is higher than sexual pleasure. He added that he doesn't drink anymore either, and that it took him a year to get his creativity back after he left his formerly hedonistic lifestyle.
 
 A couple people misunderstood the question, and said Yes, but that it's just *platonic* love.
 
-A few people who walked by answered verbally saying "*romantic* love." I have no idea what they meant, and I think they misunderstood the survey.
+A few people who walked by answered verbally saying "*romantic* love." I have no idea what they meant, and I think they misread the survey.
 
-One young woman who takes my survey often, who seems to work somewhere nearby my spot, put No, saying sex deepens the connection. She said at some point in a relationship, she needs to "experience" the whole person.
-
-One young woman at the McDonald's in my hometown looked like she would have a thoughtful answer, because her aesthetic seems rather intentional, so I explained my book and asked for her answer. She said "I think it would be deeper."
+One young black woman who takes my survey often, who is always in her work uniform, put No, saying sex deepens the connection. She said, at some point in the relationship, she needs to "experience" the whole person.
 
 ### Inspiration
 
@@ -2159,17 +2157,13 @@ A few people asked what inspired the survey. Depending on the person, I gave dif
 
 I almost didn't do this survey, because I thought I would be the only Yes. And my Yes is entirely different from all the others, it's one that nobody who took it has mentioned at all.
 
-As a Catholic, I am required to believe that Joseph and Mary, the parents of Jesus, were voluntarily celibate for their whole lives, both before and after marriage, both having made vows of celibacy before marriage.
+As a Catholic, I am required to believe that Joseph and Mary, the parents of Jesus, were voluntarily celibate for their whole lives, both before and after marriage. There's also strong evidence that they both made vows of celibacy before marriage.
 
-And I also choose to believe that they had the strongest romance, and the deepest love, humanly possible.
+I also choose to believe that they had the strongest romance, and the deepest love, humanly possible. And I choose to believe that this type of romantic love is still possible today. In the middle ages, many couples imitated this, and chose to take vows of celibacy after marriage.
 
-And I choose to believe that this type of romantic love is still possible today.
+So, in my ongoing search for a soulmate, I figured that I might find her this way. I thought everyone would put No, except me and perhaps one young woman, who would have the same reason as me.
 
-In the middle ages, many couples imitated this, and chose to take vows of celibacy after marriage.
-
-So, in my ongoing search for a soulmate, I figured that I might find her this way. I thought everyone would put No, except me and perhaps one young woman, who would have the same reason.
-
-I didn't anticipate all the other reasons people had for maintaining a relationship in the face of celibacy, voluntary or not.
+But I didn't anticipate all the other reasons people had for maintaining a relationship in the face of celibacy.
 
 And, of course, I didn't find my soulmate.
 

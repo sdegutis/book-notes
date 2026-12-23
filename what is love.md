@@ -1839,22 +1839,22 @@ This is the very nature of *all* temptations. But in the context of relationship
 
 ### Results
 
-*Answers*	\#	%  
-😍		57	61%  
-🙂		9	10%  
-😐		19	20%  
-☹️		3	3%  
-👿		5	5%
+*Answers*	\#		%  
+😍				57		61%  
+🙂				9		10%  
+😐				19		20%  
+☹️					3		3%  
+👿				5		5%
 
 There were much fewer results than there typically are. I think it's for two reasons.
 
 First, it's wordier, more verbose. A good sign is short and sweet. Too busy, and people ignore it.
 
-Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and based on a deeply flawed misunderstanding of the gospel, since true evangelization consists simply in *being good*. There are almost no good people in the world, so the few that become good will stand out like lamps, and draw people to them, and greatly enrich people's lives like salt does to food. That's my goal, hopefully one day I can become good.
+Second, and probably more importantly, it's blatantly *religious* in nature. Generally, people with such a sign would be preaching or "evangelizing", typical sickening Protestant behavior, and based on a deeply flawed misunderstanding of the gospel, since true evangelization consists simply in *being good*.
 
 ### Demographics
 
-The majority of people who put 😍 where black and Mexican. The remainder were white women. My theory is that it's because their cultures highly emphasize being devoted to your mother, and their mothers give the primary advice of loving God.
+The majority of people who put 😍 where black and Mexican. The remainder were white women. My theory is that it's because their cultures highly emphasize being devoted to your mother, and their mothers give the primary advice of loving God, or whatever equivalent they have.
 
 Most of the young counter-cultural people voted 🙂, which surprised me very much. I expected them to put 👿, ☹️, or 😐. A few of them did put 😐, but a minority. I don't remember any of them putting 😍.
 
@@ -1872,45 +1872,41 @@ I didn't really ask anyone "why?" if they put either 🙂 or 😍, only if they 
 
 The first person to put 😐 was a guy who said he only did it to encourage others to.
 
-A couple people asked what my answer is, and I motioned to 👿, and one of them said, "you'll get there," or something to that effect.
-
-One young woman I met a year ago rehashed some points she made back then, basically that she's not personally religious, but that she's not anti-religious either, and sees the benefit in it for people.
+One young woman I met a year ago, an SAIC student, rehashed some points she made back then, basically that she's not personally religious, but that she's not anti-religious either, and sees the benefit in it for people.
 
 One woman who put 🙂 said she believes in many gods, and she is fine with people believing in whatever they want.
 
 ### The old man
 
-A security guard who works nearby, who I've talked to many times, an older man of about 60 or so, and clearly of not much proper education, came by me three times to talk to me.
+A security guard who works nearby, who I've talked to many times, an older man of about 60 or so, came by three times to talk to me.
 
-The first time, he came to tell me that nobody wants to know the truth, and that the truth is a well hidden secret, but that the truth is that there is no god, and that we are all god, or rather that god is within each of us. He said that the more you research history, the more you will come to agree with him. He said that religions are all just businesses. I said I agree that many are, but not Catholicism.
+The first time, he came to tell me that nobody wants to know the truth, and that the truth is a well hidden secret, but that the truth is that there is no god, and that we are all god, or rather that god is within each of us. He said that, the more you research history, the more you will come to agree with him. He claimed that religions are all just businesses. I said I agree that many are, but not Catholicism.
 
-He hinted at some history about the Vatican, and mentioned the NIV and King James Bible, which he believed were the two main translations of the Bible. When I brought up the original Greek manuscripts, he said "well the Greeks didn't know anything, either." I had to explain that it was written by Jews who wrote it in Greek. (Though there's some evidence that St. Peter was Greek.)
+He then hinted at some history about the Vatican, and mentioned the NIV and the King James translations of the Bible, which he seemed to believe were the two main translations of the Bible, pointing out some supposed corruptions or flaws in them. When I brought up the original Greek manuscripts, he said "well the Greeks didn't know anything, either." I had to explain that the New Testament was written by Jews who wrote it in Greek.
 
 The second time, he came by and repeated these points, but more briefly, and left.
 
-The third time, he came by and changed his tone. He said he's decided not to try to change anyone's mind, hinting at the idea that some people *need* to believe, and that he doesn't want to take that away from them.
+The third time, he came by and changed his tone entirely. He said he's decided not to try to change anyone's mind, hinting at the idea that some people *need* to believe, and that he doesn't want to take that away from them.
 
-I asked how confident he is that he's right, and he said he would die for his beliefs.
-
-I asked if anything could ever change his mind, and he said absolutely not, he's learned too much. I deeply pity such a closed-minded perspective. Perhaps the worst combination of faults is to be wrong and overconfident, as then there's no escape.
+I asked how confident he is that he's right, and he said he would die for his beliefs. I asked if anything could ever change his mind, and he said absolutely not, because he's learned too much. I deeply pity such a closed-minded perspective. Perhaps the worst combination of faults is to be wrong and to have absolute confidence, as then there's no escape from error, except a miracle.
 
 ### The young man
 
 A young man approached, wearing a blue germ mask. He joined my conversation with the young woman that I had met a year ago. She soon after left.
 
-He said no answer was fitting, and looked up an emoji. Eventually he found 😔 and showed it to us. I asked why, and he said it's because of all the bad things done in the name of religion.
+He said none of the answers were fitting, and looked up an emoji while me and the young woman talked. Eventually he found 😔 and showed it to us. I asked why, and he said it's because of all the bad things done in the name of religion.
 
 He warned me that I would not get as many answers, because many people will assume I'm selling or preaching something. I told him I had already considered that, and was fine with it.
 
-I asked why he wears a mask, and he said it's because he has the common cold, and didn't want to spread it. I asked if it was really his responsibility to protect *everyone*, pointing out that sicknesses strengthen our immunities, which is why I never try to avoid getting sick, and that people at serious risk would protect themselves extra. He said he never thought about it before. I asked if he would take off his mask now, seeing as he seemed like the kind of person who acts on principle, and seeing as he didn't seem to disagree with any of my points. He soon took off his mask, which I said would definitely be in my book. But later, he put it back on. I asked why, but don't remember his answer. I think he said he just felt more comfortable this way. I asked if he does it partly to hide himself, and he said yeah. I told him I wear sunglasses when I'm in a bad mood for the same reason. He said it's also why he wears the clothing he does.
+I asked why he wears a mask, and he said it's because he has the common cold, and didn't want to spread it. I asked if it was really his responsibility to protect *everyone*, pointing out that sicknesses strengthen our immunities, which is why I never try to avoid getting sick, and that people at serious risk would protect themselves extra. He said he never thought about it before. I asked if he would take off his mask now, seeing as he seemed like the kind of person who acts on principle, and seeing as he didn't disagree with any of my points. He soon took off his mask, which I said would definitely be in my book. But later, he put it back on. I asked why, but don't remember his answer. I think he said he just felt more comfortable this way. I asked if he does it partly to hide himself, and he said yeah. I told him I wear sunglasses when I'm in a bad mood for the same reason. He said it's also why he wears the clothing he does.
 
-He asked what my answer is, and I pointed to 👿, and he asked why. I think he was the only person to ask why.
+He asked what my answer is, and I pointed to 👿, and he asked why. I think he was only one of two people to ask why.
 
-I told him it's because I'm Catholic but I get angry at God, because he created me with desires that can't be fulfilled right now. I added that I can't find a woman who wants to be a celibate girlfriend. He asked if unmarried kissing was a sin, and I said only if it was passionate and led to sex. He asked if unmarried cuddling was a sin, and I said of course not, it would be so great.
+I told him it's because I get angry at God for putting me in a seemingly impossible conundrum. I explained that I can't find a woman who wants to be a celibate girlfriend. He asked if unmarried kissing was a sin, and I said only if it was passionate and led to sex. He asked if unmarried cuddling was a sin, and I said of course not, it would be so great.
 
-He asked "what sect of Christianity" I was in, and I said I was Catholic. He said he was raised to be somewhat religious, but never really was.
+He asked "what sect of Christianity" I was in, and I said I was Catholic. He said he was raised to be somewhat religious, but never really believed in it.
 
-He asked more questions about love. Eventually we got to the topic of homosexuality, and he was familiar with every Biblical verse I mentioned. I asked if he knew the Bible well, and he said only verses on homosexuality.
+He asked more questions about love. Eventually, through lots of interrogating me in the same fashion as above, we got to the topic of homosexuality, and he was familiar with every Biblical verse I mentioned. I asked if he knew the Bible well, and he said only verses on homosexuality.
 
 He said he was having a hard day, because he woke up from a terrifying zombie dream, and couldn't remember the password to his laptop. At some point he mentioned he smokes weed.
 

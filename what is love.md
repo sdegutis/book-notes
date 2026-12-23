@@ -2648,14 +2648,10 @@ There was a discussion about whether redemption means being rehabilitated, or pa
 
 ### Results
 
-*Answer*	\#	%  
-Yes		55	52%  
-No		39	37%  
-Never will	11	11%
-
-### Inspiration
-
-I'm convinced I'll never find my place in this world. That's why I chose this topic today.
+*Answer*		\#		%  
+Yes				55		52%  
+No				39		37%  
+Never will		11		11%
 
 ### Discussions
 
@@ -2673,19 +2669,9 @@ Some people said there is no place for any of us, we just have to make do with e
 
 One young man from Moody Bible Institute stopped and talked with me for a while. I don't remember our conversation, except that he said he liked my book topics. (I was talking about my upcoming books, not this one.)
 
-### The young woman
-
-One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But it didn't occur to me that lately it's common for liberals to avoid shaving their legs, but only because they are experimenting with not conforming to feminine gender roles.
-
-Anyway, I got her number, and then told her my intentions, which was to see what it's like to fall in love, but with radical celibacy, that is, no sexuality at all. I told her this after telling her the same thing backfired with a young redheaded woman that I met last week. The redhead never texted me back. This woman at least said no in a text message. I expected both, I'm not disappointed.
-
 ### My answer
 
-I don't think there's any place for me in this world. I've tried for so long to make friends here, to meet people here. It always fails or backfires or ends abruptly.
-
-I can't find my people. And I'm too old and tired to keep looking.
-
-Maybe that's tomorrow's survey question: "Have you found your people?"
+I'm convinced I'll never find my place in this world. That's why I chose this topic today. I meet a lot of people, but usually none of them have much in common with me. I can't find my people. And I'm too tired to keep looking.
 
 ## Have you found your people?
 
@@ -2694,7 +2680,7 @@ Maybe that's tomorrow's survey question: "Have you found your people?"
 > "Sorry."
 > 
 > "No, that was a compliment."
->
+> 
 > *Donnie Darko*
 
 *November 22, 2026*

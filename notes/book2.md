@@ -914,3 +914,9 @@ By now, I've gotten used to the extreme isolation. I don't really want to talk t
 
 I am Frankenstein's monster. And I will have my revenge. And it will be beautiful.
 
+
+### The young woman
+
+One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But it didn't occur to me that lately it's common for liberals to avoid shaving their legs, but only because they are experimenting with not conforming to feminine gender roles.
+
+Anyway, I got her number, and then told her my intentions, which was to see what it's like to fall in love, but with radical celibacy, that is, no sexuality at all. I told her this after telling her the same thing backfired with a young redheaded woman that I met last week. The redhead never texted me back. This woman at least said no in a text message. I expected both, I'm not disappointed.

@@ -2603,16 +2603,16 @@ No			46		24%
 ## Is anyone irredeemable?
 
 > "Many that live deserve death. Some that die deserve life. Can you give it to them, Frodo? Do not be too eager to deal out death in judgment. Even the very wise cannot see all ends."
->
+> 
 > Gandolf, *Lord of the Rings*
 
 *November 16, 2026*
 
 ### Results
 
-*Answer*	\#	%  
-Yes		27	71%  
-No		11	29%
+*Answer*	\#		%  
+Yes			27		71%  
+No			11		29%
 
 I did not plan to do another survey today. I only came to Chicago to go to Mass. When I got there, it was already 3pm, and I had to leave by shortly before 5pm.
 
@@ -2628,7 +2628,7 @@ One person who put *Yes* said "rapists."
 
 A few people who put *No* simply said "Jesus," or "I'm a Christian." For a few of them, I tried to clarify that I meant in *this* life, and not simply that a person can go to heaven. But it was hardly worth clarifying for every person.
 
-There was a discussion about whether redemption means being rehabilitated or paying off a debt owed to society.
+There was a discussion about whether redemption means being rehabilitated, or paying off a debt owed to society, or both.
 
 ## Have you found your place in the world?
 

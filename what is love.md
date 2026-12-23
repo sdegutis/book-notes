@@ -1607,15 +1607,15 @@ The Book of Love by Peter Gabriel
 
 In order from most popular to least:
 
-*Answer*	\#	%  
-School		70	27%  
-Public		46	18%  
-N/A		42	16%  
-Mutuals	37	14%  
-App		34	13%  
-Work		32	12%
+*Answer*		\#		%  
+School			70		27%  
+Public			46		18%  
+N/A				42		16%  
+Mutuals			37		14%  
+App				34		13%  
+Work			32		12%
 
-School won! It had more than twice as much as last place. But it was pretty evenly spread, honestly. I was surprised by how few votes App and Work had.
+School won! It had more than twice as much as last place, work. But it was pretty evenly spread, honestly. I was surprised by how few votes App and Work had.
 
 Among Public/Other, some specific answers given were:
 
@@ -1633,11 +1633,11 @@ Someone who put app said "embarrassing, I know."
 
 You can meet a romantic partner anywhere.
 
-School is the most common place to find one, probably because young people are eager to find love.
+School is the most common place to find one, probably because young people are eager to find love, or something resembling it.
 
-Work is last place, I'm guessing because dating in the workplace is just plain messy, and sometimes forbidden.
+Work is last place, I'm guessing because dating in the workplace is just plain messy, and in some cases unethical.
 
-Random places in public are not out of the question! If you see someone you think you might like, say hi to them!
+Random places in public are not out of the question! If you see someone you think you might like, say hi to them, maybe they might like you back!
 
 Mutuals are a great way to meet someone. Try hanging out with tangent friend groups.
 

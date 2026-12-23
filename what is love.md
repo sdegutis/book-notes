@@ -2457,29 +2457,19 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 
 Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, threw it away, and left early.
 
-I am Frankenstein's monster. I have been irreparably broken for as long as I can remember, though from nature or nurture is still quite unclear to me.
+I am Frankenstein's monster. I have been irreparably broken for as long as I can remember, though whether it's from nature or nurture is still quite unclear to me. In middle school, boys nicknamed me "alien" due to my lack of understanding social situations and cues.
 
-In middle school, boys nicknamed me "alien" due to my lack of understanding of people. I have tried to make friends many times. But something in me is incompatible with it.
+A few years ago, I had a rekindling of hope for my social life. So I decided to brute force my way out of this. I began to try again to form real, meaningful, reciprocatory friendships, to learn how to be like everyone else, and to fall in love. But each attempt has failed. And every opportunity to change that, slips through my fingers like sand, the moment I receive it into my hand.
 
-A few years ago, I still had some hope left in me. So I decided to brute force my way out of this hell. I began to try again to form real friendships, to learn how to be normal, and to fall in love.
+I am Frankenstein's monster. I have cursed God many times for making me this way, for allowing the ruin of my life seemingly before it began. But it's clear he wants me to do more, that he has not given up on me.
 
-Now I have nobody in my life anymore. And every opportunity to change that, slips through my fingers like sand, the moment I receive it into my hand.
+But what is it that I must do? What Frankenstein's monster does: destroy the ideologies that robbed me of a chance to live a normal life, the lies that stole my life from the very cradle I was born into.
 
-The drawing at the top of this page was created a year ago, by a young woman who I have talked to many times. But now, she avoids even looking at me, let along talking to me, as she passes by.
+Like Samson destroying his captors with the strength of the Spirit of God, I will pick up the pen, write until my fingers bleed, and try to remove every shadow of a doubt, from every mind on earth, that these ideologies can produce anything but rotten fruit.
 
-This holds true with everyone I meet. The more I interact with them, the more they become afraid of me. Nothing I've ever tried has fixed this. My every attempted solution inevitably fails.
+But you can't fight fire with more fire. As St. Francis de Sales said, you catch more bees with honey than vinegar. So my next book will not be a villainous rant. Rather, I will describe the beauty I see in life. I will explain in detail the poetic, mystical reality that Catholicism showed me is true and beautiful.
 
-I am Frankenstein's monster. I have often cursed God for making me this way, for allowing the ruin of my life before it began. I have prayed for death so many times, though God has not yet granted it.
-
-The fact that God still denies this request, either as a reward or a punishment, indicates that I have yet more work to do. It's clear as day that he's waiting on *me*.
-
-But what is it that I must first do? What Frankenstein's monster does, of course: destroy the ideologies that robbed me of a chance to be happy, obliterate the lies that stole my life from the very cradle I was born into.
-
-Like Samson destroying his captors with his dying breath, I will pick up the pen, write until my fingers bleed, and remove every shadow of a doubt, from every mind on earth, that these ideologies can produce anything but rotten fruit.
-
-But you can't fight fire with more fire. You catch more bees with honey than vinegar, says St. Francis de Sales. So my next book will not be a villainous rant. Rather, I will describe the beauty I see in life, the poetic, mystical way I view reality.
-
-This is my only purpose and goal in life now. I am no longer hoping to make friends. I am no longer hoping to fall in love. I am no longer hoping to become normal.
+This is my only purpose and goal in life now. I am no longer hoping to make friends. I am no longer trying to fall in love. I am no longer aiming to become "normal."
 
 I am Frankenstein's monster. And I will have my revenge. And it will be beautiful.
 
@@ -2499,13 +2489,9 @@ I had lost my family and home to divorce. I had lost my last software client to 
 
 The first survey I remember doing was "how alone do you feel?" I just wanted to interact with someone, *anyone*. These surveys were the only reason I wasn't alone on my last birthday.
 
-It seems I think differently than everyone else. This makes it impossible to make friends. But for some reason, I just kept on trying.
+It seems I think differently than everyone else. This makes it difficult to make friends. But for some reason, I just kept on trying. While doing my surveys, I have met many people. I've had many great, interesting conversations. But I've made no lasting friendships in the process.
 
-While doing my surveys, I have met many people. I've had many great, interesting conversations. But I've made no lasting friendships in the process.
-
-By now, I've gotten used to the extreme isolation. I don't really want to talk to anyone anymore. The surveys are now just a painful reminder that I'm all alone.
-
-So I'll do one more survey, just to say goodbye. I'm torn between two potential questions, "can you earn love?" and "do you believe in destiny?"
+By now, I've gotten used to the extreme isolation. I don't really want to talk to anyone anymore. So I'll do one more survey, just to say goodbye. I'm torn between two potential questions, "can you earn love?" and "do you believe in destiny?"
 
 I'm glad someone suggested the destiny question. I've been thinking about it constantly for years. Part of me wonders if I'm cursed to isolation.
 

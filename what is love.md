@@ -2596,9 +2596,9 @@ One man who said *A little* said he hasn't experienced it because he lives in th
 
 ### Results
 
-*Answer*	\#	%  
-Yes		142	%76  
-No		46	%24
+*Answer*	\#		%  
+Yes			142	76%  
+No			46		24%
 
 ## Is anyone irredeemable?
 

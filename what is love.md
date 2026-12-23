@@ -2461,9 +2461,7 @@ But it was quite cathartic and helpful. I think God brought him to me at that mo
 Real				45		64%  
 Fake				25		36%
 
-About 2/3 think it's real, 1/3 thinks it's fake.
-
-However, of the 2/3 that thinks it's real, a good number said that they think it's men's own fault.
+About 2/3 think it's real, 1/3 thinks it's fake. However, of the 2/3 that thinks it's real, a good number said that they think it's men's own fault.
 
 ### Demographics
 
@@ -2479,27 +2477,29 @@ Vermilion, Pt. 2 by Slipknot
 
 ### Discussions
 
-One woman said there's a stereotype where men can't feel or show emotion as strongly as women, and that this holds men back from doing so.
+One woman said there's a stereotype where men can't feel or show emotions as strongly as women, and that this holds men back from doing so. Another man later said the same thing, that men can't show emotions.
 
 One woman said there's a stereotype that women think men suck, so men might not feel comfortable approaching women that easily.
 
-One woman said it's real and caused by the patriarchy, and that nothing good comes from it.
+One woman said it's real and caused by the patriarchy, adding that nothing good comes from the patriarchy.
 
-One man said it's real for men, but only for a season, and that you just have to get through it. He also said women probably think they have one, too.
+One young black man said it's real for men, but only for a season, and that you just have to get through it. He also said women probably think they have one, too.
 
-One woman said it's fake, and that we're all assholes, and it's our own fault. I asked if every guy is, she thought for a second, and said most of them.
+One woman said it's fake, and that men are all assholes, and it's our own fault. I asked if every guy is, she thought for a second, and said most of them.
 
-One man said many tradesmen are extremely overworked, and yet still have to come home to broken a home life, and often turn to drugs because of it, or often take their own lives.
+One man said many tradesmen are extremely overworked, and yet still have to come home to broken a home life, and often turn to drugs because of it, or often take their own lives. He said he researched this topic a lot.
 
-One man said that men can't show emotions.
+One guy who said it's fake added, "just don't be a dick, and women won't not like you."
 
-One guy who said it's fake said "just don't be a dick and women won't not like you."
-
-Two women came up, and one said it's fake. The other said it's real, saying, "there's a stereotype that—no actually it's true—women hate men right now."
+Two women came up, and one said it's fake. The other said it's real, saying, "there's a stereotype that---no actually it's true---women hate men right now."
 
 Two men together said fake, and said men are lonely because they're losers.
 
-One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on these words and to ask me to make sure more people see them.
+One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on these words and asked me to make sure more people see them.
+
+### My thoughts
+
+There's too little room in this book to explain my thoughts on this topic. I'll add it to my next book.
 
 ## Are women still disadvantaged?
 

@@ -580,6 +580,17 @@ Tool time. Jill called her husband mature for throwing a drag race to keep his c
 ## Quotes
 
 
+
+> "But this is too much! I don't want this!"
+> 
+> "What do you want? You wanna go back to the shit job? Fuckin' condo world, watchin' sitcoms? *Fuck you!* I won't do it!"
+> 
+> *Fight Club*
+
+
+
+
+
 Monsieur Vincent quote about judges
 
 

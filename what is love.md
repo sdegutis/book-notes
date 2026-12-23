@@ -1575,9 +1575,13 @@ And so I think I'll hit the gym bright and early tomorrow morning after a good n
 
 ## Do you like you?
 
-> "All the ways you wish you could be, that's me. I look like you wanna look, I fuck like you wanna fuck, I am smart, capable, and most importantly, I am free in all the ways that you are not."
+> "Come on, get in the right lane---"
 > 
-> Tyler Durden, *Fight Club*
+> "You have to know the answer to this question! If you were to die right now, how would you feel about your life?"
+> 
+> "I don't know, I wouldn't feel anything good about my life! Is that what you want to hear me say? Fine! *Come on!*"
+> 
+> *Fight Club*
 
 *May 10, 2026*
 
@@ -3543,7 +3547,7 @@ Some of them are homeless and have mental illnesses, and play at the library eve
 
 Recently, the player named pootytang asked where the played named Mine was, and someone replied that he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is our choice to either quit quake or quit life?"
 
-Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, cowdamage, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SAVE_THE_PLANTET, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, jet, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, 275 Mangere, ivy, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, cowdamage, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SAVE_THE_PLANTET, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, 275 Mangere, ivy, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
 
 I have annoyed most of these people in several ways. In general, they say I talk too much, which can be distracting during battle, but I am very social. I once asked each person what their name means or where they got it from. A few people gave me serious answers, such as Nice Beaver! who said it's an *Airplane! (1980)* quote, and guac, who said he really liked guacamole as a kid, and ==chemtrails==, who's name is literally visualizing chemical trails from airplanes. QCAD said his stands for "quit crying and die," and another player said, "really? I've known you for \[so many\] years, and I never knew that." I'm out here strengthening bonds :)
 

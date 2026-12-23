@@ -863,3 +863,54 @@ Seems the ideal is for a young woman to marry a man
 who has experience and a steady career
 and whose reputation can be attested to,
 which can't readily be said of a young man yet.
+
+
+
+
+## Paragraphs I should add somewhere in my book
+
+> Prince Humperdinck: "Surrender!"
+> 
+> Westley: "You mean you wish to surrender to me? Very well, I accept."
+> 
+> *The Princess Bride*
+
+
+But I also realized I've been trying to *deserve* love and friendship. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they simply *want* to be there, and for no other reason.
+
+
+While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I learned half of it on piano. But I have no one to play it for. So why learn the rest? Maybe the saints and angels in Heaven will appreciate it.
+
+
+
+
+
+
+## My crashout
+
+> "Alright, I've been thinking... When life gives you lemons, don't make lemonade... Make life take the lemons back! Get mad! I don't want your damn lemons! What am I supposed to do with these?—Demand to see Life's manager! Make Life rue the day it thought it could give Cave Johnson lemons! Do you know who I am? *I'm the man who's gonna burn your house down! With the lemons!* I'm gonna get my engineers to invent a combustible lemon that *burns your house down!*"
+> 
+> Cave Johnson, *Portal 2*
+
+*October 26, 2026*
+
+Yesterday, I briefly mentioned that I had crashed out, defaced my own survey, threw it away, and left early.
+
+I am Frankenstein's monster. I have been irreparably broken for as long as I can remember, though whether it's from nature or nurture is still quite unclear to me. In middle school, boys nicknamed me "alien" due to my lack of understanding social situations and cues.
+
+A few years ago, I had a rekindling of hope for my social life. So I decided to brute force my way out of this. I began to try again to form real, meaningful, reciprocatory friendships, to learn how to be like everyone else, and to fall in love. But each attempt has failed. And every opportunity to change that, slips through my fingers like sand, the moment I receive it into my hand.
+
+It seems I think differently than everyone else. This makes it difficult to make friends. But for some reason, I just kept on trying. While doing my surveys, I have met many people. I've had many great, interesting conversations. But I've made no lasting friendships in the process.
+
+I am Frankenstein's monster. I have cursed God many times for making me this way, for allowing the ruin of my life seemingly before it began. But it's clear he wants me to do more, that he has not given up on me.
+
+But what is it that I must do? What Frankenstein's monster does: destroy the ideologies that robbed me of a chance to live a normal life, the lies that stole my life from the very cradle I was born into.
+
+Like Samson destroying his captors with the strength of the Spirit of God, I will pick up the pen, write until my fingers bleed, and try to remove every shadow of a doubt, from every mind on earth, that these ideologies can produce anything but rotten fruit.
+
+But you can't fight fire with more fire. As St. Francis de Sales said, you catch more bees with honey than vinegar. So my next book will not be a villainous rant. Rather, I will describe the beauty I see in life. I will explain in detail the poetic, mystical reality that Catholicism showed me is true and beautiful.
+
+By now, I've gotten used to the extreme isolation. I don't really want to talk to anyone anymore. So this is my only purpose and goal in life now. I am no longer hoping to make friends. I am no longer trying to fall in love. I am no longer aiming to become "normal."
+
+I am Frankenstein's monster. And I will have my revenge. And it will be beautiful.
+

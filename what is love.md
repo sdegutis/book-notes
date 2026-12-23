@@ -2055,9 +2055,9 @@ The best live rendition of this song was from the very first episode of Late Nig
 
 ### Results
 
-*Answers*	\#	%  
-Innocent	26	24%  
-Guilty		83	76%
+*Answers*	\#		%  
+Innocent		26		24%  
+Guilty			83		76%
 
 About 3/4 of people think she's Guilty, and about 1/4 of people say she's Innocent.
 
@@ -2069,39 +2069,35 @@ Innocent was *entirely* women, except for one black man, who was also the only o
 
 ### Discussions
 
-The first tally was for Innocent. She said there was something about "him", presumably the husband, that just seemed "off".
+The first tally was for Innocent. She said "there was something about him", presumably the husband, "that just seemed off".
 
 Several people, all black, said "she's guilt *as fuck*", literally word for word.
 
 A trolley entirely full of one group of women looked at my sign and cheered.
 
-A black security guard from nearby said he was watching people tally and noticed it was "all white women." I didn't notice they were white, but he seemed to take race seriously, so I trust his judgment on that. After that I started watching and noticed it was all white women except for one Asian woman. He told me he researched this case thoroughly, and he strongly believes she's guilty.
+A middle aged black security guard from nearby said he was watching people tally and noticed it was "all white women." I didn't notice they were white, but he seemed to pay a lot of attention to race. After that, I started watching, and noticed it was all white women, except for one Asian woman. He told me he researched this case thoroughly, and he strongly believes she's guilty. He also said "everyone who goes into that bookstore are the kind of people who would say she's Innocent."
 
 At least a few people who put Innocent said "the husband did it."
 
 One young woman who put Innocent said women's mental health isn't taken seriously.
 
-One young woman put Guilty at first, saying she thinks Lindsay had mental illness, but later came back to "erase" her answer, and put a tally under Innocent, but without changing her reasoning, only how she viewed the question itself.
+One young woman put Guilty at first, saying she thinks Lindsay had mental illness. But she later came back to cross off her answer, and put a tally under Innocent. She said she wasn't changing her reasoning or stance, only how she interpreted the question.
 
-One woman who put Innocent said she saw a video of the family at a zoo and Lindsay was juggling the kids while the man was unconcerned and at ease. I'm paraphrasing it to the best of my memory.
+One woman who put Innocent said she saw a video of the family at a zoo and Lindsay was juggling the kids while the man was unconcerned and at ease.
 
 Several women differentiated between cause and justice, saying perhaps she did it, but she shouldn't go to jail.
 
 A few older women said Guilty, which surprised me greatly. One of them explained to me that she watched the case closely, and that Lindsay did it out of envy, because her husband had another child with someone else after her.
 
-A young woman videoed me, slowly, from all angles, including getting behind me. When I asked her why, she said she just likes to make men uncomfortable. When I told her I wasn't, she said I was lying. I feel so sad for her. Anyone who acts like that can't possibly be happy.
+A young woman came up and video recorded me with her phone camera, slowly, from all angles, including slowing circling around and behind me. When I asked her why, she said she just likes to make men uncomfortable. When I told her I wasn't, she said I was lying. I feel so sad for her. Anyone who acts like that can't possibly be happy.
 
 ### Songs of the Day
 
 There were *two* songs of the day. One for Innocent and one for Guilty.
 
-Innocent was *Pushit* by Tool. There's also the "Salival" version which is calmer and more drawn out, but overall just as intense and passionate.
+Innocent was *Pushit* by Tool. The point of *Pushit* is that sometimes a relationship can be so suffocating that the only exit seems to be murder-suicide. It even has the phrase "choke this infant here before me."
 
-The point of *Pushit* is that sometimes a relationship can be so suffocating that the only exit seems to be murder-suicide. It even has the phrase "choke this infant here before me," which is literally what happened with Lindsay Clancy. In fact, this survey topic came from me listening to this song earlier.
-
-Guilty was *My Name is Mud* by Primus. I've never heard any other Primus song, but a young man told me that whole album is great. The 1994 live performance of it where his suit is an American flag is one of the most locked in performances I've ever seen by any live band.
-
-The relation to *My Name is Mud* here is because, in it, he murders his friend entirely over an unmentioned trifle, with no remorse or even conscience. It's admittedly a bit of a stretch, not commenting on Lindsay all that much, but mostly I just like that song.
+Guilty was *My Name is Mud* by Primus. In the song, a man describes how he murdered his friend over a trifle, with no remorse or even conscience.
 
 ## Can Romantic Love Be Celibate Forever?
 

@@ -1521,7 +1521,7 @@ After I woke up, I went to Planet Fitness, but wasn't able to work out as hard f
 
 Around noon, I went to do my survey, but couldn't think of a topic. So I bought a cigar and thought about it for a while. All sorts of interesting topics came to mind. I almost picked "what's your favorite season?" But it just didn't feel *right* for today.
 
-So I thought of how I was feeling, and why I felt so low energy compared to the day before. And it hit me: I was feeling *hopeless* for some reason. And I realized it was because I feel so irreparably incompetent. And that this *incompetencia sin parangón* continually stands in the way of my happiness. And that feeling was growing stronger throughout the day. So I chose this topic on feeling hopeless.
+So I thought of how I was feeling, and why I felt so low energy compared to the day before. And it hit me: I was feeling *hopeless* for some reason. And I realized it was because I feel so irreparably incompetent. And that feeling was growing stronger throughout the day. So I chose this topic on feeling hopeless.
 
 ### First try
 
@@ -1539,13 +1539,13 @@ But after an hour, it had almost no results or interactions. I think it was just
 
 ### Results
 
-*Answer*		   \#	%  
-No			   75	65%  
-Yes			   19	16%  
-Sometimes		   19	16%  
-Cat face		   1	1%  
-Not Today		   1	1%  
-With Jesus Christ No	   1	1%
+*Answer*						\#			%  
+No								75			65%  
+Yes			 					19			16%  
+Sometimes					19			16%  
+Cat face						1			1%  
+Not Today					1			1%  
+With Jesus Christ No		1			1%
 
 Overall, about 2/3 feel generally hopeful, and 1/3 of people feel hopeless at least sometimes. As I'm writing this, it occurs to me that that's the same number of angels that fell from heaven (one third).
 
@@ -1555,7 +1555,7 @@ I was feeling so sleepy all day that I had to take several long breaks, so I thi
 
 Several people who say they don't feel hopeless, said that it's because you just have to keep moving forward. Of course, they all worded it differently, but it was the same idea.
 
-One woman asked me if I feel hopeless, and I said Yes, and she showed such sincere interest in a conversation that I wanted to continue talking to her to see what she'd say, but someone came up behind her and I gave the marker to the next person, and she must have thought I was motioning her to go away, because she then left. I felt really bad.
+One woman asked me if I feel hopeless, and I said Yes, and she showed such sincere interest in a conversation that I wanted to continue talking to her to see what she'd say, but someone came up behind her and I gave the marker to the next person, and she must have thought I was hinting at her to go away, because she then left. I felt really bad.
 
 At least one person said they feel hopeless because they just got broken up with.
 
@@ -1563,13 +1563,13 @@ At least one person mentioned politics as part of their reasoning for hopelessne
 
 Someone asked my answer, and I said I felt hopeless earlier, but I just needed a nap. Even though I exaggerated and didn't nap, the rest I got actually did help.
 
-Someone came up to me near the end of my survey, someone who had just done my survey a few minutes prior. She said, "hey stranger, do you like KitKats?" I said "I do!" And she gave me one. And I said "for me?" in disbelief. I don't remember anything after that, except that I ate the KitKat right away, and couldn't stop smiling for the next few minutes straight. That small act of kindness really made my whole day.
+Someone came up to me near the end of my survey, someone who had just done my survey a few minutes prior. She said, "hey stranger, do you like KitKats?" I said "I do!" And she gave me one. And I said "for me?" in disbelief. I don't remember anything after that, except that I ate the KitKat right away, and couldn't stop smiling for the next few minutes straight. That small act of genuine thoughtfulness and kindness really made my whole day.
 
 ### Epilogue
 
-As I was writing this article for the survey, it occurred to me that *I just have a cold.* That's why I was so tired all day, and felt so low energy. And like I told someone who asked me for my answer, whenever I'm tired or sick, I get emotional, which is probably somewhat common.
+As I was writing this article for the survey, it occurred to me that *I just have a cold.* That's why I was so tired all day, and felt so low energy. And like I told someone who asked me for my answer, whenever I'm tired or sick, I get emotional, which I imagine is probably somewhat common.
 
-It's good to recognize that our emotions are just that: emotions. We don't have to obey them, we don't have to give into any thoughts that come along with them. We can sit with them and examine them and reflect on where they come from and whether they line up with our actual goals.
+It's good to recognize that our emotions are just that: emotions. We don't have to obey them, we don't have to believe them, and we don't have to give into any thoughts that come along with them. We can sit with them and examine them and reflect on where they come from and whether they line up with the objective facts.
 
 And so I think I'll hit the gym bright and early tomorrow morning after a good night's sleep.
 
@@ -3543,7 +3543,7 @@ Some of them are homeless and have mental illnesses, and play at the library eve
 
 Recently, the player named pootytang asked where the played named Mine was, and someone replied that he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is our choice to either quit quake or quit life?"
 
-Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, jet, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, 275 Mangere, ivy, Boodah, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, cowdamage, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SAVE_THE_PLANTET, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, jet, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, 275 Mangere, ivy, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
 
 I have annoyed most of these people in several ways. In general, they say I talk too much, which can be distracting during battle, but I am very social. I once asked each person what their name means or where they got it from. A few people gave me serious answers, such as Nice Beaver! who said it's an *Airplane! (1980)* quote, and guac, who said he really liked guacamole as a kid, and ==chemtrails==, who's name is literally visualizing chemical trails from airplanes. QCAD said his stands for "quit crying and die," and another player said, "really? I've known you for \[so many\] years, and I never knew that." I'm out here strengthening bonds :)
 

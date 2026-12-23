@@ -2197,31 +2197,31 @@ Now that I think about it, I should have picked that one.
 
 ### Results
 
-*Answer*	\#	%  
-Yes		19	18%  
-No		14	13%  
-Likely		54	50%  
-Doubtful	21	19%
+*Answer*		\#		%  
+Yes				19		18%  
+No				14		13%  
+Likely			54		50%  
+Doubtful		21		19%
 
 ### Conversations
 
-I was quite surprised how few people were tested. Some people brought up that it's too expensive. One person said California law can hold it against you with certain restrictions if you're tested positive.
+I was quite surprised how few people were tested. Some people brought up that it's too expensive. One person said California law can hold it against you, by imposing certain restrictions on you, if you're tested positive.
 
-Many people who put Likely said they either have or may have ADHD. One said there are too many misdiagnoses.
+Many people who put Likely said they either have or may have ADHD. One person said there are too many misdiagnoses.
 
-One relatively normal looking young man put Likely and said "I just ran 26 miles, something must be wrong with me." He had just finished the Chicago Marathon.
+One relatively normal looking man put Likely and said "I just ran 26 miles, something must be wrong with me." He had just finished the Chicago Marathon.
 
-One very flamboyant homosexual man said Likely explaining that he tries to sleep with everyone he meets.
+One very flamboyant homosexual said Likely explaining that he tries to sleep with everyone he meets.
 
 Several people said it's a spectrum, so therefore we must all be on it.
 
-### My thoughts
+There were a good number of "normal" looking people, who merely looked at the survey and didn't participate at all. But many people who put Likely, also looked and talked absolutely normal in every way.
 
-There were a good number of "normal" looking people, who merely looked at the survey and didn't participate. But considering how many people put Likely for themselves, yet looked and talked absolutely normal in every way, I'm not sure that all the non-participants would put Doubtful. So I think it's safe to say these results are representative.
+### My thoughts
 
 It seems very odd that half of *all answers* were Likely, more than twice as many as put doubtful for themselves. Is it really likely that most people have autism?
 
-For a few months in 2024, I was on a kick watching episodes of the 1950s show *You Bet Your Life* hosted by Groucho Marx, where he has guests up for a game show, asks them about their lives and talents, and cracks jokes the whole time. It stood out to me that a good number of these people, even the more normal ones, would be considered "on the spectrum" today. I think people are just *unique*, and I wonder if our own individuality and personality is now often being categorized as a flaw or disorder.
+For a few months in 2024, I was on a kick watching episodes of the 1950s game show *You Bet Your Life* hosted by comedian Groucho Marx, where he has guests come up, interviews them about their lives and talents, and cracks jokes the whole time. It stood out to me that a good number of these people, even the more normal ones, would be considered at least "on the spectrum" today, if not downright autistic.
 
 ## Is Feminism good or bad?
 

@@ -2397,15 +2397,15 @@ Personally, I believe in free speech. In another book I published by the newest 
 
 > "If there’s no immortality of the soul, then there’s no virtue, and everything is lawful."
 > 
-> *The Brothers Karamazov*, Dostoyevsky
+> Dostoyevsky, *The Brothers Karamazov*
 
 *October 25, 2026*
 
 ### Results
 
-*Answer*	\#	%  
-Real		185	88%  
-Fake		25	12%
+*Answer*		\#		%  
+Real				185	88%  
+Fake				25		12%
 
 Wow, the *vast majority* believes in the supernatural! I honestly went into this thinking it would be the opposite.
 
@@ -2413,17 +2413,17 @@ Wow, the *vast majority* believes in the supernatural! I honestly went into this
 
 Those who said *Real* were fairly mixed in every way.
 
-Those who said *Fake* were almost entirely white people, but fairly diverse in gender and age. The only non-white person was a young Filipino-ish woman.
+Those who said *Fake* were almost entirely white people, but fairly diverse in gender and age. The only non-white person I noticed was a young Filipino-ish woman.
 
 ### Discussions
 
 A half dozen people asked what I meant by supernatural. I said "anything from God to ghosts."
 
-A few people were Christians and put Real.
+A few people were Christians and put Real because of that.
 
-I was surprised how many people included aliens in the supernatural. It was at least 3 or 5 who stated it without being asked. For the few who asked me if it counted, I said no, because if they're real, they're just as natural as we are. (I watched too much Stargate SG-1 when I was young.)
+I was surprised how many people included aliens in the supernatural. It was at least a few who stated it without being asked. For the few who asked me if it counted, I said no, because if they're real, they're just as natural as we are.
 
-Several people said they believe in ghosts because odd things happened that are very ghost-y.
+Several people said they believe in ghosts because they witnessed odd things happen that are very ghost-y.
 
 Several people said they don't believe in ghosts, but they believe in spirits.
 
@@ -2435,25 +2435,17 @@ One young man who said *Fake* said that everything is scientific, and if we disc
 
 ### Song of the Day
 
-Third Eye by Tool.
-
-Honestly the song is more about drugs than the supernatural, and it was probably written after a Peyote experience. But the drummer has a fascination with the occult, and it seems likely they believe in *something* supernatural.
+Third Eye by Tool. Honestly the song is more about drugs than the supernatural, and it was probably written after a Peyote experience. But the drummer has a fascination with the occult, and it seems likely the band members believe in *something* supernatural based on their collective discography.
 
 ### The crashout
 
-For the first time ever (I think), I just crashed out and left my survey early.
-
-It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks, and, shortly after, threw it away and left.
-
-Anyway, I threw away the survey and waited for my YouTube downloads to finish. Matan Even hosted a mock religious debate I wanted to watch.
+For the first time ever (I think), I just crashed out and left my survey early. It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks, and, shortly after, threw it away and left. After that, I waited for my YouTube downloads to finish. Matan Even hosted a mock religious debate I wanted to watch.
 
 While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 
-He said he had been thinking of me all week, and that he drove to Chicago to see me. How coincidental that he caught me just before I left.
+He said he had been thinking of me all week, and that he drove the distance to Chicago to see me. How coincidental that he caught me just before I left. Anyway, I ranted to him about the difficulties of life, and we talked about religion, and he bought me food and beer, and then I left and caught my train.
 
-Anyway, I ranted to him about life and we talked about religion and he bought me food and beer and then I left and caught my train.
-
-But it was quite cathartic and helpful. I think God brought him to me at that moment for my sake more than his, though he kept saying how exciting and surreal it was that he was in that situation, himself being an introvert.
+But it was quite cathartic and helpful. I think God brought him to me at that moment for my sake more than for his, though he kept saying how exciting and surreal it was that he was in that situation, himself being an introvert who rarely does stuff like that.
 
 ## My crashout
 

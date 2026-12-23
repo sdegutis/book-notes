@@ -2687,15 +2687,15 @@ I'm convinced I'll never find my place in this world. That's why I chose this to
 
 ### Results
 
-*Answer*	\#	%  
-Yes		52	83%  
-No		11	17%
+*Answer*	\#		%  
+Yes			52		83%  
+No			11		17%
 
 ### Discussions
 
 Most people said it's their friends or family or partner.
 
-Some people asked if I found mine. I lied and said I'll find them one day.
+Some people asked if I found mine. I lied and said I'll find them one day. I regret that, but I didn't want to make the conversation awkward.
 
 Some people said they appreciate my surveys.
 
@@ -2716,8 +2716,8 @@ I'm so tired of doing these surveys. I hate it so much, it's so lonely. I think 
 ### Results
 
 *Answer*		#		%
-Yes			175	85%
-No			30		15%
+Yes				175	85%
+No				30		15%
 
 ### Discussions
 

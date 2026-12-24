@@ -2439,7 +2439,7 @@ Third Eye by Tool. Honestly the song is more about drugs than the supernatural, 
 
 ### The crashout
 
-For the first time ever (I think), I just crashed out and left my survey early. It wasn't a physical crashout. I wrote a little rant on the back of my survey about how much life sucks, and, shortly after, threw it away and left. After that, I waited for my YouTube downloads to finish. Matan Even hosted a mock religious debate I wanted to watch.
+For the first time ever, I just crashed out and left my survey early. It wasn't a physical crashout. I wrote a little rant on the back of my survey about how painful life is, and, shortly after, threw the whole thing away. I waited nearby for my YouTube downloads to finish. Matan Even hosted a mock religious debate I wanted to watch.
 
 While I was waiting, a young man approached me. He said he was "one of the Protestants from last week." Apparently he read my article from last week where I described my interaction with them.
 

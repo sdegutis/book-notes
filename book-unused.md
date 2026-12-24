@@ -300,8 +300,8 @@ Monsieur Vincent quote about judges
 
 
 
-> "I can't carry it for you, but I can carry you."
->
+> "I can't carry it for you. But I can carry *you*!"
+> 
 > Samwise Gamgee?
 
 
@@ -338,6 +338,31 @@ Monsieur Vincent quote about judges
 > 
 > Norm: "From my cardiologist?"
 
+
+
+
+
+
+
+
+
+
+> Philosopher: "Doctor, everything seems so meaningless to me. After all, it's all a charade, shadows on the wall of the cave. Why continue living?"
+> 
+> Therapist: "Wow, that... that hadn't occurred to me. It *is* meaningless, isn't it?"
+> 
+> Philosopher: "Wait, what? But doctor, you're supposed to push back against that!"
+> 
+> Therapist, in the shadows, as 
+*resonance (midwest emo version)* begins to play: "How can I? Now that I see past the illusion of this charade?"
+> 
+> Philosopher: "Oh wait, doctor, I'm sorry! I didn't mean to make you depressed!"
+> 
+> Therapist: "It's too late. The damage has already been done. But it's not your fault. The damage was always there in the first place. The floodgates just opened, to let in the misery that was there from the beginning. But, at least, we have each other." He reaches out his hand.
+> 
+> Philosopher, taking hold of his hand: "Doctor!"
+> 
+> *@BadTherapistShow*
 
 
 

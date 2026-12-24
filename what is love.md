@@ -157,22 +157,9 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 ## Are you in despair?
 
-> Philosopher: "Doctor, everything seems so meaningless to me. After all, it's all a charade, shadows on the wall of the cave. Why continue living?"
+> "It's gonna be okay! Or it's not, I don't know."
 > 
-> Therapist: "Wow, that... that hadn't occurred to me. It *is* meaningless, isn't it?"
-> 
-> Philosopher: "Wait, what? But doctor, you're supposed to push back against that!"
-> 
-> Therapist, in the shadows, as 
-*resonance (midwest emo version)* begins to play: "How can I? Now that I see past the illusion of this charade?"
-> 
-> Philosopher: "Oh wait, doctor, I'm sorry! I didn't mean to make you depressed!"
-> 
-> Therapist: "It's too late. The damage has already been done. But it's not your fault. The damage was always there in the first place. The floodgates just opened, to let in the misery that was there from the beginning. But, at least, we have each other." He reaches out his hand.
-> 
-> Philosopher, taking hold of his hand: "Doctor!"
-> 
-> *@BadTherapistShow*
+> *Good Luck, Have Fun, Don't Die*
 
 *December 18, 2025*
 
@@ -1070,7 +1057,7 @@ If I ever do find her, I imagine it will be fate. I will come across her, and ev
 
 ## Do you feel loved?
 
-> "It's a bridesmaid's dress. Someone loved it intensely for one day, and then tossed it. Like a Christmas tree. So special, hen, *bam*, it's on the side of the road."
+> "It's a bridesmaid's dress. Someone loved it *intensely* for one day, then tossed it. Like a Christmas tree. So special, then, *bam*, it's on the side of the road, tinsel still clinging to it."
 > 
 > Marla Singer, *Fight Club*
 

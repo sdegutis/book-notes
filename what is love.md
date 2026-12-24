@@ -157,9 +157,22 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 ## Are you in despair?
 
-> "My daughter Jane, only child... Janie's a pretty typical teenager. Angry, insecure, confused. I wish I could tell her that's all going to pass. But I don't want to lie to her."
+> Philosopher: "Doctor, everything seems so meaningless to me. After all, it's all a charade, shadows on the wall of the cave. Why continue living?"
 > 
-> *American Beauty*
+> Therapist: "Wow, that... that hadn't occurred to me. It *is* meaningless, isn't it?"
+> 
+> Philosopher: "Wait, what? But doctor, you're supposed to push back against that!"
+> 
+> Therapist, in the shadows, as 
+*resonance (midwest emo version)* begins to play: "How can I? Now that I see past the illusion of this charade?"
+> 
+> Philosopher: "Oh wait, doctor, I'm sorry! I didn't mean to make you depressed!"
+> 
+> Therapist: "It's too late. The damage has already been done. But it's not your fault, the damage was always there in the first place. The floodgates just opened, and let in the misery that was there from the beginning. But, at least, we have each other." He reaches out his hand.
+> 
+> Philosopher, holding his hand: "Doctor!"
+> 
+> *@BadTherapistShow*
 
 *December 18, 2025*
 
@@ -409,8 +422,8 @@ Art, music, or any creation, is endowed with a peculiar, otherworldly beauty, wh
 
 > Rupert: "When people think you're dying, man, they really, really listen to you, instead of just---"
 > 
-> Marla Singer: "---instead of just waiting for their turn to speak."
->
+> Marla: "---instead of just waiting for their turn to speak."
+> 
 > *Fight Club*
 
 *January 12, 2026*
@@ -480,7 +493,7 @@ I turned around, and it was a young woman I know, who I have little in common wi
 
 It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I've so far never met anyone who shared my taste in music.
 
-*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on the popular elitist forum Hacker News and we discussed it at length.
+*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on the popular elitist forum Hacker News, and we discussed it at length.
 
 ## Discussing the loneliness epidemic
 

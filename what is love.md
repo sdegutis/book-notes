@@ -2497,10 +2497,6 @@ Two men together said fake, and said men are lonely because they're losers.
 
 One woman wrote "it's their fault." A few people seconded this on the board. A few people seconded this in words alone. One woman stopped just to tap on these words and asked me to make sure more people see them.
 
-### My thoughts
-
-There's too little room in this book to explain my thoughts on this topic. I'll add it to my next book.
-
 ## Are women still disadvantaged?
 
 > "As you wish"

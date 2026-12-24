@@ -113,7 +113,7 @@ In this case, it seems that some love must be deserved, or perhaps earned. And m
 
 ## Should love ever be conditional?
 
-> "Both my wife and daughter think I'm this gigantic loser, and they're right, I have lost something."
+> "Both my wife and daughter think I'm this gigantic loser. And they're right. I *have* lost something."
 > 
 > *American Beauty*
 
@@ -157,9 +157,9 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 
 ## Are you in despair?
 
-> "I guess some people are just born with tragedy in their blood."
+> "My daughter Jane, only child... Janie's a pretty typical teenager. Angry, insecure, confused. I wish I could tell her that's all going to pass. But I don't want to lie to her."
 > 
-> *Donnie Darko*
+> *American Beauty*
 
 *December 18, 2025*
 
@@ -305,10 +305,10 @@ So I don't think God designates individuals to be romantic soulmates with one an
 
 ## Are you ever anxious?
 
-> Bart: "This is the worst day of my life."
+> Boy: "This is the worst day of my life."
 > 
-> Homer: "The worst day of your life *so far!*"
->
+> His father: "The worst day of your life *so far!*"
+> 
 > *The Simpsons*
 
 *January 4, 2026*
@@ -373,7 +373,7 @@ Another downside to fame that I only recently realized is that people often reco
 
 So overall, this guilt of not remembering people is very seriously making me reconsider standing out there holding these signs. I'd like to continue, and I think God wants me to, but I would have to figure out a solution to this.
 
-There's one more reason people should avoid fame, and it's related to the quote at the top of this chapter. King Henry VIII famously said "silence is violence," and beheaded St. Thomas More simply for remaining Catholic. If Thomas wasn't so renowned in his day, his opinion would not have been so lethal.
+There's one more reason people should avoid fame, and it's related to the quote at the top of this chapter. King Henry VIII famously said "silence is violence," and beheaded St. Thomas More simply for remaining Catholic. If Thomas wasn't so renowned in his day, his opinion would not have been so lethal to him.
 
 ## The role of pain in art and creation
 

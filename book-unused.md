@@ -256,6 +256,8 @@ Monsieur Vincent quote about judges
 
 
 
+> "You are kidding me. Did you just stuff that Aperture Science thing we don't know what it does, into an Aperture Science emergency intelligence incinerator? That has got to be the dumbest thing that-- whoa whoa WHOA whoaaaa....... Good news. I figured out what that thing you just incinerated did. It was a morality core they installed after I flooded the enrichment center with a deadly neurotoxin, to make me stop flooding the enrichment center with a deadly neurotoxin. So get comfortable, while I warm up the neurotoxin emitters."
+
 
 
 

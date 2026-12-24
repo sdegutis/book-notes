@@ -168,9 +168,9 @@ Both of these seem to imply, at least to me, that the acceptance or rejection is
 > 
 > Philosopher: "Oh wait, doctor, I'm sorry! I didn't mean to make you depressed!"
 > 
-> Therapist: "It's too late. The damage has already been done. But it's not your fault, the damage was always there in the first place. The floodgates just opened, and let in the misery that was there from the beginning. But, at least, we have each other." He reaches out his hand.
+> Therapist: "It's too late. The damage has already been done. But it's not your fault. The damage was always there in the first place. The floodgates just opened, to let in the misery that was there from the beginning. But, at least, we have each other." He reaches out his hand.
 > 
-> Philosopher, holding his hand: "Doctor!"
+> Philosopher, taking hold of his hand: "Doctor!"
 > 
 > *@BadTherapistShow*
 
@@ -390,7 +390,7 @@ There's one more reason people should avoid fame, and it's related to the quote 
 
 ## The role of pain in art and creation
 
-> "Sometimes there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
+> "Sometimes, there's so much beauty in the world, I feel like I can't take it, and my heart is just going to cave in."
 > 
 > *American Beauty*
 

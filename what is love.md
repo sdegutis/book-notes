@@ -2768,18 +2768,18 @@ One young woman who put *No* was someone who had taken my surveys a few times wi
 ## Do you feel like a loser?
 
 > "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you. And I'm sorry. You didn't react at the time, so I was worried it sailed right over your head, which would have made this apology seem insane. That's why I had to call you garbage a second time just now."
->
+> 
 > GLaDOS, *Portal 2*
 
 *December 13, 2026*
 
 ### Results
 
-*Answer*		#			%  
+*Answer*			#		%  
 Never				26		19%
 Sometimes		64		45%
 Often				38		27%
-Always			13		9% 
+Always				13		9% 
 
 ### Demographics
 
@@ -2793,7 +2793,7 @@ The first *Never* was a man of about 20 who told me "everyone's awesome" and the
 
 The first *Always* besides me was an artsy young woman who was in too much of a rush to give me an answer as to why.
 
-A young black man I've talked to often put *Sometimes* and said it used to be *Often* but said he's been working on himself. He said it comes from how he used to be an asshole.
+A young black man I've talked to often put *Sometimes* and said it used to be *Often* but he's been working on himself. He said it comes from how he used to be an asshole.
 
 One SAIC student put *Often* and wrote "not always a bad thing" and explained that it's because she met some of her best friends while falling over, both figuratively and literally, and that they helped her back up, so falling over gives people a chance to help and support you.
 
@@ -2801,15 +2801,15 @@ One young Mexican man, an Uber Eats biker, stopped and looked intently at the si
 
 One person, I think a young black man, put *Sometimes*, adding that "sometimes I lose, sometimes I win, that's just how life works."
 
-One black guy put *Never* and as he walked away, he said "I'm always winning," and added, "I'm working right now, I'm alive."
+One black guy put *Never*, and as he walked away, he said "I'm always winning," and added, "I'm working right now, I'm alive."
 
 One black woman put *Never* and when I asked why, said, "just trying to remain positive."
 
-One YN said *Never* as he walked by and chuckled.
+One YN just said *Never* as he walked by and chuckled.
 
 One Asian gym bro said *Never* and when I asked why, he said, "it's because my identity is in Christ, and in Christ, you're never a loser."
 
-Two very confident rich women at separate times loudly called out *Never* as they passed. When one of them passed, a man I was talking to said "that's good" but I said "is it? It could be a sign of narcissism."
+Two very confident rich women at separate times loudly called out *Never* as they passed.
 
 One young woman said *Always* and explained that it's because she has autism.
 
@@ -2817,14 +2817,14 @@ One young black woman put *Never* and said "to be brief, it's a mindset."
 
 One young Latina woman put *Never* and when I asked why, she said "I'm winning."
 
-A few young women who marked *Always* said "it's a good thing," or "it's the best thing." I asked one of them if she meant being a loser in the sense of being counter-cultural, and she said yeah. I asked that because she was dressed in that style.
+A few young women who marked *Always* said "it's a good thing," or "it's the best thing." One of them was dressed counter-culturally.
 
 ## The end of my surveys
 
-> Prince Humperdinck: "For the last time, surrender!"
+> Prince Humperdinck: "Surrender!"
 > 
-> Westley: "*Death first!*"
->
+> Westley: "You mean you wish to surrender to me? Very well, I accept."
+> 
 > *The Princess Bride*
 
 *December 13, 2026*

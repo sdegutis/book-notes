@@ -869,10 +869,10 @@ which can't readily be said of a young man yet.
 
 ## Paragraphs I should add somewhere in my book
 
-> Prince Humperdinck: "Surrender!"
+> Prince Humperdinck: "For the last time, surrender!"
 > 
-> Westley: "You mean you wish to surrender to me? Very well, I accept."
-> 
+> Westley: "*Death first!*"
+>
 > *The Princess Bride*
 
 

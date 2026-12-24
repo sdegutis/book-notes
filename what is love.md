@@ -249,7 +249,7 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 ## Are soul mates real?
 
-> "After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
+> "I always thought I was gonna marry a girl named Maria. For some reason, Maria. I don't know why, I just had this vision that I would meet a Maria. \[...\] After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
 > Calogero Lorenzo Palminteri
 

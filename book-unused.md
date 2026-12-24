@@ -248,6 +248,9 @@ Monsieur Vincent quote about judges
 
 
 
+> "The saddest thing in life is wasted talent."
+> 
+> Lorenzo Palminteri
 
 
 

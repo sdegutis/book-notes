@@ -5,10 +5,6 @@ layout: my-fancy-layout
 
 # Prologue
 
-> "I wish there was a way to know you're in the good old days before you actually left them."
->
-> Andy, *The Office*
-
 *Summer of 2022*
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.

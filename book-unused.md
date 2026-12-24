@@ -195,6 +195,10 @@ Monsieur Vincent quote about judges
 
 
 
+> "I wish there was a way to know you're in the good old days before you actually left them."
+>
+> Andy, *The Office*
+
 
 
 

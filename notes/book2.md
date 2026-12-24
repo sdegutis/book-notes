@@ -920,3 +920,69 @@ I am Frankenstein's monster. And I will have my revenge. And it will be beautifu
 One young autistic woman (she said she was diagnosed) stopped and talked with me for a while. I was enjoying our conversation and told her I appreciated how thoughtful she was, and said I related to a lot of the ways she thinks. I especially respected the fact that she lives on principle, for example that she said she doesn't shave her legs. But it didn't occur to me that lately it's common for liberals to avoid shaving their legs, but only because they are experimenting with not conforming to feminine gender roles.
 
 Anyway, I got her number, and then told her my intentions, which was to see what it's like to fall in love, but with radical celibacy, that is, no sexuality at all. I told her this after telling her the same thing backfired with a young redheaded woman that I met last week. The redhead never texted me back. This woman at least said no in a text message. I expected both, I'm not disappointed.
+
+
+
+
+## The end of my surveys
+
+> Prince Humperdinck: "Surrender!"
+> 
+> Westley: "You mean you wish to surrender to me? Very well, I accept."
+> 
+> *The Princess Bride*
+
+*December 13, 2026*
+
+I don't like doing surveys anymore. Actually, I never really did. I started doing them because I was bored and lonely. I was tired of sitting inside an empty 3 bedroom house every day.
+
+I had no intentions on writing a book at first.
+It wasn't until a few months in that I began to write.
+My first survey was "How alone do you feel?"
+I only did it because *I felt completely alone.*
+
+While doing my signs in Chicago, I have met many people.
+But none of them turned into friendships.
+The few people who still do my surveys,
+for them it is merely a fun little side quest.
+
+Partly it's because something is broken within me.
+I was traumatized as a kid, and though I've healed,
+I still lost out on learning how to socialize
+during the most critical years of my youth.
+One of my next books will hopefully prevent that
+from happening to others, by inspiring legislation fixes.
+
+Anyway, it doesn't matter now.
+The fact is, I have no more friends.
+The few "friends" I made at church,
+they ghosted me when I divorced my toxic ex-wife.
+That's when I realized they were never my friends.
+
+Now I'm too old to make friends.
+And too tired, and too broken.
+I tried to make friends during my surveys,
+which was a last ditch attempt to do so.
+But [that clearly failed](/blog/people-ive-met-in-chicago.html).
+
+So I'll just finish my book,
+and come out there when it's time to publish it.
+
+Part of me wants to put my phone number or email here,
+in a desperate attempt to still try to make friends.
+But I know that the reality is that, even if someone contacted me,
+I wouldn't know what to say or do. I don't know how to hang out.
+I just don't know how to be a friend. And it's too late to learn.
+
+The drawing at the top of this, by the way,
+is a minimalist white-charcoal drawing I made
+back in like May or so, when I was still drawing,
+of Scott Pilgrim kissing Ramona Flowers.
+It's my favorite thing I've ever drawn.
+
+My Prologue is about my attempt to find love,
+and I was hoping that my Epilogue would parallel it,
+finally finding a perfect fairy tale First Kiss ending.
+I suppose my Epilogue will be about how I failed to, instead.
+
+Anyway, I put together a little montage of strangers kissing and falling in love, on my YouTube channel @ChicagoSignGuy. None of it is staged, almost all of it is borrowed from clips of people who did these as candid social experiments.

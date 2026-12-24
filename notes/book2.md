@@ -592,3 +592,11 @@ Tool time. Jill called her husband mature for throwing a drag race to keep his c
 
 
 
+tribes		peoples	tongues nation	Rev 7:9
+kings		peoples	tongues	nations	Rev 10:11
+tribes		peoples	tongues	nations	Rev 11:9
+multitudes	peoples	tongues	nations	Rev 17:15
+
+Tribe = King = Multitude
+
+

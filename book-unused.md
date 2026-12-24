@@ -324,6 +324,20 @@ Monsieur Vincent quote about judges
 
 
 
+> Norm MacDonald: "My doctor says, 'you are fat.' I said, 'how fat am I?' He said, 'you're so fat that, uh, if you don't stop, within a month, you could have a heart attack or stroke.'"
+> 
+> Adam Eget: "That's not funny."
+> 
+> Norm: "Well, he's not a comedian, he's a---"
+> 
+> Adam: "Oh. I was expecting a joke."
+> 
+> Norm: "You were expecting a joke?"
+> 
+> Adam: "Yeah, I thought it sounded like it was a--"
+> 
+> Norm: "From my cardiologist?"
+
 
 
 

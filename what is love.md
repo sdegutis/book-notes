@@ -517,7 +517,7 @@ So maybe I'll just stick to the surveys from now on. Or host the discussions in 
 
 ## Does the world need you?
 
-> "All your other friends couldn't come, either, because you don't have any other friends, because of how unlikable you are. It says so right here in your personnel file: 'Unlikable, liked by no one. A bitter, unlikable loner, whose passing shall not be mourned.' Shall. Not. Be. Mourned. That's exactly what it says. Very formal, very official. It also says you were adopted, so that's funny too."
+> "All your other friends couldn't come, either, because you don't have any other friends, because of how unlikable you are. It says so right here in your personnel file: 'Unlikable. Liked by no one. A bitter, unlikable loner, whose passing shall not be mourned.' Shall. Not. Be. Mourned. That's exactly what it says. Very formal, very official. It also says you were adopted, so that's funny too."
 > 
 > GLaDOS, *Portal*
 
@@ -883,7 +883,7 @@ This is what I'm thinking so far:
 
 ## Ad Hoc Art Exhibit
 
-> "It's fundamental to keep an established art world that the mystery is kept in place, because once it falls into the hands of a proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business."
+> "I think the great fight is, is that the art world, the established art world---it's fundamental, to keep an established art world, that the mystery is kept in place, because, once it falls into the hands of the proletariat, that the ability to make art is, in fact, inherent with all of us, it demolishes the idea of art for commerce, and that's no good for business."
 > 
 > David Bowie
 
@@ -925,7 +925,7 @@ I almost added \#4 as "Significance of the Creator" meaning, for example, if you
 
 ## Future Ideas
 
-> "This might sound crazy, but *AHHHHHHH!!!!!!*"
+> "This might sound crazy, but *AHhHHhhHH!!!!!!*"
 > 
 > Norm MacDonald
 

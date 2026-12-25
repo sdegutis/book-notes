@@ -2245,9 +2245,9 @@ Several people who put Bad refused to elaborate, and some were clearly in too mu
 
 ## Loved and Lost, or Never Loved?
 
-> "You're the worst thing that ever happened to me."
+> "You know what's wrong with you, Miss whoever-you-are? You're chicken. You've got no guts. You're afraid to stick out your chin and say, okay, life's a fact. People *do* fall in love. People do *belong* to each other. Because that's the only chance anybody's got for real happiness. You call yourself a free spirit, a wild thing, and you're terrified somebody's gonna stick you in a cage. Well, baby, you're already in that cage, you built it yourself."
 > 
-> Marla Singer, *Fight Club*
+> *Breakfast at Tiffany's*
 
 *October 18, 2026*
 

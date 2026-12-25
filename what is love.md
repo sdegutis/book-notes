@@ -249,7 +249,7 @@ As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautif
 
 ## Are soul mates real?
 
-> "I always thought I was gonna marry a girl named Maria. For some reason, Maria. I don't know why, I just had this vision that I would meet a Maria. \[...\] After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
+> "I always thought I was gonna marry a girl named 'Maria.' For some reason, 'Maria.' \[...\] I don't know why, I just had this vision that I would meet a 'Maria.' \[...\] After we were together like two months and I knew I fell in love with her, we were in love with each other, I said, 'you know something Gianna, I always thought I was gonna marry a girl named Maria, it's weird.' And she said, 'What?' and I said, 'yeah, Maria,' but I said, 'obviously I wanna be with you.' And she says, 'my name's Maria!' I said 'get the fuck outta here, your name's Maria.' She opens up her wallet, she takes out her license, she hands me her license. Her first name, she was born Maria Giavanna Ranaudo."
 > 
 > Calogero Lorenzo Palminteri
 
@@ -620,7 +620,7 @@ Another thing I noticed is that, who I surround myself with does affect how wort
 
 ## Drawings
 
-> "I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me—I don't know, change things."
+> "I'm painting and stuff, writing and... I want to be a writer, maybe a painter, I don't know, maybe both... I'll write a book and draw the pictures, then maybe people will understand me---I don't know, change things."
 > 
 > Donnie Darko
 
@@ -730,7 +730,7 @@ Fourth, I have been accidentally misleading people. Some people thanked me for m
 ## Rate yourself
 
 > "I don't want to blow smoke up my own ass, but I *do* think I'm a genius."
->
+> 
 > Caroline Grossman
 
 *March 7, 2026*
@@ -1505,7 +1505,7 @@ I suppose burnout is the opposite, occurring when we subconsciously realize that
 
 > "Good luck trying to save her!"
 > 
-> Marla Singer, *Fight Club*
+> Marla Singer about Marla Singer, *Fight Club*
 
 *May 3, 2026*
 
@@ -1908,7 +1908,7 @@ He said he was having a hard day, because he woke up from a terrifying zombie dr
 
 ## Who's better? Men or Women?
 
-> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just, fuckin', \[boxing motions\]... But in chess, too, huh? So you're telling me it's *official?*"
+> "So I just found out that in chess they have a separate league for women. Why? In basketball it makes sense, I'm gonna jump over you. In boxing, I get it, I could just, fuckin', \[boxing motions\]... But in chess, too, huh? So you're telling me *it's official?*"
 > 
 > Ari Matti
 
@@ -1921,7 +1921,7 @@ Men		26	11%
 Women	93	40%  
 Same		115	49%
 
-People today did *not* know how to do tallies. (Interestingly, several men and women said insultingly that the opposite gender didn't know how to tally properly.) So my counting them may not be 100% accurate. Especially for Same, I just gave up near the bottom.
+People today did *not* know how to do tallies. So my counting them may not be 100% accurate. Especially for Same, I just gave up near the bottom.
 
 Most of the time, I didn't ask why. If anyone put Same, I didn't ask why. If someone looked in a rush, I didn't ask why.
 
@@ -2315,14 +2315,22 @@ Last Kiss by Pearl Jam. It's a song of a man who lost his sweetheart in a car ac
 
 ## Shane Gillis monologue
 
-> Margaret More: "Father, that man's bad!"
+> Alice: "Arrest him!"
 > 
-> Thomas More: "There's no law against that."
+> Thomas: "For what?"
 > 
-> William Roper: "There is, God's law!"
+> Margaret: "Father, that man's bad!"
 > 
-> Thomas More: "Then God can arrest him."
->
+> Thomas: "There's no law against that."
+> 
+> William: "There is, God's law!"
+> 
+> Thomas: "Then God can arrest him."
+> 
+> Alice: "While you talk, he's gone!"
+> 
+> Thomas: "And go he should, if he were the devil himself, until he broke the law!"
+> 
 > *A Man For All Seasons (1966)*
 
 *October 18, 2026*
@@ -2759,7 +2767,7 @@ One young woman who put *No* was someone who had taken my surveys a few times wi
 
 ## Do you feel like a loser?
 
-> "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you. And I'm sorry. You didn't react at the time, so I was worried it sailed right over your head, which would have made this apology seem insane. That's why I had to call you garbage a second time just now."
+> "Remember before when I was talking about smelly garbage standing around being useless? That was a metaphor. I was actually talking about you, and I'm sorry. You didn't react at the time, so I was worried it sailed right over your head, which would have made this apology seem insane. That's why I had to call you garbage a second time just now."
 > 
 > GLaDOS, *Portal 2*
 

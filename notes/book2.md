@@ -600,3 +600,15 @@ multitudes	peoples	tongues	nations	Rev 17:15
 Tribe = King = Multitude
 
 
+
+
+
+
+
+
+
+Women's ears are naturally covered by her long hair in order to protect her from listening to lies like Eve did with the dragon. They uncover their ears when they pass someone who's story they think they might belong to. Men naturally bald or have short hair, and their head looks odd with long hair, just as women look odd bald or with short hair. Men have their ears uncovered so that they may readily hear the word of God like Adam did.
+
+People naturally befriend and date and marry people who look similar to them, at least in most features, although whether major or minor doesn't seem to matter. This mirrors Adam and Eve where she was flesh of his flesh and bone of his bone, and he recognized her. Hence attraction, especially for marriage, begins with similarities in genetics.
+
+

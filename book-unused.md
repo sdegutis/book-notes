@@ -155,12 +155,6 @@ Anyway, I put together a little montage of strangers kissing and falling in love
 
 
 
-> "But this is too much! I don't want this!"
-> 
-> "What do you want? You wanna go back to the shit job? Fuckin' condo world, watchin' sitcoms? *Fuck you!* I won't do it!"
-> 
-> *Fight Club*
-
 
 
 
@@ -439,3 +433,28 @@ Thomas More quotes:
 >
 > *The Jeweller's Shop*
 
+
+
+
+> "We cannot permit a whole mass of people to swarm through the poor houses, leading almost animal lives, gradually deprived of all awareness, except that of hunger and fear. No... No."
+> 
+> Adam Chmielowski, *Our God's Brother*
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+## Homeless
+
+Pope Benedict XVI made the point somewhere that it's not material help that can truly help people in poverty, it's the love transferred to the person in poverty when material help is given to them personally and from genuine love. He argues that systemic support is therefore ineffective and inferior in comparison to individuals giving individually to the needy out of love. Sure, this can be organized and scaled, as St. Mother Theresa and St. Vincent de Paul did, but that's not the same as it becoming cold and systemic.
+
+There is a fundamental Catholic belief that any suffering you endure patiently for God, you can use as currency to purchase sinners, in other words, to pay the debt they owe God, and obtain for them the grace to quit sin and love truth. St. Monica prayed and sacrificied for years for the grace of conversion for the great St. Augustine, which paid off in spades. Saints used to fast and pray all night for the conversion of this or that individual. St. Louis de Montfort recommends giving all your sufferings to the Blessed Virgin Mary and simply letting her choose how to spend it. This is what I did. Being homeless for 99 days is just another form of suffering.

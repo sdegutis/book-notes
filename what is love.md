@@ -1667,29 +1667,38 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 ## 99 days homeless in Chicago
 
-> "We cannot permit a whole mass of people to swarm through the poor houses, leading almost animal lives, gradually deprived of all awareness, except that of hunger and fear. No... No."
+> "But this is too much! I don't want this!"
 > 
-> Adam Chmielowski, *Our God's Brother*
+> "*What do you want?* You wanna go back to the shit job? Fuckin condo world, watching sitcoms? *Fuck you!* I won't do it!"
+> 
+> *Fight Club*
 
 *August 22, 2026*
 
-This summer, I spent 99 days sleeping on the sidewalks of downtown Chicago.
+- first day, art, bible students
+- charcoal drawings at library
+- lost my bag a few days later
 
-### Why would anyone voluntarily do this?
+- go to gym early to shower and go bathroom
+- black homeless man peeing 4am by door
+- well dressed man 4am walking around
 
-A few reasons.
 
-First, I have always loved the minimalism and complete trust in Divine Providence that Jesus had. He walked through the desert without food or water. When he got to a well, his friends went to go buy food, and he asked a woman for a drink of water.
 
-Second, Jesus was homeless. He slept in the garden of Gethsemane, on Mount Olivet. This is mentioned in only three verses, spread far apart (Luke 21:37, John 8:1). And Jesus hints at it (Matthew 8:20, Luke 9:58). Am I better than Jesus? Yet he was the cleanest and best dressed man in the whole area. The entire Bible, from Adam and Eve until Revelation, makes it clear that nothing on earth is our true home, that we are only passing through this place until we complete our trial. Heaven is our true home.
 
-Third, I was inspired by two movies years ago. One was Ignatius of Loyola (2016) in which the saint became a homeless pilgrim. The other was Our God's Brother (1997) written by Pope John Paul II. I wrote two chapters about it already. In the movie's third act, the saint joins the homeless in order to help the homeless.
+On April 30th, 2026, I chose to move to Chicago with nothing but my clothes and my briefcase, and become a homeless person out there indefinitely.
 
-Pope Benedict XVI made the point somewhere that it's not material help that can truly help people in poverty, it's the love transferred to the person in poverty when material help is given to them personally and from genuine love. He argues that systemic support is therefore ineffective and inferior in comparison to individuals giving individually to the needy out of love. Sure, this can be organized and scaled, as St. Mother Theresa and St. Vincent de Paul did, but that's not the same as it becoming cold and systemic.
+Why would anyone voluntarily do this, you ask? A few reasons.
 
-There is a fundamental Catholic belief that any suffering you endure patiently for God, you can use as currency to purchase sinners, in other words, to pay the debt they owe God, and obtain for them the grace to quit sin and love truth. St. Monica prayed and sacrificied for years for the grace of conversion for the great St. Augustine, which paid off in spades. Saints used to fast and pray all night for the conversion of this or that individual. St. Louis de Montfort recommends giving all your sufferings to the Blessed Virgin Mary and simply letting her choose how to spend it. This is what I did. Being homeless for 99 days is just another form of suffering.
+There are many practical benefits to men voluntarily choosing to live in the wilderness, which were well over a thousand of years ago by the ancient Desert Fathers, from St. Anthony and St. Benedict, all the way to St. Francis of Assisi. But such men and lessons are now long forgotten, even by the Franciscans who live in Chicago, who seem to live in comfort and ease.
 
-There are also practical benefits to men choosing voluntary homelessness. It toughens you up. It humbles you. It makes you appreciate the convenience of a house. It makes you more thrifty and resourceful. It gives you more time to help others. It helps you become more minimalist and to rely more on God and his Divine Providence.
+Being homeless toughens you up, teaching you how to live with discomfort, and increasing your tolerance for psychological pain. It humbles you, forcibly deflating your ego by the mere fact of your practically unwanted and almost bothersome presence. It makes you appreciate the convenience of a home, a place to eat or sleep or shower or use the bathroom or just rest and relax. It makes you more thrifty and resourceful, learning how to use your money and resources as sparingly and productively as possible. It helps you become more minimalist and to rely more on God and his Divine Providence.
+
+I have always loved the minimalism and complete trust in Divine Providence that Jesus had. He walked through the desert without food or water. When he got to a well, his friends went to go buy him food, and he asked a woman for a cup of water. Jesus was homeless. He slept in the garden of Gethsemane, on Mount Olivet. This is mentioned in only three verses, Luke 21:37 and John 8:1, and Jesus hints at it in Matthew 8:20 and Luke 9:58. But few people seemed to know Jesus was homeless. He was the cleanest and best dressed man in the whole world.
+
+The entire Bible, from Genesis to Revelation, from Adam to Jesus, makes it clear that no place earth is our true home, that we are only passing through. The holy people of Genesis who "all died in faith," had "acknowledged that they were strangers and exiles on earth. For people who speak thus make it clear that they are seeking a homeland. If they had been thinking of that land from which they had gone out, they would have had opportunity to return. But as it is, they desire a better country, that is, a heavenly one." (Hebrews 11:13-16.) Heaven is our true home.
+
+
 
 ### How did I survive?
 

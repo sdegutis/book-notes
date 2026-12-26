@@ -1698,15 +1698,23 @@ I have always loved the minimalism and complete trust in Divine Providence that 
 
 The entire Bible, from Genesis to Revelation, from Adam to Jesus, makes it clear that no place earth is our true home, that we are only passing through. The holy people of Genesis who "all died in faith," had "acknowledged that they were strangers and exiles on earth. For people who speak thus make it clear that they are seeking a homeland. If they had been thinking of that land from which they had gone out, they would have had opportunity to return. But as it is, they desire a better country, that is, a heavenly one." (Hebrews 11:13-16.) Heaven is our true home.
 
+Surviving was easy.
+
+Finding cheap food was easy. Jewel has a 10-piece nuggets, or a chicken sandwich, or an all-beef hotdog, each for $1, and made fresh every day.
+
+Clothing was also just as easy. Many thrift stores have *amazing* clothing, classy and high quality, often barely used. In Chicago, I would go to the Village Discount just off Western on the blue line. For $60, I could replace every item I was wearing, with something brand new and usually made entirely of wool. I would do this once every couple weeks to stay looking sharp.
+
+Showing was also easy. My grandfathered-in gym membership is $10 per month, and they have three showers and are open almost all the time. I connected this to my Venmo card and then all I had to do was get paid with Venmo. I also bought a tiny bottle of liquid laundry detergent, and would wash my underwear in the shower every day, and then air dry.
+
+So far, this minimalist plan meant I didn't need much. Air drying replaced the need for a towel. Buying new clothing regularly meant I didn't need a backpack for extra clothes. My briefcase was enough to store extra socks and underwear, and the small laundry soap bottle, and a bar of soap in a little soap box.
+
+Finding bathrooms was easy. Most businesses required you to be a paying customer, which was not a problem, but there were also free bathrooms in a few places. For example, the mall has one on each floor. Late at night, bars were the only places with bathrooms. But with a regular diet and a lowered overall liquid intake, late night bathroom trips go away. I was worried that I might have an emergency and need to run to some place at 3am. The only thing I could do was pray that it never happened and trust God. Fortunately, it never happened.
+
+Earning money was also easy. By holding a sign saying "Terrible Advice Only $3" I was able to make enough for food and clothing every week, and a little extra to smoke cigars or go see a movie, or eat well. I suggested to several homeless people that they try this method of earning money instead of begging, but they all told me they make much more than me by begging.
 
 
-### How did I survive?
 
-First, I was able to easily make money every weekend, by holding a sign that said "Terrible Advice Only $3", partly to innovate a way that homeless people could earn money, and partly because I did not think begging would be dignified.
 
-Some homeless people I met told me they were making $50 a day on weekdays and $100 on weekends, at least. I tried suggesting they do what I do to *earn* money, but even if they were making less than me, they said no.
-
-Getting a cheap gym membership allowed me to shower every day. Thrift stores are cheap enough that I could buy new clothes each week. And my briefcase allowed me to store extra socks and underwear, while I was able to wash the old ones in the gym shower with travel Tide. A laptop briefcase is able to store quite a lot more than a laptop.
 
 I moved in the end of winter, beginning of spring, when it was still cold enough that I had to buy a blanket. Fortunately it was only $5 at a thrift store. When that got stolen, another was still only $5.
 

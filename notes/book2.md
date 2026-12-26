@@ -612,3 +612,21 @@ Women's ears are naturally covered by her long hair in order to protect her from
 People naturally befriend and date and marry people who look similar to them, at least in most features, although whether major or minor doesn't seem to matter. This mirrors Adam and Eve where she was flesh of his flesh and bone of his bone, and he recognized her. Hence attraction, especially for marriage, begins with similarities in genetics.
 
 
+
+
+
+The whore of babylon gets drunk on the blood of the saints.
+This extremely evil act has become increasingly common.
+It is based on a lie, that a woman craves a man's pleasure.
+She commits to this lie to deceive him and capture his soul.
+He commits to this lie because he has never known true love,
+and he allows himself to believe this obvious lie, because
+he has become "a lover of pleasure, rather than lover of God."
+
+
+
+
+If Eve was the prototype for the mother of harlots,
+she must have also been incestuous, sleeping with her descendants,
+since all men on earth were from her womb, except Adam.
+

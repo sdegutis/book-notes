@@ -1686,7 +1686,7 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 
 
-On April 30th, 2026, I chose to move to Chicago with nothing but my clothes and my briefcase, and become a homeless person out there indefinitely.
+In the spring of 2026, I chose to move to Chicago with nothing but my clothes and my briefcase, and become a homeless person out there indefinitely.
 
 Why would anyone voluntarily do this, you ask? A few reasons.
 
@@ -1697,6 +1697,14 @@ Being homeless toughens you up, teaching you how to live with discomfort, and in
 I have always loved the minimalism and complete trust in Divine Providence that Jesus had. He walked through the desert without food or water. When he got to a well, his friends went to go buy him food, and he asked a woman for a cup of water. Jesus was homeless. He slept in the garden of Gethsemane, on Mount Olivet. This is mentioned in only three verses, Luke 21:37 and John 8:1, and Jesus hints at it in Matthew 8:20 and Luke 9:58. But few people seemed to know Jesus was homeless. He was the cleanest and best dressed man in the whole world.
 
 The entire Bible, from Genesis to Revelation, from Adam to Jesus, makes it clear that no place earth is our true home, that we are only passing through. The holy people of Genesis who "all died in faith," had "acknowledged that they were strangers and exiles on earth. For people who speak thus make it clear that they are seeking a homeland. If they had been thinking of that land from which they had gone out, they would have had opportunity to return. But as it is, they desire a better country, that is, a heavenly one." (Hebrews 11:13-16.) Heaven is our true home.
+
+I moved to Chicago on April 30th, 2026.
+
+When I chose to move, I didn't have a concrete plan. I had paid off all my debts to the best of my ability, and I had a sense of freedom, of hope, that if you choose to live differently, interesting things will happen.
+
+On the first day, I bought some charcoal and a drawing pad. I used it to make an ad hoc sign having the David Bowie quote that's somewhere in this book, and set it down next to me on the sidewalk while I sat down to draw. I had been drawing with graphite for a few months, and now I wanted to try drawing with charcoal, recreating some stills of scenes from movies that had moved me.
+
+Shortly afterwards, a man came up to me and asked me about the things I was doing. I asked if he had ever seen Fight Club, but he had not. After he asked me a few odd questions. I then noticed a small group of people were hovering behind him, also looking at me, but not talking. So I challenged him on the topics he was pushing, and proposed to them all that to truly help the poor and homeless, you have to become one with them, and show them the way. I also pushed back on him being the "leader" of the conversation, and asked specific questions to the other people in the group. After a while, it became clear that he was the type who was very theological and eager to debate, a little Protestant pastor in training. Some of the others in his group really earned my respect, and I was happy to shake hands with them, a young man and a young woman in particular, who clearly had the fire of God in their eyes.
 
 Surviving was easy.
 
@@ -1712,17 +1720,21 @@ Finding bathrooms was easy. Most businesses required you to be a paying customer
 
 Earning money was also easy. By holding a sign saying "Terrible Advice Only $3" I was able to make enough for food and clothing every week, and a little extra to smoke cigars or go see a movie, or eat well. I suggested to several homeless people that they try this method of earning money instead of begging, but they all told me they make much more than me by begging.
 
+One day, I stashed the little bag of charcoal supplies and art that I had created, including a little sketch book I had been drawing in for months. I stashed it behind a little construction area, where I didn't think anyone would find it. It worked! A few hours later, it was still there! But not the second time. It was stolen, and I had lost all the physical copies of the art I had drawn. But fortunately, I had taken photos of the good ones.
+
+Since it was still cold, despite being Spring, I had to buy a blanket eventually, which I would lay in at night, and stash during the day in some construction area. Several times, it would rain, and I would have to hang it on a construction scaffold to dry. One of those times, it was stolen, but it was cheap to buy another. Each comforter was about $5.
+
+I had dreamed of creating a little area where I could set up camp indefinitely, to protect me from the elements and store my belongings. I had this whole vision in my head, of buying wood and tools from a hardware store, creating the small room for myself, and filling it with blankets for insulation and sleep, and even some candles for nighttime reading or drawing.
+
+To start with, I had used some scrap wood and a tarp to construct a little roof over a little nook created by two neighboring construction sites. I bought a hammer from the thrift store, and wedged the pieces of wood into a little gap near the ceiling of one construction area, and wedged the tarp into it and wove it around the pieces of wood. I must have looked fairly insane doing so, but I didn't care. I had created a little roof! When it wasn't raining, I moved the tarp to the entrance, creating a little makeshift door.
+
+But this was short lived. After two months, the police essentially had me move, though I was convinced I wasn't breaking any laws. But I wasn't about to go to Cook County Jail, no thanks. So I had to become minimalist again, and remind myself that Heaven is my true home. It wasn't working out anyway, as rain kept seeping through a hole in the roof and flooding the ground I was sleeping on, soaking my wool coat and waking me up. I then began to just find little awnings that weren't occupied, and sleep under those. A small piece of land that you can own or rent really is needed in this life. But I was still able to stash my laptop briefcase behind that area while I walked around during the day. Thieves are generally lazy and lack imagination, so just the slightest bit of creativity outsmarts them, and they never found it.
 
 
 
 
-I moved in the end of winter, beginning of spring, when it was still cold enough that I had to buy a blanket. Fortunately it was only $5 at a thrift store. When that got stolen, another was still only $5.
 
-The hardest part was stashing my briefcase and blanket somewhere safe during the day and night, so they wouldn't get stolen, and I could travel light. Eventually I found a spot behind a construction wall. Thieves are generally lazy and without imagination, so just the slightest bit of creativity outsmarts them. The only reason my blanket was stolen was because I hung it up on a sidewalk scaffold to dry when it got rained on one day. I didn't make that mistake again.
 
-For the first month, I slept in a little crevice, between two unrelated construction spots. After that, I slept under awnings when it rained, or just on the open sidewalk right next to the street.
-
-As for food, Jewel has hotdogs, chicken sandwiches, and 10-piece chicken nuggets, for $1 each for lunch and dinner. Extremely good deal, and very filling.
 
 ### What good things happened to me?
 

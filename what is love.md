@@ -1782,11 +1782,9 @@ One time, when I was on the 8th floor of the Harold Washington Library in Chicag
 
 One time, I was at the Harold Washington Library, sitting at a desk on the 8th floor, outside the piano practice rooms. At a neighboring desk was an extremely suspicious man, so suspicious that I didn't trust leaving my laptop there while I went to the bathroom, but packed it up and brought it with me. At one point, I overheard an argument, so I took out my earbuds and listened, and looked around. One of the librarians, a fat woman, was arguing with a young woman about the usage of the practice piano room. The young woman had a child with her, presumably her little sister, who was coloring with crayons in the practice room. The librarian told her that the girl wasn't allowed in the room with the young woman unless she was involved in the piano practice. The young woman was pleading that it was just her little sister, and that she had to watch her in there. The librarian insisted that she not be in there. So I interjected and told the librarian that it's unreasonable to separate the girl from the young woman who was watching over her, having the girl instead sitting out with strangers where the woman can't keep her safe. The librarian still argued, but eventually said that she would use her discretion and allow it just this one time. (Why didn't she use that discretion at first?) I asked to see her supervisor so I could try to get her fired for her *awful* judgment, but she told me that her supervisor was off that day. She had such an arrogant demeanor for someone so incompetent. Later, after the young woman had finished her piano practice, she came up to me at my table, and thanked me for sticking up for her.
 
-### The end
+After a month, I began to lose all the hope and creativity I initially had when I first moved out. During the day, the pass the time, I spent my extra cash on snacks like cookies and soda and beer. I must have gained at least fifty pounds over the summer.
 
-Anyway, I moved back to my hometown.
-
-I'm still recovering from the trauma of being bullied and threatened, and losing a few friends and acquaintances and the respect of the general public. So you won't see me as much, as I'm taking a little time off.
+Eventually, all the positive feelings faded completely, and I decided to just move back to my hometown, and work on my book.
 
 ## Is toxic attractive?
 

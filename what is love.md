@@ -3499,6 +3499,9 @@ It didn't occur to me until years later that people could just travel to visit e
 
 
 
+TODO: use this
+
+But I also realized I've been trying to *deserve* love and friendship. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they simply *want* to be there, and for no other reason.
 
 
 

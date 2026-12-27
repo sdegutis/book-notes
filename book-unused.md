@@ -35,7 +35,6 @@ But so far, that's every women who's flirted with me. Maybe that's the whole pro
 > *The Princess Bride*
 
 
-But I also realized I've been trying to *deserve* love and friendship. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they simply *want* to be there, and for no other reason.
 
 
 While I'm writing this, I'm listening to Shepherd by Joep Beving. A year ago, I learned half of it on piano. But I have no one to play it for. So why learn the rest? Maybe the saints and angels in Heaven will appreciate it.

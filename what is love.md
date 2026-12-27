@@ -59,15 +59,15 @@ I had to find answers.
 
 This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-Who am I? Besides a Catholic convert, author, and somewhat shy software engineer, I'm nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest desires.
+Who am I? Nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest longings.
 
-But for precisely that reason, I think I have been the perfect person to write this book. I can sit in for the "everyman," so that most people can take my place with vague familiarity as they navigate the journey that this book documents. I allowed myself to experience the rawness of each situation I was in, and wrote down what I observed, including within myself, in its pure authenticity.
+Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. There are also a few chapters dedicated to the more interesting people I met during this year.
 
-Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. Each survey was simple. I would write a question on a poster board with a few answers, and hold out a marker. I didn't need to say anything, people would just come up to me and tally their answer.
+Each survey was simple. I would write a question on a poster board, write a few answers under it, and hold out a marker. I didn't need to say anything, people would just come up to me and tally their answer.
 
-I have left each chapter almost completely as they were at the time of writing. I think the rawness of this story is, in itself, an important part of its character. Therefore, I have left all the sentiments and thoughts I had at each moment fairly intact, to hopefully paint a clearer and more authentic picture of this journey, with all its ups and downs and warts and beautiful sunsets.
+I have left each chapter almost completely as they were at the time of writing, with all my thoughts and sentiments of the moment. I think the raw authenticity of this story is, in itself, an important part of its character.
 
-The story begins about a year ago, with the first surveys I did in downtown Chicago, at State and Randolph.
+The story begins about a year ago, with the first surveys I did in downtown Chicago, at the corner of State and Randolph.
 
 # Surveys
 

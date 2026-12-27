@@ -57,15 +57,15 @@ I had to find answers.
 > 
 > *The Princess Bride*
 
-This book is a story, made up of little stories. The story is my search for meaning, for purpose, for love, for friendship. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
+This book is a story, made up of little stories. The overall story is my search for meaning, for purpose, for love, for friendship. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
 Who am I? Nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest longings.
 
 Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. There are also a few chapters dedicated to the more interesting people I met during this year.
 
-Each survey was simple. I would write a question on a poster board, write a few answers under it, and hold out a marker. I didn't need to say anything, people would just come up to me and tally their answer.
+Each survey was simple. I would write a short question on a poster board, write a few answers under it, and hold out a marker. I didn't need to say anything at all. People would just come up to me and tally their answer.
 
-I have left each chapter almost completely as they were at the time of writing, with all my thoughts and sentiments of the moment. I think the raw authenticity of this story is, in itself, an important part of its character.
+I have left each chapter almost completely as they were at the time of writing, with all my thoughts and sentiments of the moment intact. I think the raw authenticity of this story is, in itself, an important part of its character.
 
 The story begins about a year ago, with the first surveys I did in downtown Chicago, at the corner of State and Randolph.
 
@@ -3483,9 +3483,9 @@ But being impatient and wanting to publish my book this upcoming week, and havin
 
 In the Prologue of this book, I told a true story that happened to me about 4 years ago. What I left out is what happened afterward.
 
-That night, after she left, I texted her a photo of Dick Cheney, telling her that it was a "dick pic." She sent me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
+That night, after she left, I texted her a photo of Dick Cheney, telling her that it was a "dick pic." She replied sending me a photo of the dinner she was making. I forget what else we said that night, but we were still vibing over text.
 
-But the next day I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never be able to see each other ever again. She texted back saying "that's weird as fuck" and "lose my number".
+But the next day, I was feeling sad that she would be moving soon. So I texted asking if there's any last thing she wanted to tell me, since we would never see each other ever again. She texted back saying "that's weird as fuck" and "lose my number."
 
 It didn't occur to me until years later that people could just travel to visit each other. I've never traveled or moved, so the thought just never crossed my mind.
 

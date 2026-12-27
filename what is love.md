@@ -1792,7 +1792,7 @@ After a month, I began to lose all the hope and creativity I initially had when 
 
 Eventually, all the positive feelings faded completely. All the endless possibilities that I once saw in the potential of the complete freedom of being homeless in Chicago, had slowly disappeared, like mist meeting the morning sun. This also made it harder to sell Terrible Advice, since people only approached me when I was visibly cheerful and approachable. So I was making less money, which was adding to my misery, and it became a cycle I couldn't break. I had largely forgotten about God and prayer at this point. I had forgotten to read the Bible, or even listen to the audio book New Testament I had been listening to every night for years.
 
-So I decided to just move back to my hometown, and work on my book.
+So I decided to just move back to my hometown.
 
 ## Homeless people I've met
 
@@ -1802,28 +1802,32 @@ So I decided to just move back to my hometown, and work on my book.
 
 ### The two travelers
 
-One day, while I was living in Chicago, I saw a couple sitting down, panhandling with an unusual sign. I told them about my book, and asked them a few questions. They said they met in high school (or earlier, I don't remember), and that they had a complicated and sometimes tumultuous relationship. They said that, the very night before, they almost broke up.
+One day, a few weeks after I moved to Chicago, I saw a couple sitting down, panhandling with an unusual sign, one geared towards making people laugh. They said they met when they were both young, and that they had a long and sometimes tumultuous relationship. They said that, the very night before, they almost broke up.
 
-I told them I was homeless and getting rained on sometimes, and they recommended buying a tarp, which is what they used. I offered them one of my poster boards for their sign, which they accepted. I offered to use my thick Sharpie markers, and they said they had markers of their own. I came back later and saw that the girl had drawn a cartoon on it with something witty. I never saw them again.
+I told them I was homeless and getting rained on sometimes, and they recommended buying a tarp, which is how they solved it. I offered them one of my blank poster boards for their sign, which they accepted. I offered to use my thick Sharpie markers, and they said they had markers of their own. I came back later and saw that the girl had drawn a very colorful cartoon on it with something witty. I never saw them again.
 
 ### The tent guy
 
-I saw him looking at porn one time under his little tent on his laptop. He was watching it with the laptop right next to the entrance of his makeshift tent, where anyone who passed by could see. It was about 9pm at night, so it seemed to me that almost nobody would see it. And I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
+One day late last summer, a little wooden pallet appeared near where I stand with my surveys, with a tarp over it. Over the next few weeks, it progressively grew more complex, and I realized a homeless man was living inside it, and had created a makeshift tent. He survived all winter with it, but after the winter, he was forced out of that spot, is what I heard. In either case, it was gone.
 
-I talked to him once, and he brought up God, but had very odd beliefs about God and religion. I found this to be true with nearly every homeless person I met, and nearly every drug addict I met, with some people being both.
+One night, while I lived in Chicago, I was walking past that spot, and I saw his laptop poking out of his tent. I was surprised he owned a laptop. But more surprising was what video was playing on his laptop: it was extremely graphic pornography. Completely visible to anyone who passed by. Fortunately, it was about 9 at night, so it wasn't likely to be seen by any children. I figured, if he would do it once, he would likely do it again, so he will eventually get caught. So I decided not to call the police or try to convince him to stop.
+
+I talked to him one time, and he brought up God, but had very odd beliefs about God and religion. I found this to be true with nearly every homeless person I met, and nearly every drug addict I met.
 
 
-### The mindless girl
+### The hollow girl
 
-I first met this young woman years ago on a trip to Chicago. She was homeless and asking for money for sanitary products, and I offered her to come live with me. She declined.
+I first met this young woman years ago on a trip to Chicago, during the same summer as the story from the Prologue. She was homeless and asking for money for sanitary products, and I told her to come live with me. She declined.
 
-The next I saw her was a rainy night while I was living in Chicago. My makeshift roof failed and I was getting rained on, so I stood soaking wet at one in the morning under a construction scaffold, wearing my coat but letting my shoes dry off, waiting for the rain to pass. This same young woman came up to me asking for a dollar for crack.
+The next I saw her was a rainy night while I was living in Chicago. My makeshift roof failed and I was getting rained on, so I stood soaking wet at 2am, under a construction scaffold, wearing my coat but letting my shoes dry off, waiting for the storm to pass. This same young woman came up to me asking for a dollar for crack.
 
-Her eyes were hollow now, she looked completely emaciated, and was missing teeth. I didn't recognize her at first. But shortly after she walked away, it clicked. So I ran after her, crossing the empty street. When I got to her, I asked if such and such was her name, and she began to run away from me. At that moment, a group of young women were passing by, saw her run from me, and began to loudly berate me and tell me to leave her alone, insulting and accusing me, and telling me to go find my shoes.
+Her eyes were hollow now, she looked completely emaciated, and was missing teeth. I didn't recognize her at first, but shortly after she walked away, it clicked. So I ran after her, crossing the empty street to catch her before she disappeared. When I got to her, I asked if such and such was her name, but, startled, she began to run away from me. At that moment, a group of young women were passing by, who saw her run from me, and began to loudly berate me and tell me to leave her alone, insulting and accusing me, and telling me to go find my shoes.
 
-I saw her again when I was in Taco Bell. She came up to me and again asked for a dollar. I called her by name and asked if she remembered me. She just repeated her request, eyes as hollow as the sky. I told her I was sorry for failing her years ago, and she just repeated her request robotically. I said something else I don't remember, and it seemed to get through to her, as she didn't repeat her request, but began to tear up, her face turning into a frown as she held back a river of tears somewhere deep within her soul. But she overcame that grace, and returned back to her robotic hollowness, and repeated her request once more before leaving.
+I saw her again when I was in Taco Bell. She came up to me and again asked for a dollar. I called her by name and asked if she remembered me. She just repeated her request, eyes as hollow as the sky. I told her I was sorry for failing her years ago, and she just repeated her request robotically. I said something else, and it seemed to get through to her, as she didn't repeat her request, but began to tear up, her lips starting to quiver as she held back a river of tears somewhere deep within her soul. But within seconds, she overcame that grace, and returned back to her robotic hollowness, and repeated her request once or twice more before leaving.
 
-The few times I saw here again were out in the morning, as she was walking around or laying down. One time I walked by and she was not modest, so I called out to her in a somewhat fatherly way to adjust her clothing, which, to my surprise, she immediately did, but without looking up at anyone.
+The few times I saw here again were out in the morning, as she was walking around or laying down. One time I walked by and she was not modest, so I called out to her in a fatherly way to adjust her clothing, which, to my surprise, she immediately did, but without looking up at anyone.
+
+Someone told me there's no hope for people like her, they're just gone. But there are stories of Jesus healing people with worse mental conditions than this, returning them entirely to their right mind. It is possible. There is hope.
 
 ### The crack head
 

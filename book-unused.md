@@ -466,13 +466,3 @@ There is a fundamental Catholic belief that any suffering you endure patiently f
 
 
 
-
-## The eccentric girl
-
-I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
-
-The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
-
-We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
-
-I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.

@@ -3405,6 +3405,16 @@ After we talked a bit more, I left, and she stuck around to chat with the cashie
 
 I emailed her asking if she had a suggestion for my next survey, and she said I should do one asking people if they have accepted Jesus as their Lord and Savior. I replied that such a survey would not suit my style, nor would it be an effective form of evangelization, but that she's welcome to come hang out with me while I do my next survey. She decided not to go. I emailed her and said I'm confident God does not want us to be together.
 
+## The eccentric girl
+
+I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
+
+The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
+
+We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
+
+I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.
+
 ## The poetry girl
 
 I forgot her name. During the Ad Hoc Art Exhibit, I met a young woman who said she sells poetry in the park. She stopped and looked at my sign with deep curiosity. I asked her what she thought gave art its value. She said this is a topic she personally thinks about a lot. She bought one, I suggested it could be worth $1 or even a pack of gum, and she gave me $10.

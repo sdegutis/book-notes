@@ -630,3 +630,29 @@ If Eve was the prototype for the mother of harlots,
 she must have also been incestuous, sleeping with her descendants,
 since all men on earth were from her womb, except Adam.
 
+
+
+
+
+
+
+
+
+
+God could have made physics work any way but he chose this way
+Why is snow white?
+
+Pornographers who get rich off lust are creating their own downfall
+You can't wave fresh meat in front of hungry dogs for long
+The dogs ate everything but the hands and feet of Jezebel
+
+Many men date just to avoid being lonely. Starting dating at 30 would avoid that. He learns how to love life early. They also avoid getting with a woman who will take advantage of his lust.
+
+Teaching children right from wrong and to avoid sinning is only half the battle. Parents must suffer to purchase grace for their children to succeed in resisting temptation.
+
+Seems to me a man is naturally grave and a woman is naturally levity.
+He needs this to be a provider and she needs this to brighten the household.
+They balance each other.
+The man's job is to die for his wife as Christ died for the Church.
+Thus the man is grave.
+

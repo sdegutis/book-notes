@@ -1732,31 +1732,25 @@ To start with, I had used some scrap wood and a tarp to construct a little roof 
 
 But this was short lived. After two months, the police essentially had me move, though I was convinced I wasn't breaking any laws. But I wasn't about to go to Cook County Jail, no thanks. So I had to become minimalist again, and remind myself that Heaven is my true home. It wasn't working out anyway, as rain kept seeping through a hole in the roof and flooding the ground I was sleeping on, soaking my wool coat and waking me up. I then began to just find little awnings that weren't occupied, and sleep under those. A small piece of land that you can own or rent really is needed in this life. But I was still able to stash my laptop briefcase behind that area while I walked around during the day. Thieves are generally lazy and lack imagination, so just the slightest bit of creativity outsmarts them, and they never found it.
 
-
-
-
-
-### What good things happened to me?
-
 Several times, I would wake up to find food, water, or money next to me.
 
-I met a few friends who, even after I told them I was homeless, still accepted me.
+I met a few friends who, even after I told them I was homeless, still accepted me, and treated me like a normal person, with respect and dignity. On the other hand, several people who used to talk to me regularly, once they saw me sleeping outside, never spoke to me or made eye contact with me again.
 
-One man, who worked in IT, stopped one morning on the way to work, to have a conversation with me. The whole time, he treated me like a normal person, which was unusual.
+One man, who worked in IT, stopped one morning on the way to work, to have a conversation with me. The whole time, he treated me like a normal person, which was very nice.
 
 One young woman, on the way to work in the morning, asked if she could pray over me. So we held hands and she prayed a sincere prayer for me. She also gave me $20.
 
-Woke up one morning near the construction site I was sleeping near, to overhear two construction guys talking. They had one of my old signs inside the construction site for some reason (I didn't put it there), and one said to the other, "yeah, he does Awkward Small Talk for $2."
+I saw a priest who I knew from another town, and after he asked why I was there, and I told him he was homeless, he seemed fairly indifferent, and gave me $20.
 
-More good things happened, but I'll save that for my book.
+I woke up one morning near my ad hoc private domicile, to overhear two construction guys talking. They had one of my old signs inside the construction site for some reason, which was odd because I hadn't put it there. I could hear one saying to the other, "yeah, he does Awkward Small Talk for $2." I guess he was explaining who this odd guy sleeping on the other side of the construction wall was.
 
-### What bad things happened to me?
+Obviously it was humiliating to sleep outside on the sidewalk. But I chose to just allow it to help me have humility and build character, to the best of my ability.
 
-Obviously it was humiliating to sleep outside on the sidewalk. This was very emotionally painful for me.
+Because I was now in Chicago and didn't have to catch a train, I decided I could start selling Terrible Advice over by the bars late at night. I made much more money doing this. But I also got flirted with several times, which was unfortunate, since I'm trying to be a faithful Catholic.
 
-A few people I knew, when they saw me being homeless, were visibly uncomfortable, and it clearly ruined the relationship. People have the belief that, if you're homeless, you're either on drugs or have a mental illness. In general they're right. That's basically every other homeless person I saw except me.
+For example, once, an attractive woman came directly up to me, unusually close, and asked me for terrible advice, in a somewhat flirty way. I asked what she needed me to help solve the wrong way, and she said she was needed help finding a good man. I told her I would give her two pieces of advice. First, she needed to find a toxic man who would use her for her body, and be emotionally unavailable. She agreed. "The second part," I continued, "is that you're in luck, I found him, and he's standing right in front of you," I said, as I pulled out my phone to get her number. "That was smooth," she said, smiling and reaching for my phone. But I put it away, explaining that I'm a Catholic and can't actually live that life.
 
-Many women (and some men) flirted with me when I was selling Terrible Advice by the bars. I'm listing this in the bad section for two reasons. First, not a single person out there is my type. I've never been a bar or nightlife kind of person, which is relatively incompatible with Catholicism. Second, even though I am hoping for true love, I would want it to be *romantic but celibate*, modeled after the marriage of the Virgin Mary and St. Joseph, who were both celibate virgins their whole lives, even during marriage, yet were *deeply* in love. This was a choice they each individually made before marriage, having no interest in physical pleasures, only spiritual ones. (Either would have yielded to the other if asked, and happily, given they were the most attractive people alive.) I do not plan on getting married ever again, and the appeal of sex has worn off long ago. I've all but lost hope that I'll ever find such a woman, who wants to fall in love, but without sex or marriage.
+Fortunately, it wasn't *too* often that I would get flirted with to that extent. Maybe half a dozen times all summer, where I would be off to the side, relighting my cigar, and be approached by a group of young people, one of which was flirting and inviting me to come to the bar with them. I never did.
 
 One night when I was sleeping, I woke up and found two water bottles next to me. Apparently someone gave them to me, how nice of them. I went back to sleep. I woke up again, because a group of black teenage girls were pouring those water bottles on me.
 

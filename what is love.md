@@ -3129,7 +3129,7 @@ Then for her to text like this out of nowhere, it was just the nail in the coffi
 
 ## The old man
 
-In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, talking with the 5am coffee group often, but regularly hanging out with the 7am coffee group.
+In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, often visiting the 5am coffee group often, but regularly hanging out with the 7am coffee group.
 
 He recently began to go to college again to get his degree, because he was fired from teaching first graders for not having proper credentials to do so. He told me about his methodology to teach them, and how proud he was of his ability to get first graders reading whole paragraphs by the end of the year.
 
@@ -3387,16 +3387,6 @@ I saw this same woman one night during the summer, during my *Homeless 99 Days i
 
 The same young man who came up and joined our very first discussion about philosophy, I saw him again a few times over the past year. One of those times I told him about this incident, and how occasionally I regretted my decision to not take her up on her offer, because she was *incredibly hot* and *unusually pretty*, but that ultimately I know my decision to decline was for the best.
 
-## The worse advice girl
-
-The most recent person I met was a young woman, who came out holding a sign that said "even worse advice, $2". She told me she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
-
-We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
-
-As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later, and I asked for the photo her friend took of us. We texted a little more, and made tentative plans to hang out after her finals were over.
-
-But being impatient and wanting to publish my book this upcoming week, and having a feeling of eager excitement, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
-
 ## The teacher
 
 This woman was fairly eccentric, a little younger than me. I first met her when I was selling terrible advice, she walked up to me and some young women as I was giving them terrible advice they paid for and were enjoying. She joined into the conversation very comfortably but somewhat awkwardly.
@@ -3414,16 +3404,6 @@ I asked for her phone number and she said she doesn't have one, only an email. S
 After we talked a bit more, I left, and she stuck around to chat with the cashier at Panera about her students. I still couldn't tell whether she was homeless, but that wasn't a big concern of mine, as she seemed sane.
 
 I emailed her asking if she had a suggestion for my next survey, and she said I should do one asking people if they have accepted Jesus as their Lord and Savior. I replied that such a survey would not suit my style, nor would it be an effective form of evangelization, but that she's welcome to come hang out with me while I do my next survey. She decided not to go. I emailed her and said I'm confident God does not want us to be together.
-
-## The eccentric girl
-
-I met a young black woman about five years ago in my town. It was late at night, I was at a gas station, and she was a young woman on bicycles with a much older man. I saw her again at the library getting some of the free food.
-
-The next time I saw her, and really spoke to her, was on the train back to my hometown. I told her I thought she was cute, and we hung out a few times. She was fairly eccentric, almost always using big body language or speaking in characters or with accents, as her ordinary means of communication. That wasn't my style but I also didn't mind it.
-
-We talked over dinner a few times, about our hopes and dreams and worries. She said she started going to college, though I forgot what for. She said she eventually wanted to live a quiet life on a farm. She was extremely political and had attended some local meetings for a certain obscure political party. She bought a 7 string guitar and loved heavy metal among other genres. We liked a few of the same Slipknot or System of a Down songs, though she didn't like the White Zombie song I liked. She was always high on weed, although I suggested she should live life without it, and to my surprise, she actually did quit.
-
-I tried to sell her my car for cheap before I moved to Chicago for the summer, but she said she didn't have any money at all. That was the last I heard from her or saw her. Someone told me she was doordashing now.
 
 ## The poetry girl
 
@@ -3476,6 +3456,16 @@ This young woman came up to me, I forgot her name by now. She was on the phone, 
 I threw my sign away and we went into the AMC and went up the escalators to see the movie, while she told me she was really into ancient mythology, and told me things about these characters I didn't know. We got some snacks (she said she was allergic to popcorn so she got something else) and I paid for all of it with my Terrible Advice money.
 
 When we got into the theater I could barely make out what she was saying. The movie started, and I wasn't sure whether she was the kind of person who wanted to talk about the movie during the movie or not. So I just sat there awkwardly looking at the movie, and didn't glance her way once throughout the whole thing. It was painfully awkward. At the end, we just shook hands and parted ways. The movie kinda sucked, too.
+
+## The worse advice girl
+
+The most recent person I met was a young woman, who came out holding a sign that said "even worse advice, $2". She told me she had been waiting for me to come sell terrible advice so she could bring the sign out, but that I kept disappearing every time she saw me and went to grab her sign.
+
+We talked for a bit while holding our signs, and two customers came up and bought some advice from us. I tried to give her all the money I made but she stuffed it into my coat pocket. She said she was thinking of dropping out and going toward psychology.
+
+As she was leaving, and I was saying goodbye, she suggested we exchange information, so I gave her my number. She texted me a few hours later, and I asked for the photo her friend took of us. We texted a little more, and made tentative plans to hang out after her finals were over.
+
+But being impatient and wanting to publish my book this upcoming week, and having a feeling of eager excitement, I sent her a wall of text explaining that for my book I wanted to try to fall in love while being celibate, and asked if she was down. Naturally, she said no, and that it doesn't sound enjoyable at all. I haven't heard from her since, and I deleted her number like I always delete everyone's number.
 
 ## The girl from the Prologue
 

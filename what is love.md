@@ -1786,7 +1786,7 @@ After a month, I began to lose all the hope and creativity I initially had when 
 
 Eventually, all the positive feelings faded completely. All the endless possibilities that I once saw in the potential of the complete freedom of being homeless in Chicago, had slowly disappeared, like mist meeting the morning sun. This also made it harder to sell Terrible Advice, since people only approached me when I was visibly cheerful and approachable. So I was making less money, which was adding to my misery, and it became a cycle I couldn't break. I had largely forgotten about God and prayer at this point. I had forgotten to read the Bible, or even listen to the audio book New Testament I had been listening to every night for years.
 
-So I decided to just move back to my hometown, work on my book, and start fresh.
+So I decided to just move back to my hometown, and work on my book.
 
 ## Homeless people I've met
 
@@ -1886,6 +1886,70 @@ The last time I saw him, I was playing chess with the chess player next to Walgr
 I only saw her a few times during the summer when I lived in Chicago. Maybe twice. The first time I saw her, she was with a man and I didn't know she was a hooker. They sat down next to me, and she told me they were together. They were sitting down in death alley, and it was late at night. I offered them a beer and they declined, saying beer does nothing to them now, and they proceeded to smoke crack out of a crack pipe. I immediately got up and left.
 
 Later, probably another night, she came up to me again and asked for money. I told her I only had $5 on me, and she offered sexual acts for it. I told her I was only looking for love, not sex, and suggested she would be happier if she found true love. I asked if she believed in true love like in the fairy tales, and she said no. I told her I could get sex for free if I wanted, and she scoffed, saying what she has to offer is far better than free sex. She eventually left when she realized I wasn't going to pay for sex.
+
+### The weed guy
+
+There's a homeless guy I've known in my hometown for a few years, since he practically lives at the McDonald's. He's friendly to everyone, complimenting people liberally.
+
+Once, last winter, he got a girlfriend, and they were inseparable. Eventually she got a place and they moved in together. Then during winter, he was back by himself. He says she was a psycho and a meth addict. He couldn't convince her to just be cool with him until winter was over.
+
+Then, as this winter was starting, he meets another woman, a taxi driver. He seemed absolutely smitten. I asked if he thinks it's true love, and he said absolutely. He said the girl wants nothing from him. That every other person always wants something from you, but she wants nothing from him.
+
+He said it makes him want to get up and get a job, to get out and do something, and that he's already putting together his resume and applying for jobs. He said every guy acts manly, but as soon as they get physical touch from a woman, even just on the back of the neck, he melts, because men need this kind of physical affection. I think he might be right.
+
+Then one day, he's back at McDonald's. He says they're still together, but he just needs space. But then he proceeds to tell me about how the cops were called because he was being loud like he always is, and how he taunted them because he doesn't have a criminal record and wasn't breaking any laws. Later, I see him again and he says he's back there. But on another day, he says they had another argument, and as he was packing up his tent and things, she said he could keep it in the garage, telling him "we will have bad days."
+
+Over the past year, he told me about how the homeless people in this town get help from a certain woman who uses government money to run certain programs. Every week they get a place to shower, and they can get free tents, bicycles, and clothing. And for Christmas, they get a hotel room for a week, and also any day that it falls below a certain temperature. I don't know what government program she works with, but they all refer to her by name. He also told me that all the homeless people in this town are rock smokers, meaning they're on crack.
+
+### The meth guy
+
+Another guy I met in my hometown. He was one of the new homeless guys that started coming into the local McDonalds. He was from out of town, and unlike every other homeless person I met there, he was extremely intelligent, keeping up with me at every point.
+
+That caused me to want to be friends with him, except his morals were fairly incompatible with mine. He told me a few times that I should kill myself, or asked why I didn't. He once used the word nigger around me to gauge my response. And he told me I was stupid for believing spirits are real.
+
+He said in the past he did fentanyl and lived, and told me it must be for a reason. I couldn't tell if he was trolling me based on my belief in fate and destiny which I imprudently revealed to him early on.
+
+In his journey to escape his temporary homelessness, which he kept calling "ascending," he said he wanted to join a band. He showed me the kind of music he likes and it was absolutely incompatible with my taste. But he kept insisting I join a band with him and move with him out of my hometown.
+
+One morning, he decided to test his boundaries with me for some reason. So he started pretending like he was going to unplug my earbuds from my laptop, while I was working on it at McDonald's. I ignored him, until he actually grabbed the power cord, at which point I grabbed his finger and tried to bend it as far back as I could, but he turned his hand and made it difficult, so I just let him go. He left, and I later found out that, after this, he went to start a fight with another homeless person in this town around their tents, but that other one went to grab his ax from his tent, at which point this one ran off. I found this out because I saw bruises on him next time I saw him, and asked about it. I guess he was just in a mood to start trouble that day.
+
+He told me at one point that he creates new accounts in the Taco Bell app, with new emails, to get free food. I respected how much of a problem solver he was, even though I despised his morals.
+
+One day, when I was selling Premium Snowballs for $1 each in Chicago, he decided to come with me after I had invited him a few times. He met a few of my friends out there and I vaguely remember he was trolling them.
+
+He went to get on his train to St. Louis, and I accompanied him, but he missed boarding time by a minute or two. Later he told me he just slept outside on the edges of Chicago Loop in alleys, and only for little bits at a time, being relatively cold and concerned for his well being. He said it's much easier to be homeless in the suburbs.
+
+A day or two later, I saw him again in my hometown. He said he was going back to St. Louis again soon, and told me about the girl he lost by his own fault, who he plans to win back over. He left shortly after that, and his phone number stopped working. He told me that everyone gets a second phone to give to people, and suggested I do the same when I was reluctant to give him my number. I've never heard from him since.
+
+### The blonde guy
+
+Another guy who briefly lived in my town. He was conventionally handsome and charismatic and comfortable talking to anyone. He was coming to the library while I was here working, and went to the same gym I did, just to shower. He told me he was living out of his car.
+
+He kept trying to push his YouTube channel, some typical Protestant evangelization effort, not just onto me but onto every random person he saw at the library. He was very eager to debate religion, and clearly fairly well studied. We talked about several points of Catholicism vs Protestantism, and he was quoting the Bible almost as well as I was. At one point he even tried to sucker an old lady at the library into a religious debate with him, to prove to her that her beliefs were wrong, at which point I intervened to try to convince him how pointless that would be.
+
+He seemed to have an emotional instability that is probably why he ended up sleeping in his car. Once when I was eating some chips in the library, he demanded loudly from across the room that I should stop eating and follow the library's rules. When I asked if he was ever in life for my book, he began to tear up and said he's not ready to talk about it. That could well have been him trolling, though, as he seemed generally as intelligent as the meth guy.
+
+One day I asked if he was ready to discuss his views on love and life. These are some of his more interesting takes. He believes in abstaining until marriage, though he admits he doesn't follow that strictly. He was okay with taller women. He'd only be with a Christian woman or someone willing to convert. He thinks women are mostly gold diggers. He said, in disagreements, the woman should listen to the man, and also never be leaders or pastors. He believes men are wired to be self sacrificing.
+
+I last saw him just before I moved to Chicago, and didn't see him when I moved back.
+
+### The homeless witches
+
+In my hometown I've met or at least seen most of the homeless people that come through here. Three out of the five homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
+
+### The duster guy
+
+A homeless man I met in my hometown years ago, because he's often at the McDonald's. Last winter, I sat down and talked with him for a while. We were about the same age, and so we both grew up playing the same video games and watching the same movies. It was a fun little trip down nostalgia lane, and helped me to see him as a person just like me.
+
+When I asked what he wanted out of life, if he could have anything he wanted, he said he wanted to get married and have a family. He has a smart phone, like almost all homeless people do, and he was often looking up cheap ways to buy land or small cottages out in the woods.
+
+He told me about how, when the temperatures got extremely cold a few years ago, he tried several different things, but the only thing that worked was buying several comforters for $2 each at the local thrift store, and stacking about 5 of them on top of each other. He said that, under these, it felt like a sauna, even in negative temperatures.
+
+Apparently he gets about $1,100 from social security checks every month. He told me he was diagnosed with schizophrenia. The weed guy told me that this guy used to use those checks to buy all the homeless people things or just give them $100 each. Now he just spends it all on computer duster cans, which he huffs, and then goes out panhandling for the rest of the month to afford more dusters.
+
+A few weeks before I moved to Chicago, he told me he was going to get a job doing DoorDash. I offered to sell my car to him. He was enthusiastic about it at first, but eventually changed his mind last minute.
+
+A few days before I moved to Chicago, he walked past my table at McDonald's as I was sketching, and said to me, "why do you keep trying to draw? You're not good at it. You should just give up." He wasn't angry at me, he didn't have the slightest hint of hatred or malice in his eyes, he was simply speaking from the heart.
 
 ## Is toxic attractive?
 

@@ -656,3 +656,15 @@ They balance each other.
 The man's job is to die for his wife as Christ died for the Church.
 Thus the man is grave.
 
+
+
+
+
+Young men are being trained by incompetent women to do things the wrong way.
+Porn is also ruining their minds and souls and making it all worse.
+Fathers are letting their daughters become little whores in college.
+
+
+
+
+

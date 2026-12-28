@@ -1941,19 +1941,21 @@ I tried a few months later, but his phone number stopped working. He told me tha
 
 ### The blonde guy
 
-Another guy who briefly lived in my town. He was conventionally handsome and charismatic and comfortable talking to anyone. He was coming to the library while I was here working, and went to the same gym I did, just to shower. He told me he was living out of his car.
+Another guy who briefly lived in my town. He was conventionally handsome and charismatic, and comfortable talking to anyone. He was coming to the library while I was here working, and went to the same gym I did, just to shower. He told me he was living out of his car.
 
-He kept trying to push his YouTube channel, some typical Protestant evangelization effort, not just onto me but onto every random person he saw at the library. He was very eager to debate religion, and clearly fairly well studied. We talked about several points of Catholicism vs Protestantism, and he was quoting the Bible almost as well as I was. At one point he even tried to sucker an old lady at the library into a religious debate with him, to prove to her that her beliefs were wrong, at which point I intervened to try to convince him how pointless that would be.
+He kept trying to push his YouTube channel on me, some typical Protestant evangelization effort, and not just onto me, but onto every random person he saw at the library. He was very eager to debate religion, and clearly fairly well studied. We talked about several points of Catholicism vs Protestantism, and he was quoting the Bible almost as well as I was. At one point, he even tried to sucker an old lady at the library into a religious debate with him, to prove to her that her beliefs were wrong. I butted in to tell him how stupid such an idea was, since she was a rather simple old lady who could never understand what he was saying.
 
-He seemed to have an emotional instability that is probably why he ended up sleeping in his car. Once when I was eating some chips in the library, he demanded loudly from across the room that I should stop eating and follow the library's rules. When I asked if he was ever in life for my book, he began to tear up and said he's not ready to talk about it. That could well have been him trolling, though, as he seemed generally as intelligent as the meth guy.
+He seemed to have an emotional instability that is probably why he ended up sleeping in his car. Once, when I was eating some chips in the library, he demanded loudly from across the room that I should stop eating and follow the library's rules. When I asked if he was ever in love, he began to tear up and said he's not ready to talk about it.
 
-One day I asked if he was ready to discuss his views on love and life. These are some of his more interesting takes. He believes in abstaining until marriage, though he admits he doesn't follow that strictly. He was okay with taller women. He'd only be with a Christian woman or someone willing to convert. He thinks women are mostly gold diggers. He said, in disagreements, the woman should listen to the man, and also never be leaders or pastors. He believes men are wired to be self sacrificing.
+Eventually, I was bored and sick of him, so I asked if he was ready to do an interview for my book, to discuss love and life. These are some of his more interesting takes. He believes in abstaining until marriage, though he admits he doesn't follow that strictly. He was okay with taller women. He'd only be with a Christian woman or someone willing to convert. He thinks women are mostly gold diggers. He said, in disagreements, the woman should listen to the man, and should never be leaders or pastors. He believes men are wired to be self sacrificing.
 
 I last saw him just before I moved to Chicago, and didn't see him when I moved back.
 
 ### The homeless witches
 
-In my hometown I've met or at least seen most of the homeless people that come through here. Three out of the five homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
+In my hometown, I've met or at least seen most of the homeless people that come through here. About two thirds of the homeless women who have come here over the past year have either admitted to doing Tarot cards, or were visibly watching Tarot card videos on social media while in McDonald's.
+
+One of them is an insane white haired lady, who starts arguments with everyone and seemingly got kicked out of that McDonald's for it. Another is an extremely manipulative older woman who seems to have gotten a job and is getting back on her feet. Another is a woman I've seen only a few times last winter, sleeping in her car and coming in only in the morning.
 
 ### The duster guy
 
@@ -1961,13 +1963,13 @@ A homeless man I met in my hometown years ago, because he's often at the McDonal
 
 When I asked what he wanted out of life, if he could have anything he wanted, he said he wanted to get married and have a family. He has a smart phone, like almost all homeless people do, and he was often looking up cheap ways to buy land or small cottages out in the woods.
 
-He told me about how, when the temperatures got extremely cold a few years ago, he tried several different things, but the only thing that worked was buying several comforters for $2 each at the local thrift store, and stacking about 5 of them on top of each other. He said that, under these, it felt like a sauna, even in negative temperatures.
+He told me about how, when the temperatures got extremely cold a few years ago, he tried several different things to keep warm at night, but the only thing that worked was buying several comforters for $2 each at the local thrift store, and stacking about 5 of them on top of each other. He said that, under these, it felt like a sauna, even in negative temperatures.
 
-Apparently he gets about $1,100 from social security checks every month. He told me he was diagnosed with schizophrenia. The weed guy told me that this guy used to use those checks to buy all the homeless people things or just give them $100 each. Now he just spends it all on computer duster cans, which he huffs, and then goes out panhandling for the rest of the month to afford more dusters.
+Apparently he gets about $1,100 from social security checks every month. He told me he was diagnosed with schizophrenia. The weed guy told me that this guy used to use those checks to buy all the homeless people things or just give them $100 each. Now, he just spends it all on computer duster cans, which he huffs, and then goes out panhandling for the rest of the month to afford more dusters.
 
-A few weeks before I moved to Chicago, he told me he was going to get a job doing DoorDash. I offered to sell my car to him. He was enthusiastic about it at first, but eventually changed his mind last minute.
+A few weeks before I moved to Chicago, he told me he was going to get a job doing DoorDash. I offered to sell my car to him. He was enthusiastic about it at first, but eventually changed his mind.
 
-A few days before I moved to Chicago, he walked past my table at McDonald's as I was sketching, and said to me, "why do you keep trying to draw? You're not good at it. You should just give up." He wasn't angry at me, he didn't have the slightest hint of hatred or malice in his eyes, he was simply speaking from the heart.
+A few days before I moved to Chicago, he walked past me at McDonald's as I was sketching, and said to me, "why do you keep trying to draw? You're not good at it. You should just give up." He wasn't angry at me. We had no "beef." He didn't have the slightest hint of hatred or malice in his eyes. He was simply speaking from the heart.
 
 ## Is toxic attractive?
 

@@ -146,6 +146,7 @@ I suppose my Epilogue will be about how I failed to, instead.
 Anyway, I put together a little montage of strangers kissing and falling in love, on my YouTube channel @ChicagoSignGuy. None of it is staged, almost all of it is borrowed from clips of people who did these as candid social experiments.
 
 
+I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
 
 
 

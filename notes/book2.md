@@ -668,6 +668,21 @@ Fathers are letting their daughters become little whores in college.
 
 
 
-I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
+A sharp mind among idiots is wasted
+A wise man among fools is unwanted 
+
+In hell there is no water.
+Experiment thirsty people drank off mopped floor
+Physical thirst will lick toilet bowls and eat wet shit
+Spiritual thirst for impossibility: wrong can be right
+
+
+
+St. Francis de Sales mentions that the ancient philosopher Pliny said
+women wear earrings because they like the sound of the jingling.
+But the saint, giving the example of Rebecca from the Old Testament,
+says they're mystically attracted to it because it signifies
+their obedience and submission to their husbands and his word.
+
 
 

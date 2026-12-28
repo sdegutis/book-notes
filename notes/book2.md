@@ -668,3 +668,6 @@ Fathers are letting their daughters become little whores in college.
 
 
 
+I am defeated. I am too broken. I am going to stop trying to make friends. I will publish my book, and live out my days in quiet isolation.
+
+

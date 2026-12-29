@@ -245,7 +245,11 @@ Yet the question still remains of what to do to help the poor and needy. Today, 
 
 ### Death and Conflagration
 
-As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautiful. Neither the movie nor the wikipedia article do his art any justice. I had to hunt around to find the more beautiful things he painted. And one of my favorite art pieces (of all time) is *Death and Conflagration*, the center part of a triptych, which shows what seems to be a cloaked skeleton on a horse, holding a lit torch, blowing fire and trailing smoke, forming a pursuing dragon. Not only is it aesthetically breathtaking to me, but it reminds me of the fleeting nature of this reality and our own comfortable lives.
+> "One can easily see, that something transcends him, takes him out of himself. But defining it is much harder. Is it only melancholy? Or indeed something supernatural?"
+>
+> "Look at that Christ, for instance. Of course, he's cautious here. But don't you think, mother, that it reveals to us the immense tension within the artist?"
+
+As an aside, some of Adam Chmielowski's art is quite dark and hauntingly beautiful. Neither the movie nor the wikipedia article do his oeuvre any justice. I had to hunt around to find the more beautiful things he painted. And one of my favorite art pieces (of all time) is *Death and Conflagration*, the center part of a triptych, which shows what seems to be a cloaked skeleton on a horse, holding a lit torch, blowing fire and trailing smoke, forming a pursuing dragon. Not only is it aesthetically breathtaking to me, but it reminds me of the fleeting nature of this reality and our own comfortable lives.
 
 ## Are soul mates real?
 

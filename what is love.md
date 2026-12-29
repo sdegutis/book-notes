@@ -3519,11 +3519,11 @@ I began to remember the divorce I filed. I began to remember trying and failing 
 
 I began to remember losing my last software client to AI, and spending a year writing software nobody ever bought. I began to remember getting a fast food job, and living in the half-furnished attic of an eccentric 80-year-old war veteran, barely able to afford food. I began to remember sleeping in hotels, and rundown houses with shady roommates, and eventually even sleeping in my car.
 
-I began to remember the book I had written and published within two months, an overnight best seller, and how priests were divided on whether God approved of it, despite it being my only means of surviving. I began to remember how absolutely useless every priest was in giving me *any* kind of guidance on what to do now. I began to remember wasting all remaining my savings on wine and pizza in my purposelessness, confusion, and despair.
+I began to remember the book I had written and published within two months, an overnight best seller, and how priests were divided on whether God approved of it, despite it being my only means of surviving. I began to remember how absolutely useless every priest was in giving me *any* kind of guidance on what to do now. I began to remember wasting all my remaining savings on wine and pizza in my purposelessness, confusion, and despair.
 
 And I finally remembered two promises I made.
 
-The second was seven years ago. I had given up on finding happiness in this life, so I began to serve God through little sacrifices, finding more and more enjoyment in it. And then one day, I read that a Catholic can enlist in the army of God, and submit himself to the complete authority of the Blessed Virgin Mary, the Mother of God, who even Jesus obeys, and that she would provide for all his needs. So I did this. I consecrated myself to Mary, under her title of the Immaculate Conception, asking her to send me any and all sufferings she pleased, in order to help pay off the debts of whoever she thought needed it most.
+The second promise was made seven years ago. I had given up on finding happiness in this life, so I began to serve God through little sacrifices, finding more and more enjoyment in it. And then one day, I read that a Catholic can enlist in the army of God, and submit himself to the complete authority of the Blessed Virgin Mary, the Mother of God, who even Jesus obeys, and that she would then provide for all my needs. So I did this. I consecrated myself to Mary, under her title of the Immaculate Conception, asking her to send me any and all sufferings she pleased, in order to help pay off the debts of whoever she thought needed it most on earth or in Purgatory.
 
 That's when everything began to go wrong. I lost my job, my wife, my children, my house, the respect of everyone I knew, and in word, everything.
 
@@ -3539,6 +3539,4 @@ But it seemed too simple, too easy, not challenging enough, not big or important
 
 And then, in the same year that I had made my promise to Mary, I remembered these words again. And I made a promise to my children, while listening to *I Promise* by Alex Kozobolis, that I would do everything I could to be a good father to them, to protect them and provide for them.
 
-I seemed to have failed, and there seems to be little hope that I could succeed. But it is not over yet. I am still here. So I will write to them. I will write two more books. That is how I will fulfill my promise.
-
-Then I will be Sydney Carton for them.
+I seemed to have failed. But it is not over yet. I have not fulfilled my obligation yet. I will write two more books. That is how I will fulfill my promise. Then I will have become Sydney Carton, as I should have many years ago.

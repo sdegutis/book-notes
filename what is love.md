@@ -1679,17 +1679,6 @@ A few people who said no, I think they were trolling, just to add to the "No" ca
 
 *August 22, 2026*
 
-- first day, art, bible students
-- charcoal drawings at library
-- lost my bag a few days later
-
-- go to gym early to shower and go bathroom
-- black homeless man peeing 4am by door
-- well dressed man 4am walking around
-
-
-
-
 In the spring of 2026, I chose to move to Chicago with nothing but my clothes and my briefcase, and become a homeless person out there indefinitely.
 
 Why would anyone voluntarily do this, you ask? A few reasons.

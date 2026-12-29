@@ -2829,7 +2829,7 @@ There was a discussion about whether redemption means being rehabilitated, or pa
 >
 > Rich: "What if they haven't got any sense?"
 >
-> Cromwell: "What, none at all? Oh, why, then they're only fit for heaven."
+> Cromwell: "What, *none at all?* Oh, why, then they're only fit for heaven."
 >
 > *A Man For All Seasons (1988)*
 
@@ -3494,7 +3494,7 @@ It didn't occur to me until years later that people could just travel to visit e
 # Epilogue
 
 > "It is a far, far better thing that I do, than I have ever done; it is a far, far better rest that I go to, than I have ever known."
->
+> 
 > Sydney Carton, *A Tale of Two Cities*
 
 

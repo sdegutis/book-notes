@@ -686,3 +686,4 @@ their obedience and submission to their husbands and his word.
 
 
 
+"And then she said, 'I cannot promise that you'll be happy in this life, but you will be in the next.'"

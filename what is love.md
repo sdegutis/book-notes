@@ -2520,10 +2520,6 @@ Last Kiss by Pearl Jam. It's a song of a man who lost his sweetheart in a car ac
 > 
 > Thomas: "Then God can arrest him."
 > 
-> Alice: "While you talk, he's gone!"
-> 
-> Thomas: "And go he should, if he were the devil himself, until he broke the law!"
-> 
 > *A Man For All Seasons (1966)*
 
 *October 18, 2026*

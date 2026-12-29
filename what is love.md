@@ -9,7 +9,7 @@ layout: my-fancy-layout
 
 It was a beautiful, sunny afternoon. I was walking through the city in a great mood, feeling like I could be every man's best friend and any woman's dream. The skies were clear, I had money to waste, and a little wine was already flowing through my veins.
 
-There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a twenty five year old with an laid back, alternative aesthetic.
+There were so many people relaxing, chatting, reading, taking in the scenery, just enjoying the summer day. Being in a silly goofy mood, I sat down next to a genuine cutie, a twenty five year old with a laid back, alternative aesthetic.
 
 "Did it hurt?" I prompted. "Did what hurt?" she asked, knowing full well I was about to use a cheesy pick-up line about how she must have fallen from heaven.
 
@@ -51,7 +51,7 @@ It was one of the most fun days of my life, and at the same time one of the most
 
 I had to find answers.
 
-# Introduction
+# Preface
 
 > "What is this? Are you trying to trick me? Is this a *kissing book?*"
 > 

@@ -1,5 +1,6 @@
 ---
 layout: my-fancy-layout
+permalink: /index.html
 ---
 
 

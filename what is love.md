@@ -155,7 +155,7 @@ This survey came about because I was wondering about the nature of friendship an
 
 There is something special, almost magical, about being accepted and loved by someone. But it seems like that feeling wouldn't happen if they accepted you no matter what. Inversely, it hurts a lot when you want a relationship of some kind, but are rejected.
 
-Both of these seem to imply, at least to me, that the acceptance or rejection is based on qualities in the person. I don't know where I'm going with this. I'll probably come back and edit it later.
+Both of these seem to imply, at least to me, that the acceptance or rejection is based on qualities in the person. I don't know where I'm going with this. I'll probably come back and edit it later. *Addendum: Nope.*
 
 ## Are you in despair?
 
@@ -3499,40 +3499,46 @@ It didn't occur to me until years later that people could just travel to visit e
 > 
 > Sydney Carton, *A Tale of Two Cities*
 
+If this chapter had a song of the day, I think it would be *Wolves* by Angus MacRae, which portrays the feeling I have while writing it.
 
-SONG OF THE DAY: Wolves by Angus MacRae
+This past year has been a strange and beautiful one for me.
 
+I learned that I had been trying to*deserve* love and friendship. Yet when I see couples or groups of friends, it's clear that they're there because they *want* to be there, because they enjoy each other's company, and for no other reason.
 
-TODO: use this
+I learned that a surprising number of people feel anxious, lonely, unworthy of love or respect, or like complete losers. But I learned that the right people will appreciate you simply for who you are, and support you along your journey in life, if you just be your honest, natural self, and are open to meeting people, and give them a chance to like you. Only then will you find friends and fall in love.
 
-But I also realized I've been trying to *deserve* love and friendship. Yet when I see couples, or a group of friends hanging out, it's clear that they're there because they simply *want* to be there, and for no other reason.
+I learned that soul mates probably aren't a real thing, but it's not hard to find someone compatible enough, that you can both turn a spark of love into a burning flame. I learned also that friendship and romance take commitment and dedication, a give-and-take dynamic, and an open, trusting heart.
 
+I learned that I'm not crazy for wanting God to be real, or fairy tale love, or the supernatural, or soul mates. Most people agree, and it seems the human heart is built to believe in these things.
 
+And then an interesting thing happened.
 
+As the year drew to a close, a fog in my mind slowly began to lift. Just like Dr. Alexandre Manette, I had pushed certain memories out of my mind, in order to protect myself. I seemed to have been so successful, that whole months would pass without me remembering certain obligations I had.
 
-TODO
+I began to remember the divorce I filed. I began to remember trying and failing to petition the court, several times, to protect my children from physical and psychological abuse. I began to remember uncovering strong evidence that my wife had been cheating on me for years, probably with my step-brother.
 
-- conclusion on each chapter topic
-- overall opinion on relationships
-- the state of the world right now
+I began to remember losing my last software client to AI, and spending a year writing software nobody ever bought. I began to remember getting a fast food job, and living in the half-furnished attic of an eccentric 80-year-old war veteran, barely able to afford food. I began to remember sleeping in hotels, and rundown houses with shady roommates, and eventually even sleeping in my car.
 
-- transition into my own happiness
+I began to remember the book I had written and published within two months, an overnight best seller, and how priests were divided on whether God approved of it, despite it being my only means of surviving. I began to remember how absolutely useless every priest was in giving me *any* kind of guidance on what to do now. I began to remember wasting all remaining my savings on wine and pizza in my purposelessness, confusion, and despair.
 
-- A bit like Dr. Alexandre Manette.
-- Forgot my purpose, wandering.
-- Made a lot of money on first book.
-- Lived in an empty house, slept on couch only.
-- Lonely, empty, purposeless.
-- Prayed, unsure how to please and serve God.
-- Priests gave no clear guidance at all, useless, bad advice.
-- Debated religion on TikTok until they turned on me.
-- Cursed God and man, in a living hell.
-- Ate and drank all day every day.
-- Ran out of money, book sales decreased.
-- No more software clients, Dunkin can't afford obligations.
-- Began to live in my car.
-- Worked on software tried to sell it, not a single sale.
+And I finally remembered two promises I made.
 
-- Remembered that I consecrated myself.
-- Gave all suffering away to Mary.
-- Started listening to Bible again.
+The second was seven years ago. I had given up on finding happiness in this life, so I began to serve God through little sacrifices, finding more and more enjoyment in it. And then one day, I read that a Catholic can enlist in the army of God, and submit himself to the complete authority of the Blessed Virgin Mary, the Mother of God, who even Jesus obeys, and that she would provide for all his needs. So I did this. I consecrated myself to Mary, under her title of the Immaculate Conception, asking her to send me any and all sufferings she pleased, in order to help pay off the debts of whoever she thought needed it most.
+
+That's when everything began to go wrong. I lost my job, my wife, my children, my house, the respect of everyone I knew, and in word, everything.
+
+Countless times have I forgotten about my promise, and cursed God for all the sufferings he let befall me for so long, seemingly disproportionate to anything I had done wrong. I wandered through life for years, looking for an answer, consciously forgetting the one I already had, because it was too painful to remember.
+
+Jesus said, "no greater love has a man than this: to lay down his life for his friends." The Blessed Virgin said to St. Bernadette, "I can't promise you will be happy in this life, but you will be happy in the next."
+
+The first promise was some years before the second. One cold, winter day, I had a fever, and was reading the Bible. I had just become a Christian a short time prior, and was aflame with love, ready to sacrifice anything for God. This was shortly before my wife convinced me to stop going down that road. I was laying on the couch, and I prayed, asking God what he wanted from me. I thought I heard some words, but couldn't tell if they were audible, or my imagination. I had never had hallucinations during a fever, before or after that.
+
+The words were simple and quiet: "Be a good father."
+
+But it seemed too simple, too easy, not challenging enough, not big or important enough. Wasn't I already being a good father? I had a good job and they lived in a comfortable house with both parents. So I assumed it was my imagination.
+
+And then, in the same year that I had made my promise to Mary, I remembered these words again. And I made a promise to my children, while listening to *I Promise* by Alex Kozobolis, that I would do everything I could to be a good father to them, to protect them and provide for them.
+
+I seemed to have failed, and there seems to be little hope that I could succeed. But it is not over yet. I am still here. So I will write to them. I will write two more books. That is how I will fulfill my promise.
+
+Then I will be Sydney Carton for them.

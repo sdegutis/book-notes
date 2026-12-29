@@ -59,9 +59,11 @@ I had to find answers.
 
 This book is a story, made up of little stories. The overall story is my search for meaning, for purpose, for love, for friendship. It is my search for what it really means to be human, in its deepest, simplest, rawest incarnation.
 
-Who am I? Nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and anxieties, and all my heart's deepest longings.
+Who am I? Nobody special, a man of roughly average intellect and skill. I am, I think, as simple and ordinary as a man can be, in terms of my hopes and dreams, fears and worries, and all my heart's deepest longings.
 
-Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, and some are just thoughts I wrote down. There are also a few chapters dedicated to the more interesting people I met during this year.
+But I am also odd in a way. I have always felt like someone standing outside of the world, looking in at humanity as through a frosty window, while not truly being a part of it. This gives me a uniquely fresh perspective, and perhaps makes me the perfect person to write this book.
+
+Each chapter was written throughout the past year. Most chapters detail the surveys I did in Chicago, some are just thoughts I wrote down, and others are about the interesting people I met or unusual experiences I had.
 
 Each survey was simple. I would write a short question on a poster board, write a few answers under it, and hold out a marker. I didn't need to say anything at all. People would just come up to me and tally their answer.
 

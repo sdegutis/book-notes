@@ -484,7 +484,7 @@ I turned around, and it was a young woman I know, who I have little in common wi
 
 It seems to me that, if you like any music, it says something about your personality. The style, the genre, the lyrics, all of it. And if someone else likes it too, for the same reasons, then you could be friends. I've so far never met anyone who shared my taste in music.
 
-*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on the popular elitist forum Hacker News, and we discussed it at length.
+*Addendum:* A few days after writing this article, I shared my question of how to solve the loneliness epidemic, with a bunch of well meaning nerds on the popular elitist forum Hacker News, who discussed it at length.
 
 ## Discussing the loneliness epidemic
 
@@ -494,7 +494,7 @@ It seems to me that, if you like any music, it says something about your persona
 
 *January 20, 2026*
 
-It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of technology nerds called Hacker News.
+It was way too cold to do a survey last Sunday. And a few days beforehand, my question "How can we solve the loneliness epidemic?" went super-viral in a niche community of extremely delusional losers called Hacker News.
 
 So that gave me an idea. I've been wanting to do a social experiment, where I hold up a sign inviting people to a group discussion at a specific time on a specific topic.
 

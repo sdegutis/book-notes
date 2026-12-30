@@ -686,4 +686,23 @@ their obedience and submission to their husbands and his word.
 
 
 
-"And then she said, 'I cannot promise that you'll be happy in this life, but you will be in the next.'"
+
+
+
+
+
+
+
+
+
+
+All my life I've been told to take responsibility, to take accountability. Never blame anyone else. Focus on myself alone. I was a faithful adherent of this doctrine all my life.
+
+While this is generally true and good, it has been weaponized by the guilty, by the evil. By those who would abuse and use naive and innocent people for their own selfish gain.
+
+I have been indoctrinated from my youth into ignoring the hypocrisy of those in a position of moral authority, who taught me to hate myself and constantly feel guilty over morals they invented.
+
+The tides are turning. Good men are realizing this is a great evil. They will not tolerate it much longer.
+
+
+

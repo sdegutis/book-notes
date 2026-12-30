@@ -156,6 +156,7 @@ I am defeated. I am too broken. I am going to stop trying to make friends. I wil
 
 
 
+> "And then she said, 'I cannot promise that you'll be happy in this life, but you will be in the next.'"
 
 
 

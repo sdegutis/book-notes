@@ -3107,26 +3107,6 @@ One woman put *No* and when I asked why, she thought about it and started to ans
 
 Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives or our interactions are an interesting part of the human experience that feels relevant to this book.
 
-## The autistic girl
-
-> "don't put our interaction in your book."
->
-> *The autistic girl, in a text*
-
-The autistic girl is not a particularly interesting story, with the one exception that she's the only person to ever demand that I not include her in my book.
-
-She stopped to talk to me during one of my surveys, unusually excited about it, and asking me many questions about it. We ended up talking for probably 30 minutes about all sorts of topics, asking each other questions of all kinds. She said she was diagnosed autistic, rejected gender norms, and was fairly liberal in her beliefs. I found her fresh excitement for life so endearing. Overall, it seemed like we were vibing in terms of personalities, if not beliefs, so I got her number, thinking we could have good conversations.
-
-During our conversation, she kept trying to dodge pedestrian traffic, when she could have just stood still, which I found both a little odd and adorable. So at one point when she was trying to dodge traffic, I helped to gently pull her in the right direction by her arm. But she backed up from me, and said that it made her uncomfortable.
-
-She explained about how she is generally cautious until she knows someone's intentions, and I explained that one of my goals is to find someone to fall in love with, while remaining celibate, for my book's epilogue. She awkwardly said she wasn't interested, so I offered to delete her number right away in order to make her more comfortable. But she said not yet, and that she will think it all over.
-
-Later that day, she texted me, we talked for a bit, and the potential friendship seemed to be over, so I deleted her number. Then she texted me again, we talked a bit more, and I deleted her number again. This happened like four or five times. I don't remember almost anything we talked about, except that, one of the times, she was trying to encourage me to not give up on making friends or having a social life. She was very sweet.
-
-A few days later, I saw her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was for her sake, I ignored her entirely. A few days after that, out of nowhere, she texts me around lunch, demanding that I not include our interactions in my book. I found it so odd.
-
-I tried to reassure her that she was absolutely anonymous, that I didn't know her last name and wouldn't even include her first, or any description of her, and that nobody would remember seeing her talking to me. But she was adamant. I asked what her reasons were, and she firmly said she would never tell me, which, again, I found incredibly odd. I explained that I didn't really need her permission to include her story anyway, but was willing to exclude it if she could give me *any* reason, and she just replied, "gross."
-
 ## The old man
 
 In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, often visiting the 5am coffee group often, but regularly hanging out with the 7am coffee group.
@@ -3339,6 +3319,26 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 
 A young Mexican Catholic man and gym bro. He still has my number but hasn't texted me in a long time. He doesn't really belong on this list. He's a genuine guy, a good guy. But he's the only person who still has my number and still might text me one day.
 
+## The autistic girl
+
+> "don't put our interaction in your book."
+>
+> *The autistic girl, in a text*
+
+The autistic girl is not a particularly interesting story, with the one exception that she's the only person to ever demand that I not include her in my book.
+
+She stopped to talk to me during one of my surveys, unusually excited about it, and asking me many questions about it. We ended up talking for probably 30 minutes about all sorts of topics, asking each other questions of all kinds. She said she was diagnosed autistic, rejected gender norms, and was fairly liberal in her beliefs. I found her fresh excitement for life so endearing. Overall, it seemed like we were vibing in terms of personalities, if not beliefs, so I got her number, thinking we could have good conversations.
+
+During our conversation, she kept trying to dodge pedestrian traffic, when she could have just stood still, which I found both a little odd and adorable. So at one point when she was trying to dodge traffic, I helped to gently pull her in the right direction by her arm. But she backed up from me, and said that it made her uncomfortable.
+
+She explained about how she is generally cautious until she knows someone's intentions, and I explained that one of my goals is to find someone to fall in love with, while remaining celibate, for my book's epilogue. She awkwardly said she wasn't interested, so I offered to delete her number right away in order to make her more comfortable. But she said not yet, and that she will think it all over.
+
+Later that day, she texted me, we talked for a bit, and the potential friendship seemed to be over, so I deleted her number. Then she texted me again, we talked a bit more, and I deleted her number again. This happened like four or five times. I don't remember almost anything we talked about, except that, one of the times, she was trying to encourage me to not give up on making friends or having a social life. She was very sweet.
+
+A few days later, I saw her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was for her sake, I ignored her entirely. A few days after that, out of nowhere, she texts me around lunch, demanding that I not include our interactions in my book. I found it so odd.
+
+I tried to reassure her that she was absolutely anonymous, that I didn't know her last name and wouldn't even include her first, or any description of her, and that nobody would remember seeing her talking to me. But she was adamant. I asked what her reasons were, and she firmly said she would never tell me, which, again, I found incredibly odd. I explained that I didn't really need her permission to include her story anyway, but was willing to exclude it if she could give me *any* reason, and she just replied, "gross." That was the last I ever heard from her.
+
 ## The online gamers
 
 > Nice Beaver!: "quakd is the bets game"
@@ -3355,7 +3355,7 @@ Some of them are homeless and have mental illnesses, and play at the library eve
 
 Recently, the player named pootytang asked where the played named Mine was, and someone replied that he was here for 10 years and just left one day. Then pootytang asked, "is that our fate? is our choice to either quit quake or quit life?"
 
-Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, cowdamage, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SAVE_THE_PLANTET, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, Ice_Daddy, l13uan7, 1967kID, SS**J!mBo, 275 Mangere, ivy, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
+Shout outs to Nice Beaver!, Drunken_Brewmaster, yeti, guac, oldcoffeeyagi, awkvult, Nubster, YeOldeStonecat, EduCatOR, cowdamage, abighairyspider, hotline, HandInMyPants, sm3llyalater, ==chemtrails==, SAVE_THE_PLANTET, SS\*\*Sheriff, SS\*\*Siona69, likwidstylez, BOZO, Han, Sagnam, Sunwings, Accomodator, tea\[m]ster, bestworstplayer, General Malaise, boode, \*ease, HeavyGecko, eggsalad, pootytang, BFG20K, Throngler, bliss, it-not-a-chat-room, boktor, waxor, Ice_Daddy, l13uan7, 1967kID, SS**J!mBo, 275 Mangere, ivy, SS\*\*Blaster, SneKks, l13uan7, siggma, ΣchozZz, hypoluxa, wLÐeathrΘw, Tony Pepperoni (we don't know if it's the real one), moochm, and b00bster.
 
 I have annoyed most of these people in several ways. In general, they say I talk too much, which can be distracting during battle, but I am very social. I once asked each person what their name means or where they got it from. A few people gave me serious answers, such as Nice Beaver! who said it's an *Airplane! (1980)* quote, and guac, who said he really liked guacamole as a kid, and ==chemtrails==, who's name is literally visualizing chemical trails from airplanes. QCAD said his stands for "quit crying and die," and another player said, "really? I've known you for \[so many\] years, and I never knew that." I'm out here strengthening bonds :)
 

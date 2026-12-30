@@ -3113,23 +3113,19 @@ Over the past year, I've met many people, while doing my surveys. Some of them I
 >
 > *The autistic girl, in a text*
 
-Sometime in November 2026, I was doing a survey, when a young woman came up, seeming very excited about the survey, and asked if she could ask me questions. She asked me quite a few, and her excitement was charming.
+The autistic girl is not a particularly interesting story, with the one exception that she's the only person to ever demand that I not include her in my book.
 
-I asked her quite a few extra questions of my own, but ones geared towards seeing if she was potentially someone I could fall in love with. She kept moving out of the way of pedestrian traffic when there was already plenty of room, which was slightly adorable.
+She stopped to talk to me during one of my surveys, unusually excited about it, and asking me many questions about it. We ended up talking for probably 30 minutes about all sorts of topics, asking each other questions of all kinds. She said she was diagnosed autistic, rejected gender norms, and was fairly liberal in her beliefs. I found her fresh excitement for life so endearing. Overall, it seemed like we were vibing in terms of personalities, if not beliefs, so I got her number, thinking we could have good conversations.
 
-We seemed to get along well. So I got her number and said we should hang out some time, and we kept talking, for a total of about 30 minutes. She said she goes to a nearby college, that she rejects gender norms, and that she was diagnosed autistic. I don't remember much else we talked about, but I just remembered it seemed like we could get along well, and thought similarly.
+During our conversation, she kept trying to dodge pedestrian traffic, when she could have just stood still, which I found both a little odd and adorable. So at one point when she was trying to dodge traffic, I helped to gently pull her in the right direction by her arm. But she backed up from me, and said that it made her uncomfortable.
 
-Eventually I brought up the idea that I'm looking to fall in love with someone, while remaining radically celibate. She awkwardly declined, so I offered to delete her number. She again said not yet, and that she will think it all over.
+She explained about how she is generally cautious until she knows someone's intentions, and I explained that one of my goals is to find someone to fall in love with, while remaining celibate, for my book's epilogue. She awkwardly said she wasn't interested, so I offered to delete her number right away in order to make her more comfortable. But she said not yet, and that she will think it all over.
 
-A few hours later, she texted me, politely saying no thanks. She said that, in general, she now felt uncomfortable with me, knowing my intentions. We texted for a bit, and told her I am now deleting her number, so that, if she wanted to text me back, the ball is in her court.
+Later that day, she texted me, we talked for a bit, and the potential friendship seemed to be over, so I deleted her number. Then she texted me again, we talked a bit more, and I deleted her number again. This happened like four or five times. I don't remember almost anything we talked about, except that, one of the times, she was trying to encourage me to not give up on making friends or having a social life. She was very sweet.
 
-She texted back a few times, and each time we talked for a little bit, and then I deleted her number. Most of the conversations I don't remember at all, except that she was surprised I was giving up on trying to make friends, and tried a little to convince me not to. I also remember telling her that I expected her to say no to my proposal, that I was fine with it, and that I had already mourned the possibility of developing a social life.
+A few days later, I saw her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was for her sake, I ignored her entirely. A few days after that, out of nowhere, she texts me around lunch, demanding that I not include our interactions in my book. I found it so odd.
 
-At one point, I gave her my website to check out, thinking maybe she would read it and it would put her mind at ease about me. It seemed to have the opposite effect.
-
-A few days later, I see her on the same train I take to Chicago. Not wanting to make anything more awkward than it already was, I ignored her entirely. A few days later, out of nowhere, she texts me around lunch, demanding that I not include our interactions in my book.
-
-All day, I had been feeling defeated. I kept remembering countless social faux pas that I had made in the past few months, and many more I had made throughout my whole life. Then, for her to text me like this out of nowhere, it was just the nail in the coffin. I felt utterly defeated.
+I tried to reassure her that she was absolutely anonymous, that I didn't know her last name and wouldn't even include her first, or any description of her, and that nobody would remember seeing her talking to me. But she was adamant. I asked what her reasons were, and she firmly said she would never tell me, which, again, I found incredibly odd. I explained that I didn't really need her permission to include her story anyway, but was willing to exclude it if she could give me *any* reason, and she just replied, "gross."
 
 ## The old man
 

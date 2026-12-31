@@ -3107,16 +3107,6 @@ One woman put *No* and when I asked why, she thought about it and started to ans
 
 Over the past year, I've met many people, while doing my surveys. Some of them I met in my hometown, most of them I met in Chicago. All of them are included here simply because their lives or our interactions are an interesting part of the human experience that feels relevant to this book.
 
-## The old man
-
-In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, often visiting the 5am coffee group often, but regularly hanging out with the 7am coffee group.
-
-He recently began to go to college again to get his degree, because he was fired from teaching first graders for not having proper credentials to do so. He told me about his methodology to teach them, and how proud he was of his ability to get first graders reading whole paragraphs by the end of the year.
-
-He listens to a lot of conspiracy theorists, and invests a lot of money into silver and gold. He also does appraising on the side to make extra cash. He told me some stories about how he had gotten on TV when he was a boy, and how when he owned a home, he had the whole thing moved once.
-
-There's a few things he does that strike me as Boomer things. He has an alliteration for each day, like Mellow Monday, etc. He also keeps insisting that I should help him market the 5 rules of success that he came up with, which includes being thankful, being prepared, persevering, etc. I said there's plenty of wisdom in the Bible already, and he said that these rules summarize the Bible. He later created the 6 P's for---I don't know, success or something, I forgot---which includes persevering, patience, planning, and some others.
-
 ## The art students
 
 When I first started my social experiments on the corner of State and Randolph, I had no idea there was a residency for SAIC, the School for the Art Institute of Chicago, literally a few feet from me. Needless to say, I met a disproportionate number of art students over the past year.
@@ -3318,6 +3308,16 @@ Later that night, I went in to that bar, and it was excessively loud. I hate bar
 ## The gym bro
 
 A young Mexican Catholic man and gym bro. He still has my number but hasn't texted me in a long time. He doesn't really belong on this list. He's a genuine guy, a good guy. But he's the only person who still has my number and still might text me one day.
+
+## The old man
+
+In my hometown is a particularly eccentric old man. Despite looking about 65, he said he's 80 years old. He shifts between the different friend groups at McDonald's, often visiting the 5am coffee group often, but regularly hanging out with the 7am coffee group.
+
+He recently began to go to college again to get his degree, because he was fired from teaching first graders for not having proper credentials to do so. He told me about his methodology to teach them, and how proud he was of his ability to get first graders reading whole paragraphs by the end of the year.
+
+He listens to a lot of conspiracy theorists, and invests a lot of money into silver and gold. He also does appraising on the side to make extra cash. He told me some stories about how he had gotten on TV when he was a boy, and how when he owned a home, he had the whole thing moved once.
+
+There's a few things he does that strike me as Boomer things. He has an alliteration for each day, like Mellow Monday, etc. He also keeps insisting that I should help him market the 5 rules of success that he came up with, which includes being thankful, being prepared, persevering, etc. I said there's plenty of wisdom in the Bible already, and he said that these rules summarize the Bible. He later created the 6 P's for---I don't know, success or something, I forgot---which includes persevering, patience, planning, and some others.
 
 ## The autistic girl
 

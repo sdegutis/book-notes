@@ -10,7 +10,6 @@
   - [x] shit
   - [x] St. Peter's
   - [x] gospel by gen z
-- [ ] Perhaps write about Cole? Not sure...
 - [ ] Check end of chapters for blog-style paragraphs
 - [x] Make sure dates are under titles
 - [x] Make sure all quotes have italic attribution

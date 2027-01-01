@@ -1,8 +1,8 @@
-- [ ] Convert smart quotes
-- [ ] Convert em dashes
+- [x] Convert smart quotes
+- [x] Convert em dashes
 - [ ] Check for words
-  - [ ] TODO, FIXME
-  - [ ] comments
+  - [x] TODO, FIXME
+  - [x] comments
   - [ ] blog
   - [ ] book
   - [ ] article

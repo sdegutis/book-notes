@@ -10,7 +10,7 @@
   - [x] shit
   - [x] St. Peter's
   - [x] gospel by gen z
-- [ ] Check end of chapters for blog-style paragraphs
+- [x] Check end of chapters for blog-style paragraphs
 - [x] Make sure dates are under titles
 - [x] Make sure all quotes have italic attribution
 - [ ] replace "I am" with small caps in dad joke

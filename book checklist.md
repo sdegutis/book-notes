@@ -3,8 +3,8 @@
 - [ ] Check for words
   - [x] TODO, FIXME
   - [x] comments
-  - [ ] blog
-  - [ ] book
+  - [x] blog
+  - [x] book
   - [ ] article
   - [ ] fuck
   - [ ] shit

@@ -1,15 +1,15 @@
 - [x] Convert smart quotes
 - [x] Convert em dashes
-- [ ] Check for words
+- [x] Check for words
   - [x] TODO, FIXME
   - [x] comments
   - [x] blog
   - [x] book
-  - [ ] article
-  - [ ] fuck
-  - [ ] shit
-  - [ ] St. Peter's
-  - [ ] gospel by gen z
+  - [x] article
+  - [x] fuck
+  - [x] shit
+  - [x] St. Peter's
+  - [x] gospel by gen z
 - [ ] Perhaps write about Cole? Not sure...
 - [ ] Check end of chapters for blog-style paragraphs
 - [ ] Make sure dates are under titles
